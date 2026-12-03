@@ -14,7 +14,7 @@ The original assignment is in [ASSIGNMENT_README.md](ASSIGNMENT_README.md).
 
 ## Try it
 
-You need Python (tested with 3.14) and an Anthropic API key.
+You need Python 3.11 or newer (tested with 3.14) and an Anthropic API key.
 
 ```bash
 python -m venv .venv
@@ -34,10 +34,13 @@ Other ways to use it:
 ```bash
 python main.py                                   # it asks you what story you want
 python main.py --chat --age 6                    # keep talking; it remembers characters
-python main.py "a story about a fox" --metrics   # also show time and cost
+python main.py "a story about a fox" --metrics   # also show time and cost (*)
 python main.py --list-series                     # show the characters it remembers
 python main.py "a story about a fox" --mode b1   # the simple one-prompt version, to compare
 ```
+
+(*) A few tiny background "warm-up" calls are not counted, so the real cost is slightly
+higher than shown.
 
 Run the tests (no API key needed, they take about 2 seconds):
 

@@ -137,7 +137,10 @@ def main(argv: list[str] | None = None) -> int:
             text = text or input("\nYou: ").strip()
             if not text:
                 return 0
-            run_pipeline_request(service, text, args)
+            try:
+                run_pipeline_request(service, text, args)
+            except LLMError as exc:  # one failed story must not end the conversation
+                print(f"Sorry, I could not tell that story: {exc}")
             text = None
     except MissingAPIKeyError as exc:
         print(f"Setup problem: {exc}")
