@@ -181,3 +181,12 @@ def test_caching_can_be_switched_off_and_cache_tokens_are_recorded(monkeypatch: 
     s = gw.collector.summary()
     assert s.input_tokens == 11620 and s.cache_read_tokens == 11500  # total prompt tokens, cached share shown
     assert s.by_component[Component.ARCHITECT].cache_read_tokens == 11500
+
+
+def test_a_rejected_request_is_not_retried_and_becomes_an_llm_error() -> None:
+    req = httpx.Request("POST", "https://example.invalid")
+    bad = anthropic.BadRequestError("compiled grammar is too large", response=httpx.Response(400, request=req), body=None)
+    gw = Gateway(client=FakeClient(bad, _msg("never reached")))
+    with pytest.raises(LLMError, match="request rejected"):
+        gw.call(Component.ARCHITECT, "s", "u")
+    assert gw.collector.records[0].attempts == 1 and gw.collector.records[0].ok is False

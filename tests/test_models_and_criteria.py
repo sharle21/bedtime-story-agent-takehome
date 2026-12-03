@@ -187,3 +187,55 @@ def test_length_status_uses_tolerance() -> None:
     assert length_status("word " * 900, "general_5_10") == "too_long"
     assert length_status("word " * 450, "general_5_10") == "ok"  # within 15% of 400
     assert re.match(r"\w", "x")
+
+
+def test_evidence_first_schema_has_the_same_fields_with_evidence_before_score() -> None:
+    import anthropic
+
+    from bedtime.models import EvidenceFirstCriterion, EvidenceFirstJudgeOutput, JudgeOutput
+
+    assert set(EvidenceFirstCriterion.model_fields) == set(CriterionResult.model_fields)
+    assert set(EvidenceFirstJudgeOutput.model_fields) == set(JudgeOutput.model_fields)
+    order = list(EvidenceFirstCriterion.model_fields)
+    assert order.index("evidence") < order.index("issue") < order.index("score")
+    anthropic.transform_schema(EvidenceFirstJudgeOutput)  # accepted by the API's schema rules
+    with pytest.raises(ValueError):
+        EvidenceFirstCriterion(criterion="pacing", score=2)  # same consistency rules
+
+
+def test_evidence_first_judges_return_the_same_report() -> None:
+    from bedtime.models import EvidenceFirstJudgeOutput, StoryCandidate
+    from bedtime.pipeline.judging import evaluate_candidate
+    from tests.fakes import GOOD_STORY, READY_SPEC, FakeGateway, assigned_ids
+
+    def judge(system: str, user: str) -> EvidenceFirstJudgeOutput:
+        ids, wants_safety = assigned_ids(user)
+        return EvidenceFirstJudgeOutput.model_validate(
+            {"criteria": [{"criterion": c, "score": 4} for c in ids], "safety_status": "pass" if wants_safety else None}
+        )
+
+    gw = FakeGateway({EvidenceFirstJudgeOutput: judge})
+    candidate = StoryCandidate(candidate_id="d", title="T", story=GOOD_STORY)
+    ev, reports, failures = evaluate_candidate(gw, candidate, READY_SPEC, "a fox", mode="specialist", evidence_first=True)  # type: ignore[arg-type]
+    assert not failures and ev.decision == "accept" and len(reports) == 4
+    assert {c[1] for c in gw.calls} == {EvidenceFirstJudgeOutput}
+
+
+def test_architect_schema_stays_inside_the_api_grammar_limit() -> None:
+    """Measured live: the API refuses this schema ("compiled grammar is too large") once it gains
+    a nested nullable object or a 14th union-typed field. Keep it flat and count the unions."""
+
+    def unions(node: object) -> int:
+        if isinstance(node, dict):
+            return ("anyOf" in node) + sum(unions(v) for v in node.values())
+        if isinstance(node, list):
+            return sum(unions(v) for v in node)
+        return 0
+
+    schema = anthropic.transform_schema(StorySpec)
+    assert unions(schema) <= 13
+    assert all("anyOf" not in v or all("$ref" not in a for a in v["anyOf"]) or k in _NULLABLE_OBJECTS
+               for k, v in schema["properties"].items())
+
+
+_NULLABLE_OBJECTS = {"requirements", "intent", "narrative_plan", "style", "continuity"}  # present since the start

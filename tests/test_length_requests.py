@@ -100,9 +100,16 @@ def run(gw, text: str, **cfg):  # type: ignore[no-untyped-def]
     return tell_story(gw, StoryRequest(text=text), PipelineConfig(**cfg), seed=1)
 
 
+def very_short_spec():  # type: ignore[no-untyped-def]
+    """What the architect returns for "a very short story" (it always answers the length fields)."""
+    from tests.fakes import READY_SPEC
+
+    return READY_SPEC.model_copy(update={"length_phrase": "very short", "length_min_words": 80, "length_max_words": 200})
+
+
 def test_an_approximate_miss_steers_one_revision_and_a_remaining_miss_is_still_served() -> None:
     long_story = StoryOutput(title="A", story=GOOD_STORY)  # 360 words against "very short" (80-200)
-    gw = make_gateway(stories=[long_story, long_story])
+    gw = make_gateway(stories=[long_story, long_story], spec=very_short_spec())
     result = run(gw, "A very short story about a fox")
     assert result.status == "success" and result.revisions == 1  # tried once, then served
 
@@ -148,7 +155,7 @@ def test_a_number_the_user_gave_earns_an_extra_attempt_but_a_miss_is_still_serve
     gw = make_gateway(stories=[long_story] * 3)
     served = run(gw, "A story about a fox, about 120 words")
     assert served.status == "success" and served.story  # approximate: never a hard failure
-    gw = make_gateway(stories=[long_story] * 3)
+    gw = make_gateway(stories=[long_story] * 3, spec=very_short_spec())
     assert run(gw, "A very short story about a fox").revisions == 1  # qualitative words do not get the extra attempt
 
 
@@ -166,3 +173,82 @@ def test_requested_and_strict_lengths_keep_their_own_aim():
 
     assert requested_length("a story of no more than 120 words").aim() == 102
     assert requested_length("a short story").aim() == 200  # middle of the requested range, not the upper part
+
+
+# --- The architect's reading of other phrasings (validated in Python) ------------------------------
+
+
+def _lr(phrase: str, low: int | None, high: int | None, strict: bool = False):  # type: ignore[no-untyped-def]
+    from bedtime.models import LengthRequest
+
+    return LengthRequest(phrase=phrase, min_words=low, max_words=high, strict=strict)
+
+
+def test_architect_reading_is_used_when_python_finds_no_length() -> None:
+    text = "Just a couple of sentences about a sleepy owl, please."
+    assert requested_length(text) is None
+    rule = resolve_length(text, "age_7_8", extracted=_lr("a couple of sentences", 20, 50))
+    assert (rule.low, rule.high, rule.source, rule.strict) == (20, 50, "qualitative", False)
+
+
+def test_a_strict_reading_keeps_exact_bounds() -> None:
+    text = "No longer than one page, a story about a moth."
+    rule = resolve_length(text, "age_7_8", extracted=_lr("No longer than one page", None, 275, strict=True))
+    assert (rule.low, rule.high, rule.strict_high, rule.source) == (None, 275, True, "strict")
+
+
+def test_a_number_in_the_request_beats_the_architect_and_the_architect_beats_keywords() -> None:
+    numeric = "A short story of no more than 120 words"
+    assert resolve_length(numeric, "age_7_8", extracted=_lr("short", 150, 250)).high == 120
+    keyword = "A short story, just a couple of sentences"
+    rule = resolve_length(keyword, "age_7_8", extracted=_lr("just a couple of sentences", 20, 50))
+    assert (rule.low, rule.high) == (20, 50)  # the keyword rule alone would say 150-250
+    assert resolve_length(keyword, "age_7_8").low == 150  # without the reading, keywords still apply
+
+
+@pytest.mark.parametrize(
+    "reading",
+    [
+        _lr("two paragraphs", 100, 200),  # phrase not in the request: invented
+        _lr("a couple of sentences", 2, 5),  # implausibly small: probably sentences, not words
+        _lr("a couple of sentences", 20, 5000),  # implausibly large
+        _lr("a couple of sentences", 60, 30),  # bounds reversed
+        _lr("a couple of sentences", None, None),  # no bounds at all
+    ],
+)
+def test_untrustworthy_readings_are_ignored(reading) -> None:  # type: ignore[no-untyped-def]
+    text = "A couple of sentences about a sleepy owl."
+    assert resolve_length(text, "age_7_8", extracted=reading) == profile_length("age_7_8")
+
+
+def test_phrase_matching_ignores_case_and_punctuation() -> None:
+    text = "Make it ONE PAGE, maybe less!"
+    assert resolve_length(text, "age_5_6", extracted=_lr("one page maybe less", 200, 275)).high == 275
+
+
+def test_a_relative_revision_still_gets_no_absolute_rule_without_a_reading() -> None:
+    assert resolve_length("make it shorter", "age_5_6", "revision") == NO_LENGTH_CHECK
+
+
+def test_the_orchestrator_passes_the_architect_reading_to_the_length_rule() -> None:
+    from tests.fakes import READY_SPEC
+
+    spec = READY_SPEC.model_copy(
+        update={"length_phrase": "a couple of sentences", "length_min_words": 20, "length_max_words": 50}
+    )
+    assert spec.length_request == _lr("a couple of sentences", 20, 50)
+    assert READY_SPEC.length_request is None  # empty phrase: the user stated no length
+    gw = make_gateway(spec=spec, stories=[StoryOutput(title="T", story=" ".join(["Orville"] * 40))])
+    result = tell_story(gw, StoryRequest(text="Tell me a couple of sentences about Orville."), PipelineConfig())
+    assert result.status == "success" and result.evaluation is not None
+    assert result.evaluation.length_status == "ok" and result.evaluation.word_count == 40
+
+
+def test_without_keywords_the_architect_answer_replaces_the_keyword_rules() -> None:
+    giraffe = "A story about a long-necked giraffe who is shy."
+    assert resolve_length(giraffe, "age_7_8").source == "qualitative"  # the keyword rule misfires
+    assert resolve_length(giraffe, "age_7_8", keywords=False) == profile_length("age_7_8")
+    page = "Can you make it about one page long, about a cat who bakes bread?"
+    rule = resolve_length(page, "age_7_8", extracted=_lr("about one page long", 250, 300), keywords=False)
+    assert (rule.low, rule.high) == (250, 300)
+    assert resolve_length("A story of no more than 120 words", "age_7_8", keywords=False).high == 120  # numbers still parsed

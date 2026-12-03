@@ -59,7 +59,7 @@ def test_all_prompt_constants_are_nonempty_strings_or_dicts() -> None:
 
 def test_every_judge_prompt_lists_exact_criterion_ids() -> None:
     expected = {
-        "CHILD_JUDGE_SYSTEM": ["developmental_appropriateness"],
+        "CHILD_JUDGE_SYSTEM": ["developmental_appropriateness", "age_fit"],
         "LITERARY_JUDGE_SYSTEM": [
             "narrative_coherence",
             "character_quality",
@@ -132,6 +132,8 @@ def test_no_test_case_request_appears_in_any_few_shot_example() -> None:
         for name in dir(prompts)
         if name.endswith("_EXAMPLES")
     )
+    data = Path(__file__).resolve().parent.parent / "experiments" / "data" / "architect_cases.json"
+    cases += [c for group in json.loads(data.read_text()).values() for c in group]
     for case in cases:
         request = " ".join(case["request"].lower().split())
         assert request not in examples, case["id"]
@@ -150,9 +152,44 @@ def test_techniques_follow_the_age_band_and_all_pool_names_exist() -> None:
     assert len(sample_techniques(1, signature=["Callbacks to earlier events"], profile="age_5_6")) == 5  # signature kept
 
 
-def test_architect_prompt_has_the_support_request_rule_and_the_judge_knows_the_marker() -> None:
+def test_architect_prompt_has_the_support_request_rule_and_the_judge_knows_the_field() -> None:
+    from bedtime.models import StorySpec
     from bedtime.prompt_builder import build_architect
 
     system = " ".join(build_architect("a story", 5, []).system.split())
-    assert "SUPPORT REQUESTS" in system and "Parallel story for a support request" in system
-    assert "Parallel story for a support request" in " ".join(prompts.CONTEXT_JUDGE_SYSTEM.split())
+    assert "SUPPORT REQUESTS" in system and "Set support_mode to parallel or direct" in system
+    assert "support_mode is parallel" in " ".join(prompts.CONTEXT_JUDGE_SYSTEM.split())
+    assert "support_mode" in StorySpec.model_fields  # the field the prompts name exists
+
+
+def test_architect_prompt_names_the_length_fields() -> None:
+    from bedtime.models import StorySpec
+
+    text = " ".join(prompts.ARCHITECT_SYSTEM.split())
+    for name in ("length_phrase", "length_min_words", "length_max_words", "length_strict"):
+        assert name in StorySpec.model_fields and name in text, name
+
+
+def test_architect_example_sets() -> None:
+    from bedtime.prompt_builder import architect_examples, build_architect
+
+    full, core = architect_examples("full"), architect_examples("core")
+    assert full == pb.clean(prompts.ARCHITECT_EXAMPLES)
+    assert len(re.findall(r"(?m)^Example \d+$", core)) == 6
+    for marker in ('"status": "declined"', '"status": "clarification_needed"', '"operation": "replay"', '"operation": "revision"'):
+        assert marker in core, marker  # the edge-case decisions are kept
+    for chunk in re.findall(r"Output:\n(\{.*?\n\})\n", core + "\n", re.S):
+        json.loads(chunk)
+    assert architect_examples("none") == ""
+    assert "# EXAMPLES" not in build_architect("a story", 5, [], examples="none").system
+    assert "# EXAMPLES" in build_architect("a story", 5, []).system
+
+
+def test_the_support_default_is_decided_in_python_and_passed_as_data() -> None:
+    from bedtime.prompt_builder import build_architect, support_default
+
+    assert [support_default(a) for a in (None, 3, 6, 7, 10)] == [None, "parallel", "parallel", "direct", "direct"]
+    young, old = build_architect("a story", 5, []), build_architect("a story", 9, [])
+    assert '"support_story_default": "parallel"' in young.user and '"support_story_default": "direct"' in old.user
+    assert young.system == old.system  # data only: the cached system prompt does not change
+    assert "support_story_default" in " ".join(prompts.ARCHITECT_SYSTEM.split())
