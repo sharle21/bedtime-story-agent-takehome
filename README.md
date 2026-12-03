@@ -91,7 +91,11 @@ for the breakdown and ideas to make it faster.
 - **Each AI has one job.** The planner plans, the storyteller writes, each judge checks
   one thing. Small, focused instructions work better than one huge one.
 - **Advice from real sources.** The rules for each age (words, sentence length, how scary
-  is too scary) come from articles by parents, libraries and children's book publishers.
+  is too scary) come from articles by parents, libraries and children's book publishers,
+  and from research on how children understand stories. The design and the judges draw on
+  research about writing stories with AI and using AI as a judge. The full list of sources,
+  and which rules were my own decisions, is in
+  [docs/research_and_design.md](docs/research_and_design.md).
 - **Examples.** The planner and the judges are shown a few worked examples, so they know
   what a good answer looks like.
 - **Fixed answer shapes.** Every AI must answer in a fixed format (like a form with
@@ -208,5 +212,5 @@ The main points:
 | `tests/` | 243 quick tests that do not need the internet |
 | `experiments/` | Scripts for the tests described above |
 | `results/` | The raw results of those tests |
-| `docs/` | The diagram of how it works |
+| `docs/` | The diagram of how it works, and where the rules came from |
 | `EXPERIMENTS.md` | What I tested and what I learned |
