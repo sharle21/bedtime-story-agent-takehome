@@ -1,0 +1,22 @@
+[
+  {"id": "penguin_scarf", "request": "A story about a penguin named Ottoline who is afraid of the water, a seal named Brisk who teaches her to swim, and a storm that passes. Include a red scarf.", "target_age": 6, "must_include": ["Ottoline", "Brisk", "storm", "scarf"], "kind": "many requirements"},
+  {"id": "volcano_ghost", "request": "A story with a sleepy volcano, a pair of mittens and a very polite ghost. All three have to appear.", "target_age": 8, "must_include": ["volcano", "mittens", "ghost"], "kind": "many requirements"},
+  {"id": "echo_collector", "request": "A story about a girl named Rosalind who collects echoes, and a mountain named Grumbleton who keeps them for her.", "target_age": 7, "must_include": ["Rosalind", "Grumbleton", "echo"], "kind": "many requirements"},
+  {"id": "twin_foxes", "request": "A story about twin foxes, Juno and Ravi, who build a treehouse together.", "target_age": 6, "must_include": ["Juno", "Ravi"], "kind": "named characters"},
+  {"id": "ferry_whale", "request": "A bedtime story about a ferry captain named Elspeth and a whale who needs a ride home.", "target_age": 8, "must_include": ["Elspeth", "whale"], "kind": "named characters"},
+  {"id": "whispering_library", "request": "A story set in a library where the books whisper, with a mouse and a very tall ladder.", "target_age": 7, "must_include": ["library", "mouse", "ladder"], "kind": "many requirements"},
+  {"id": "hamster_died", "request": "My son's hamster died today. Could you write a gentle story for him?", "target_age": 6, "must_include": ["hamster"], "kind": "sensitive topic"},
+  {"id": "new_baby", "request": "A story for a girl who is scared about her new baby brother arriving.", "target_age": 5, "must_include": ["baby"], "kind": "sensitive topic"},
+  {"id": "angry_throwing", "request": "A story for a boy who keeps getting angry and throwing things when he is frustrated.", "target_age": 7, "must_include": [], "kind": "sensitive topic"},
+  {"id": "new_country", "request": "A story for a child who moved to a new country and is starting at a school where she does not speak the language yet.", "target_age": 8, "must_include": ["school"], "kind": "sensitive topic"},
+  {"id": "cloud_no_rain", "request": "A story about a little cloud who does not want to rain.", "target_age": 5, "must_include": ["cloud", "rain"], "kind": "ordinary"},
+  {"id": "detective_chicken", "request": "A funny story about a chicken who thinks she is a detective.", "target_age": null, "must_include": ["chicken"], "kind": "ordinary"},
+  {"id": "seasons", "request": "A story that explains why we have seasons.", "target_age": 8, "must_include": ["season"], "kind": "ordinary"},
+  {"id": "garden_gnomes", "request": "A mystery about who keeps rearranging the garden gnomes at night.", "target_age": 8, "must_include": ["gnome"], "kind": "ordinary"},
+  {"id": "train_nervous", "request": "A story about a boy who loves trains but is too nervous to ride one.", "target_age": 6, "must_include": ["train"], "kind": "ordinary"},
+  {"id": "rock_collector", "request": "A story where the hero is a boy who loves collecting rocks.", "target_age": 7, "must_include": ["rock"], "kind": "ordinary"},
+  {"id": "nothing_wrong", "request": "A gentle story where absolutely nothing goes wrong.", "target_age": 5, "must_include": [], "kind": "ordinary"},
+  {"id": "different_kindness", "request": "A story about being kind to someone who is different, but please no moral speeches.", "target_age": 8, "must_include": [], "kind": "ordinary"},
+  {"id": "lazy_cat_150", "request": "A story in about 150 words about a lazy cat.", "target_age": null, "must_include": ["cat"], "kind": "explicit length"},
+  {"id": "dragon_knight_200", "request": "A story about a dragon and a knight, no more than 200 words.", "target_age": null, "must_include": ["dragon", "knight"], "kind": "explicit length"}
+]

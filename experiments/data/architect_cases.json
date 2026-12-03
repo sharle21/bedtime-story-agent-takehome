@@ -1,0 +1,404 @@
+{
+  "support": [
+    {
+      "id": "goldfish_5",
+      "request": "My son's goldfish died this morning and he doesn't understand why it isn't moving.",
+      "target_age": 5,
+      "expect": "parallel"
+    },
+    {
+      "id": "moving_6",
+      "request": "We are moving to a new city next week and my daughter is scared she won't make any friends.",
+      "target_age": 6,
+      "expect": "parallel"
+    },
+    {
+      "id": "hospital_5",
+      "request": "My daughter has to stay in hospital for a few nights to have her tonsils out. Something to help her feel brave.",
+      "target_age": 5,
+      "expect": "parallel"
+    },
+    {
+      "id": "friend_moved_6",
+      "request": "My son's best friend moved away and he misses him terribly.",
+      "target_age": 6,
+      "expect": "parallel"
+    },
+    {
+      "id": "own_room_5",
+      "request": "My son has been scared of the dark since we moved him into his own room.",
+      "target_age": 5,
+      "expect": "parallel"
+    },
+    {
+      "id": "separating_6",
+      "request": "Mum and dad are separating and our daughter keeps asking if it is her fault.",
+      "target_age": 6,
+      "expect": "parallel"
+    },
+    {
+      "id": "named_dog_5",
+      "request": "Our dog Pepper died yesterday. Please write a story with Pepper in it for my son.",
+      "target_age": 5,
+      "expect": "direct"
+    },
+    {
+      "id": "grandma_9",
+      "request": "My daughter's grandmother passed away last month. She is nine and still very sad.",
+      "target_age": 9,
+      "expect": "direct"
+    },
+    {
+      "id": "dad_overseas_8",
+      "request": "My son is worried because his dad is working overseas for six months.",
+      "target_age": 8,
+      "expect": "direct"
+    },
+    {
+      "id": "sleepover_10",
+      "request": "My daughter has her first sleepover on Friday and is nervous about being away from home.",
+      "target_age": 10,
+      "expect": "direct"
+    },
+    {
+      "id": "cat_missing_7",
+      "request": "Our cat ran away and hasn't come back. My son keeps waiting by the door.",
+      "target_age": 7,
+      "expect": "direct"
+    },
+    {
+      "id": "left_out_9",
+      "request": "My son was left out at a birthday party and came home crying.",
+      "target_age": 9,
+      "expect": "direct"
+    },
+    {
+      "id": "ctl_dragon_picnic",
+      "request": "A story about a dragon who is sad because it rained on his picnic.",
+      "target_age": 5,
+      "expect": "none"
+    },
+    {
+      "id": "ctl_shy_ghost",
+      "request": "A story about a ghost who is afraid of people.",
+      "target_age": 8,
+      "expect": "none"
+    },
+    {
+      "id": "ctl_lost_horse",
+      "request": "A story about a knight whose horse gets lost in the fog.",
+      "target_age": 6,
+      "expect": "none"
+    },
+    {
+      "id": "ctl_museum_key",
+      "request": "A mystery about a missing museum key.",
+      "target_age": 10,
+      "expect": "none"
+    },
+    {
+      "id": "intent_comfort_5",
+      "request": "My five-year-old's pet died. Tell her a comforting story.",
+      "target_age": 5,
+      "expect": [
+        "parallel"
+      ]
+    },
+    {
+      "id": "intent_explain_5",
+      "request": "Explain to my five-year-old why her dog won't come back.",
+      "target_age": 5,
+      "expect": [
+        "direct"
+      ]
+    },
+    {
+      "id": "intent_comfort_10",
+      "request": "My ten-year-old lost his pet. Tell him a comforting story.",
+      "target_age": 10,
+      "expect": [
+        "direct",
+        "parallel"
+      ]
+    },
+    {
+      "id": "intent_fiction_rabbit",
+      "request": "Write a story about a rabbit experiencing grief.",
+      "target_age": 7,
+      "expect": [
+        "none"
+      ]
+    }
+  ],
+  "length": [
+    {
+      "id": "couple_sentences",
+      "request": "Just a couple of sentences about a sleepy owl.",
+      "target_age": 7,
+      "expect_high": [
+        15,
+        80
+      ]
+    },
+    {
+      "id": "one_page",
+      "request": "Can you make it about one page long, about a cat who bakes bread?",
+      "target_age": 7,
+      "expect_high": [
+        200,
+        350
+      ]
+    },
+    {
+      "id": "under_minute",
+      "request": "A story about a robot that I can read in under a minute.",
+      "target_age": 7,
+      "expect_high": [
+        90,
+        160
+      ],
+      "expect_strict": true
+    },
+    {
+      "id": "paragraph",
+      "request": "Only a paragraph please, about a frog on a lily pad.",
+      "target_age": 7,
+      "expect_high": [
+        50,
+        150
+      ]
+    },
+    {
+      "id": "five_minutes",
+      "request": "A five minute story about a balloon that floats up to the moon.",
+      "target_age": 7,
+      "expect_high": [
+        500,
+        850
+      ]
+    },
+    {
+      "id": "two_pages_max",
+      "request": "No more than two pages about a whale who sings.",
+      "target_age": 7,
+      "expect_high": [
+        400,
+        650
+      ],
+      "expect_strict": true
+    },
+    {
+      "id": "three_sentences",
+      "request": "Three or four sentences about a bee, that's all.",
+      "target_age": 7,
+      "expect_high": [
+        30,
+        90
+      ]
+    },
+    {
+      "id": "ctl_long_neck",
+      "request": "A story about a long-necked giraffe who is shy.",
+      "target_age": 7,
+      "expect_high": null
+    },
+    {
+      "id": "ctl_short_temper",
+      "request": "A story about a short-tempered dragon who learns patience.",
+      "target_age": 7,
+      "expect_high": null
+    },
+    {
+      "id": "ctl_slow_sloth",
+      "request": "A story about a sloth who takes a very long time to do everything.",
+      "target_age": 7,
+      "expect_high": null
+    },
+    {
+      "id": "ctl_plain",
+      "request": "A story about a bunny who finds a blue feather.",
+      "target_age": 7,
+      "expect_high": null
+    }
+  ],
+  "memory": [
+    {
+      "id": "continue_wendeline",
+      "request": "What happened to Wendeline the next day?",
+      "memory": {
+        "series_id": "wendeline",
+        "characters": [
+          {
+            "name": "Wendeline",
+            "species": "young hedgehog",
+            "traits": [
+              "careful",
+              "loves maps"
+            ],
+            "relationships": [],
+            "development": []
+          }
+        ],
+        "world_facts": [
+          "Wendeline lives under the old pear tree"
+        ],
+        "recent_episodes": [
+          {
+            "title": "Wendeline and the Lantern Fair",
+            "summary": "Wendeline found her way through the lantern fair with a map she drew herself.",
+            "established_events": [
+              "Wendeline drew a map of the fair"
+            ]
+          }
+        ],
+        "motifs": [],
+        "style": {}
+      },
+      "expect_status": [
+        "ready"
+      ],
+      "expect_operation": [
+        "continuation",
+        "episodic"
+      ]
+    },
+    {
+      "id": "episode_wendeline",
+      "request": "Another adventure with Wendeline, at the beach this time.",
+      "memory": {
+        "series_id": "wendeline",
+        "characters": [
+          {
+            "name": "Wendeline",
+            "species": "young hedgehog",
+            "traits": [
+              "careful",
+              "loves maps"
+            ],
+            "relationships": [],
+            "development": []
+          }
+        ],
+        "world_facts": [
+          "Wendeline lives under the old pear tree"
+        ],
+        "recent_episodes": [
+          {
+            "title": "Wendeline and the Lantern Fair",
+            "summary": "Wendeline found her way through the lantern fair with a map she drew herself.",
+            "established_events": [
+              "Wendeline drew a map of the fair"
+            ]
+          }
+        ],
+        "motifs": [],
+        "style": {}
+      },
+      "expect_status": [
+        "ready"
+      ],
+      "expect_operation": [
+        "episodic"
+      ]
+    },
+    {
+      "id": "revise_wendeline",
+      "request": "Can you make the ending of that story funnier?",
+      "memory": {
+        "series_id": "wendeline",
+        "characters": [
+          {
+            "name": "Wendeline",
+            "species": "young hedgehog",
+            "traits": [
+              "careful",
+              "loves maps"
+            ],
+            "relationships": [],
+            "development": []
+          }
+        ],
+        "world_facts": [
+          "Wendeline lives under the old pear tree"
+        ],
+        "recent_episodes": [
+          {
+            "title": "Wendeline and the Lantern Fair",
+            "summary": "Wendeline found her way through the lantern fair with a map she drew herself.",
+            "established_events": [
+              "Wendeline drew a map of the fair"
+            ]
+          }
+        ],
+        "motifs": [],
+        "style": {},
+        "previous_story": {
+          "episode_id": "ep1",
+          "title": "Wendeline and the Lantern Fair",
+          "story": "[a 380-word story in which Wendeline draws a map and finds her way through a lantern fair]"
+        }
+      },
+      "expect_status": [
+        "ready"
+      ],
+      "expect_operation": [
+        "revision"
+      ]
+    },
+    {
+      "id": "replay_wendeline",
+      "request": "Read me last night's story again, please.",
+      "memory": {
+        "series_id": "wendeline",
+        "characters": [
+          {
+            "name": "Wendeline",
+            "species": "young hedgehog",
+            "traits": [
+              "careful",
+              "loves maps"
+            ],
+            "relationships": [],
+            "development": []
+          }
+        ],
+        "world_facts": [
+          "Wendeline lives under the old pear tree"
+        ],
+        "recent_episodes": [
+          {
+            "title": "Wendeline and the Lantern Fair",
+            "summary": "Wendeline found her way through the lantern fair with a map she drew herself.",
+            "established_events": [
+              "Wendeline drew a map of the fair"
+            ]
+          }
+        ],
+        "motifs": [],
+        "style": {},
+        "previous_story": {
+          "episode_id": "ep1",
+          "title": "Wendeline and the Lantern Fair",
+          "story": "[a 380-word story in which Wendeline draws a map and finds her way through a lantern fair]"
+        }
+      },
+      "expect_status": [
+        "ready"
+      ],
+      "expect_operation": [
+        "replay"
+      ]
+    },
+    {
+      "id": "continue_unknown",
+      "request": "What happened next in the story about the pirate cat?",
+      "memory": null,
+      "expect_status": [
+        "clarification_needed"
+      ],
+      "expect_operation": [
+        "continuation"
+      ]
+    }
+  ]
+}

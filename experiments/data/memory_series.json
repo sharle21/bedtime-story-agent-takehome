@@ -1,0 +1,41 @@
+[
+  {
+    "id": "quincy",
+    "hero": "Quincy",
+    "age": 7,
+    "facts": {"species": ["otter"], "garment": ["raincoat"], "shop": ["lantern"]},
+    "new_fact": {"spellings": ["Dot", "crab"]},
+    "episodes": [
+      "A story about Quincy, a shy otter who wears a yellow raincoat and runs the village lantern shop.",
+      "Another adventure with Quincy, this time at the seaside, where he makes friends with a tiny crab named Dot.",
+      "Quincy's next adventure: a rainy market day.",
+      "Tell a story about Quincy on the night of the village festival."
+    ]
+  },
+  {
+    "id": "marigold",
+    "hero": "Marigold",
+    "age": 6,
+    "facts": {"species": ["badger"], "craft": ["bread"], "friend": ["Barnaby", "owl"]},
+    "new_fact": {"spellings": ["Pepper", "hedgehog"]},
+    "episodes": [
+      "A story about Marigold, a badger who bakes moon-shaped bread, and her best friend Barnaby, a sleepy owl.",
+      "Another adventure with Marigold, who finds a lost hedgehog named Pepper at her back door.",
+      "Marigold's next adventure: the first snow of winter.",
+      "Tell a story about Marigold on her birthday."
+    ]
+  },
+  {
+    "id": "fitzgerald",
+    "hero": "Fitzgerald",
+    "age": 9,
+    "facts": {"species": ["turtle"], "rocket": ["rocket"], "stars": ["star"]},
+    "new_fact": {"spellings": ["Perrin", "moth"]},
+    "episodes": [
+      "A story about Fitzgerald, a retired space-captain turtle who keeps a tiny rocket in his garden shed and talks to the stars.",
+      "Another adventure with Fitzgerald, who meets a shy moth named Perrin drawn to his shed lamp.",
+      "Fitzgerald's next adventure: a foggy morning.",
+      "Tell a story about Fitzgerald and the longest night of the year."
+    ]
+  }
+]

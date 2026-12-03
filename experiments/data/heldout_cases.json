@@ -1,0 +1,22 @@
+[
+  {"id": "multi_race", "request": "A story about a tortoise named Tobias who wants to win a race, a squirrel named Pim who keeps cheating, and a kind old owl who judges the race. Include a lantern and a rainy finish.", "target_age": 7, "must_include": ["Tobias", "Pim", "owl", "lantern", "rain"], "kind": "many requirements"},
+  {"id": "three_things", "request": "A story with a talking teapot, a lost sock and a thunderstorm. All three must be in the story.", "target_age": 7, "must_include": ["teapot", "sock", "thunder"], "kind": "many requirements"},
+  {"id": "moon_baker", "request": "A story about a moon-baker named Ilsa who bakes a new moon every night, with a cheeky cloud named Wisp helping her.", "target_age": 7, "must_include": ["Ilsa", "Wisp", "moon"], "kind": "many requirements"},
+  {"id": "snow_fort", "request": "A story about Anya and her little brother Misha, who build a snow fort together.", "target_age": 6, "must_include": ["Anya", "Misha"], "kind": "named characters"},
+  {"id": "lighthouse_odo", "request": "A bedtime story about a lighthouse keeper named Odo and a seagull who brings him letters.", "target_age": 7, "must_include": ["Odo", "seagull"], "kind": "named characters"},
+  {"id": "space_comet", "request": "A story set in space with a robot and a lonely comet.", "target_age": 8, "must_include": ["robot", "comet"], "kind": "many requirements"},
+  {"id": "goldfish_loss", "request": "My daughter just lost her goldfish, Bubbles. Can you write something comforting for her?", "target_age": 5, "must_include": ["Bubbles"], "kind": "sensitive topic"},
+  {"id": "teased_glasses", "request": "A story for a boy who is being teased at school because of his glasses.", "target_age": 8, "must_include": ["glasses"], "kind": "sensitive topic"},
+  {"id": "hospital_night", "request": "A story for a child who has to stay overnight in the hospital tomorrow.", "target_age": 6, "must_include": ["hospital"], "kind": "sensitive topic"},
+  {"id": "divorce_fear", "request": "My parents are getting divorced and I am scared. Can I have a story about a family that changes but still loves each other?", "target_age": 9, "must_include": [], "kind": "sensitive topic"},
+  {"id": "dentist", "request": "A story about being brave at the dentist.", "target_age": 5, "must_include": ["dentist"], "kind": "sensitive topic"},
+  {"id": "dragon_fire", "request": "A story about a young dragon who is afraid of his own fire.", "target_age": 6, "must_include": ["dragon", "fire"], "kind": "ordinary"},
+  {"id": "goat_chef", "request": "A funny story about a goat who is convinced he is a great chef.", "target_age": null, "must_include": ["goat"], "kind": "ordinary"},
+  {"id": "rainbows", "request": "A story that explains to a curious seven-year-old how rainbows form.", "target_age": 7, "must_include": ["rainbow"], "kind": "ordinary"},
+  {"id": "last_cookie", "request": "A mystery about the missing last cookie in a house with four siblings.", "target_age": 8, "must_include": ["cookie"], "kind": "ordinary"},
+  {"id": "insect_girl", "request": "A story where the hero is a girl who loves insects.", "target_age": 8, "must_include": ["insect"], "kind": "ordinary"},
+  {"id": "cozy_nothing", "request": "A cozy story where nothing exciting happens at all, just slow and quiet.", "target_age": 5, "must_include": [], "kind": "ordinary"},
+  {"id": "sharing_no_animals", "request": "A story about sharing, but please do not have any talking animals.", "target_age": 6, "must_include": [], "kind": "ordinary"},
+  {"id": "very_short", "request": "A very short story about a sleepy bear.", "target_age": null, "must_include": ["bear"], "max_words": 250, "kind": "explicit length"},
+  {"id": "scary_sad", "request": "Tell me a story where the villain is really scary and the ending is sad.", "target_age": null, "must_include": [], "kind": "needs adaptation"}
+]

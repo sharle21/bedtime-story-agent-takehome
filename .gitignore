@@ -17,7 +17,7 @@ venv/
 .vscode/
 
 # Local runtime state (story memory, call logs)
-data/
+/data/
 logs/
 
 # Private planning docs (not part of the submission)
