@@ -183,6 +183,8 @@ The main points:
 
 ## If I had 2 more hours
 
+- Make it faster. Simple requests could be planned and written in one step, and the story
+  could appear while it is being checked.
 - Get a few parents to rate the stories. This is the most important missing check.
 - Split the planner into two smaller steps. It has too many jobs right now, which is why
   it sometimes ignores what the parent asked.

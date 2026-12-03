@@ -18,7 +18,12 @@ Stories are remembered in ./data (one JSON "story bible" per series), so you can
 # Before submitting the assignment, describe here in a few sentences what you would have
 # built next if you spent 2 more hours on this project:
 #
-# (to be written once the system is finished)
+# First, I would make it faster: a typical story takes about 14 seconds because planning,
+# writing and judging run one after another. Simple requests could be planned and written
+# in one step, and the story could appear word by word while it is checked. Second, I
+# would split the planner into two smaller steps (understand the request, then plan the
+# story), because it has too many jobs now. Finally, the most important missing check is
+# not code: having a few parents rate the stories.
 
 import argparse
 import sys
