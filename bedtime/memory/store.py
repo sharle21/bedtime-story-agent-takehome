@@ -30,7 +30,7 @@ from bedtime.models import (
 # Words that suggest the user means an existing story ("make that shorter", "tell it again").
 _PREVIOUS_STORY = re.compile(
     r"\b(shorter|longer|less scary|scarier|funnier|simpler|rewrite|retell|again|that story|"
-    r"the story|make it|make that|different ending|change the|yesterday|last story|previous story)\b",
+    r"make it|make that|different ending|change the|yesterday|last story|previous story)\b",
     re.I,
 )
 _MIN_NAME_LENGTH = 3  # shorter character names are too likely to match ordinary words

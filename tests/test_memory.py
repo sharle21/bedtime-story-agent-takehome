@@ -358,3 +358,12 @@ def test_a_named_hero_brings_their_companions_into_memory() -> None:
     names = [c["name"] for c in relevant_memory(bible, "Pip's next adventure")["characters"]]
     assert names[:2] == ["Pip", "Dot"] and "Stranger" in names  # named, then related, then the rest
     assert len(relevant_memory(bible, "anything")["characters"]) == 3
+
+
+def test_a_new_story_that_mentions_the_story_is_not_a_follow_up() -> None:
+    from bedtime.memory.store import needs_previous_story
+
+    assert not needs_previous_story("Tell me the story of the three little pigs")
+    assert needs_previous_story("Tell me that story again")
+    assert needs_previous_story("Make it rhyme")
+    assert needs_previous_story("make it shorter")
