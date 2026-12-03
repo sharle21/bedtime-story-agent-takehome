@@ -72,8 +72,7 @@ parent or a children's expert, so these are one person's opinion, not a verdict.
 - The real next step is to have parents or teachers rate the stories. The rating pages
   are ready for that.
 
-Script: `experiments/make_human_sheet.py`. Files: `results/human/` (my answers are in
-`ratings_locked.json` and `ratings_support.json`).
+Script: `experiments/make_human_sheet.py`. Rating pages: `results/human/`.
 
 ---
 

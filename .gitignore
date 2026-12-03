@@ -26,3 +26,4 @@ private/
 # Old notes and superseded results, kept locally only
 OLD_EXPERIMENTS.md
 old_results/
+results/human/ratings_*.json
