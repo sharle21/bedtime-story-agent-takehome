@@ -44,9 +44,12 @@ def present(story: str, spellings: list[str]) -> bool:
     return any(re.search(rf"\b{re.escape(s.lower())}", low) for s in spellings)
 
 
-def run_track(base: Gateway, series: dict[str, Any], with_memory: bool) -> dict[str, Any]:
+def run_track(
+    base: Gateway, series: dict[str, Any], with_memory: bool, examples: str = "full", rep: int = 0
+) -> dict[str, Any]:
+    cfg = PipelineConfig(warm_up=False, architect_examples=examples)  # type: ignore[arg-type]
     store = MemoryStore(tempfile.mkdtemp()) if with_memory else None
-    service = StoryService(base, store, PipelineConfig(warm_up=False))
+    service = StoryService(base, store, cfg)
     episodes = []
     for n, text in enumerate(series["episodes"], start=1):
         request = StoryRequest(text=text, target_age=series["age"])
@@ -55,7 +58,7 @@ def run_track(base: Gateway, series: dict[str, Any], with_memory: bool) -> dict[
             if result.status == "success":
                 service.commit(result, request)
         else:
-            result = tell_story(base.fork(MetricsCollector()), request, PipelineConfig(warm_up=False))
+            result = tell_story(base.fork(MetricsCollector()), request, cfg)
         story = result.story or ""
         episodes.append({
             "episode": n, "request": text, "status": result.status, "operation": result.operation,
@@ -64,7 +67,7 @@ def run_track(base: Gateway, series: dict[str, Any], with_memory: bool) -> dict[
             "established": {k: present(story, v) for k, v in series["facts"].items()},
             "new_fact": present(story, series["new_fact"]["spellings"]) if n >= 3 else None,
         })
-    return {"series": series["id"], "with_memory": with_memory, "episodes": episodes}
+    return {"series": series["id"], "with_memory": with_memory, "examples": examples, "rep": rep, "episodes": episodes}
 
 
 def summarize(tracks: list[dict[str, Any]], series_list: list[dict[str, Any]]) -> None:
@@ -101,13 +104,36 @@ def summarize(tracks: list[dict[str, Any]], series_list: list[dict[str, Any]]) -
         print(f"  {s['id']:12}", "  ".join(row))
 
 
+def compare_examples(tracks: list[dict[str, Any]], sets: list[str]) -> None:
+    """Memory retention per architect example set (episodes 2-4, successful stories only)."""
+    print(f"{'set':6} {'established facts':>18} {'new pet, ep 3-4':>16} {'hero named':>11} {'failed eps':>10}")
+    for ex in sets:
+        eps = [e for t in tracks if t["examples"] == ex for e in t["episodes"]]
+        ok = [e for e in eps if e["episode"] >= 2 and e["status"] == "success"]
+        facts = [v for e in ok for v in e["established"].values()]
+        pet = [e["new_fact"] for e in ok if e["episode"] >= 3]
+        hero = [e["hero_named"] for e in ok]
+        print(f"{ex:6} {f'{sum(facts)}/{len(facts)}':>18} {f'{sum(pet)}/{len(pet)}':>16} "
+              f"{f'{sum(hero)}/{len(hero)}':>11} {sum(e['status'] != 'success' for e in eps):>10}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--out", default="results/memory_eval.json")
+    parser.add_argument("--compare-examples", nargs="+", metavar="SET",
+                        help="memory tracks only, once per architect example set (e.g. full core): EXPERIMENTS.md 47")
+    parser.add_argument("--repeats", type=int, default=1)
     args = parser.parse_args()
     series_list = json.loads((ROOT / "experiments" / "data" / "memory_series.json").read_text())
     base = Gateway()
+    if args.compare_examples:
+        jobs = [(s, True, ex, rep) for ex in args.compare_examples for rep in range(args.repeats) for s in series_list]
+        with ThreadPoolExecutor(max_workers=args.workers) as pool:
+            tracks = list(pool.map(lambda j: run_track(base, *j), jobs))
+        (ROOT / args.out).write_text(json.dumps(tracks, indent=2, ensure_ascii=False))
+        compare_examples(tracks, args.compare_examples)
+        return
     jobs = [(s, wm) for s in series_list for wm in (True, False)]
     started = time.perf_counter()
     with ThreadPoolExecutor(max_workers=args.workers) as pool:

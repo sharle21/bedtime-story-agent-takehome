@@ -31,22 +31,23 @@ from bedtime.gateway.metrics import MetricsCollector, percentile
 from bedtime.models import JudgeOutput, StoryCandidate, StorySpec
 
 ROOT = Path(__file__).resolve().parent.parent
-CONFIGS = {
-    "specialist": ("specialist", True),
-    "specialist_zeroshot": ("specialist", False),
-    "dual": ("dual", True),
-    "unified": ("unified", True),
+CONFIGS = {  # name: (judge mode, few-shot, evidence before score)
+    "specialist": ("specialist", True, False),
+    "specialist_zeroshot": ("specialist", False, False),
+    "specialist_evidence_first": ("specialist", True, True),
+    "dual": ("dual", True, False),
+    "unified": ("unified", True, False),
 }
 
 
 def evaluate_one(base: Gateway, row: dict[str, Any], config: str) -> dict[str, Any]:
-    mode, few_shot = CONFIGS[config]
+    mode, few_shot, evidence_first = CONFIGS[config]
     gateway = base.fork(MetricsCollector())
     spec = StorySpec.model_validate(row["spec"])
     candidate = StoryCandidate(candidate_id=f"{row['base_id']}:{row['defect_id']}", title=row["title"], story=row["story"])
     ev, reports, failures = evaluate_candidate(
         gateway, candidate, spec, row["request"],
-        mode=mode, adaptive_keys=active_rubric_keys(spec), few_shot=few_shot,
+        mode=mode, adaptive_keys=active_rubric_keys(spec), few_shot=few_shot, evidence_first=evidence_first,
     )  # fmt: skip
     metrics = gateway.collector.summary()
     evidence = Counter(c.evidence_type for r in reports for c in r.criteria if c.applicable)
