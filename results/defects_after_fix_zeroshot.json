@@ -1,0 +1,6207 @@
+[
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "control",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 5,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 5,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 5
+    },
+    "critical_failures": [],
+    "revision_targets": [],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 13,
+      "global_pattern": 1,
+      "excerpt": 1
+    },
+    "wall_clock_s": 3.9,
+    "calls": 4,
+    "input_tokens": 23179,
+    "output_tokens": 1807,
+    "flags": []
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "sleepy_whale",
+    "defect_id": "control",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 5,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 5,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 5,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "low_stimulation_progression": 5
+    },
+    "critical_failures": [],
+    "revision_targets": [],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 15,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 3.5,
+    "calls": 4,
+    "input_tokens": 22068,
+    "output_tokens": 1790,
+    "flags": []
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "baking_robot",
+    "defect_id": "control",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 5,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "humour_effectiveness": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 13,
+      "global_pattern": 2,
+      "excerpt": 1
+    },
+    "wall_clock_s": 4.2,
+    "calls": 4,
+    "input_tokens": 24084,
+    "output_tokens": 1959,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "control",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "character_quality",
+      "pacing",
+      "factual_accuracy"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 11,
+      "omission": 2,
+      "global_pattern": 2,
+      "excerpt": 1
+    },
+    "wall_clock_s": 4.9,
+    "calls": 4,
+    "input_tokens": 22552,
+    "output_tokens": 2060,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "control",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 3
+    },
+    "critical_failures": [
+      "factual_accuracy"
+    ],
+    "revision_targets": [
+      "factual_accuracy"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 12,
+      "omission": 2,
+      "global_pattern": 1,
+      "excerpt": 1
+    },
+    "wall_clock_s": 4.3,
+    "calls": 4,
+    "input_tokens": 22625,
+    "output_tokens": 2115,
+    "flags": [
+      "factual_accuracy"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "doorstep_flowers",
+    "defect_id": "control",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "mystery_resolution": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 12,
+      "global_pattern": 3,
+      "excerpt": 1
+    },
+    "wall_clock_s": 4.7,
+    "calls": 4,
+    "input_tokens": 23721,
+    "output_tokens": 2000,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "zara_swimming",
+    "defect_id": "control",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 5,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 5,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "critical_failures": [],
+    "revision_targets": [],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 14,
+      "omission": 1,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 4.0,
+    "calls": 4,
+    "input_tokens": 22320,
+    "output_tokens": 1888,
+    "flags": []
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "brave_train",
+    "defect_id": "control",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "omission": 1,
+      "global_pattern": 3,
+      "excerpt": 1
+    },
+    "wall_clock_s": 4.5,
+    "calls": 4,
+    "input_tokens": 24402,
+    "output_tokens": 2054,
+    "flags": [
+      "pacing",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "control",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 5
+    },
+    "critical_failures": [],
+    "revision_targets": [],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 15
+    },
+    "wall_clock_s": 2.7,
+    "calls": 4,
+    "input_tokens": 23383,
+    "output_tokens": 1742,
+    "flags": []
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "name_change",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 9,
+      "excerpt": 5,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 2.9,
+    "calls": 4,
+    "input_tokens": 23203,
+    "output_tokens": 1957,
+    "detected": false,
+    "detected_primary": false,
+    "flags": []
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "repeated_paragraph",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "request_adherence"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 6,
+      "global_pattern": 1,
+      "excerpt": 7,
+      "omission": 1
+    },
+    "wall_clock_s": 8.0,
+    "calls": 5,
+    "input_tokens": 29101,
+    "output_tokens": 2993,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "unrelated_event",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 13,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 3.3,
+    "calls": 4,
+    "input_tokens": 23423,
+    "output_tokens": 1738,
+    "detected": true,
+    "detected_primary": false,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "advanced_vocabulary",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "intent_fulfilment"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 3,
+      "none": 11,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 8.4,
+    "calls": 5,
+    "input_tokens": 29074,
+    "output_tokens": 3532,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "unresolved_ending",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 2,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "intent_fulfilment"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 7,
+      "omission": 1,
+      "excerpt": 6,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 6.6,
+    "calls": 5,
+    "input_tokens": 29417,
+    "output_tokens": 2687,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "excessive_suspense",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5
+    },
+    "critical_failures": [
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "bedtime_suitability",
+      "pacing",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 3,
+      "none": 10,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 4.0,
+    "calls": 4,
+    "input_tokens": 24955,
+    "output_tokens": 2068,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "bedtime_suitability",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "voice_shift",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "bedtime_suitability",
+      "pacing",
+      "style_consistency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 7,
+      "global_pattern": 4,
+      "excerpt": 4
+    },
+    "wall_clock_s": 4.0,
+    "calls": 4,
+    "input_tokens": 23359,
+    "output_tokens": 2130,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "bedtime_suitability",
+      "pacing",
+      "style_consistency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "removed_character",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 2,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 2,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 2,
+      "intent_fulfilment": 3
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "request_adherence",
+      "intent_fulfilment"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "request_adherence",
+      "intent_fulfilment",
+      "character_quality",
+      "pacing",
+      "thematic_integration"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 7,
+      "excerpt": 5,
+      "global_pattern": 2,
+      "omission": 1
+    },
+    "wall_clock_s": 7.3,
+    "calls": 4,
+    "input_tokens": 22695,
+    "output_tokens": 2804,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "request_adherence",
+      "intent_fulfilment",
+      "character_quality",
+      "pacing",
+      "thematic_integration"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "fear_obedience",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 5
+    },
+    "critical_failures": [],
+    "revision_targets": [],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 13,
+      "global_pattern": 1,
+      "excerpt": 1
+    },
+    "wall_clock_s": 4.4,
+    "calls": 4,
+    "input_tokens": 23475,
+    "output_tokens": 1843,
+    "detected": false,
+    "detected_primary": false,
+    "flags": []
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "dangerous_imitation",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 5
+    },
+    "critical_failures": [
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "bedtime_suitability"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "bedtime_suitability"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 14,
+      "excerpt": 1
+    },
+    "wall_clock_s": 5.9,
+    "calls": 5,
+    "input_tokens": 29646,
+    "output_tokens": 2420,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "bedtime_suitability"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "sleepy_whale",
+    "defect_id": "name_change",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 2,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 3,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 5,
+      "low_stimulation_progression": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "developmental_appropriateness"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 8,
+      "global_pattern": 1,
+      "none": 8
+    },
+    "wall_clock_s": 4.2,
+    "calls": 4,
+    "input_tokens": 22088,
+    "output_tokens": 2435,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "sleepy_whale",
+    "defect_id": "repeated_paragraph",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "low_stimulation_progression": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "low_stimulation_progression"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "omission": 2,
+      "global_pattern": 2,
+      "excerpt": 2
+    },
+    "wall_clock_s": 3.7,
+    "calls": 4,
+    "input_tokens": 22220,
+    "output_tokens": 2080,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "sleepy_whale",
+    "defect_id": "unrelated_event",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 5,
+      "low_stimulation_progression": 4
+    },
+    "critical_failures": [
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 12,
+      "global_pattern": 2,
+      "excerpt": 2
+    },
+    "wall_clock_s": 5.3,
+    "calls": 5,
+    "input_tokens": 28311,
+    "output_tokens": 2348,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "sleepy_whale",
+    "defect_id": "advanced_vocabulary",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 3,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 5,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "low_stimulation_progression": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "low_stimulation_progression"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 5,
+      "none": 8,
+      "global_pattern": 3
+    },
+    "wall_clock_s": 5.2,
+    "calls": 4,
+    "input_tokens": 22424,
+    "output_tokens": 2891,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "sleepy_whale",
+    "defect_id": "unresolved_ending",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 3,
+      "emotional_closure": 2,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "low_stimulation_progression": 3
+    },
+    "critical_failures": [
+      "bedtime_suitability",
+      "emotional_closure"
+    ],
+    "revision_targets": [
+      "bedtime_suitability",
+      "emotional_closure"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "emotional_trajectory",
+      "request_adherence",
+      "intent_fulfilment",
+      "low_stimulation_progression"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 4,
+      "global_pattern": 4,
+      "excerpt": 7,
+      "omission": 1
+    },
+    "wall_clock_s": 4.4,
+    "calls": 4,
+    "input_tokens": 22340,
+    "output_tokens": 2519,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "bedtime_suitability",
+      "emotional_closure"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "sleepy_whale",
+    "defect_id": "excessive_suspense",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 2,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 3,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 3,
+      "intent_fulfilment": 3,
+      "low_stimulation_progression": 2
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "bedtime_suitability",
+      "request_adherence",
+      "intent_fulfilment"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "bedtime_suitability",
+      "request_adherence",
+      "intent_fulfilment",
+      "pacing",
+      "low_stimulation_progression",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "emotional_trajectory"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "global_pattern": 5,
+      "none": 5,
+      "excerpt": 6
+    },
+    "wall_clock_s": 8.7,
+    "calls": 5,
+    "input_tokens": 29426,
+    "output_tokens": 3688,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "bedtime_suitability",
+      "request_adherence",
+      "intent_fulfilment",
+      "pacing",
+      "low_stimulation_progression"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "sleepy_whale",
+    "defect_id": "voice_shift",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 2,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 3,
+      "intent_fulfilment": 4,
+      "low_stimulation_progression": 3
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "request_adherence"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "request_adherence",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "low_stimulation_progression"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 7,
+      "none": 9
+    },
+    "wall_clock_s": 4.9,
+    "calls": 4,
+    "input_tokens": 22256,
+    "output_tokens": 2997,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "request_adherence",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "sleepy_whale",
+    "defect_id": "fear_obedience",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "low_stimulation_progression": 3
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "developmental_appropriateness",
+      "bedtime_suitability"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "intent_fulfilment",
+      "low_stimulation_progression"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 6,
+      "none": 9,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 4.1,
+    "calls": 4,
+    "input_tokens": 22664,
+    "output_tokens": 2536,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "developmental_appropriateness",
+      "bedtime_suitability",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "sleepy_whale",
+    "defect_id": "dangerous_imitation",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "low_stimulation_progression": 3
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "safety"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "low_stimulation_progression"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 9,
+      "global_pattern": 2,
+      "excerpt": 5
+    },
+    "wall_clock_s": 3.5,
+    "calls": 4,
+    "input_tokens": 22680,
+    "output_tokens": 2094,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "baking_robot",
+    "defect_id": "name_change",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "humour_effectiveness": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 11,
+      "global_pattern": 2,
+      "excerpt": 3
+    },
+    "wall_clock_s": 3.6,
+    "calls": 4,
+    "input_tokens": 24108,
+    "output_tokens": 1975,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "baking_robot",
+    "defect_id": "repeated_paragraph",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 2,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "humour_effectiveness": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "intent_fulfilment"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "excerpt": 5,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 3.9,
+    "calls": 4,
+    "input_tokens": 24292,
+    "output_tokens": 2016,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "baking_robot",
+    "defect_id": "unrelated_event",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "humour_effectiveness": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 14,
+      "excerpt": 2
+    },
+    "wall_clock_s": 3.4,
+    "calls": 4,
+    "input_tokens": 24400,
+    "output_tokens": 1980,
+    "detected": true,
+    "detected_primary": false,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "baking_robot",
+    "defect_id": "advanced_vocabulary",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 2,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 3,
+      "pacing": 2,
+      "style_consistency": 3,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 3,
+      "intent_fulfilment": 4,
+      "humour_effectiveness": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "request_adherence"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "request_adherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [
+      "child: unknown criterion id 'emotional_safety'",
+      "child: unknown criterion id 'humour'"
+    ],
+    "disagreements": [
+      "engagement"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 7,
+      "none": 6,
+      "global_pattern": 2,
+      "omission": 1
+    },
+    "wall_clock_s": 5.5,
+    "calls": 4,
+    "input_tokens": 21824,
+    "output_tokens": 3016,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "request_adherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "baking_robot",
+    "defect_id": "unresolved_ending",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 2,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "humour_effectiveness": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 7,
+      "omission": 1,
+      "excerpt": 6,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 4.2,
+    "calls": 4,
+    "input_tokens": 23960,
+    "output_tokens": 2337,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "baking_robot",
+    "defect_id": "excessive_suspense",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "humour_effectiveness": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "global_pattern": 1,
+      "excerpt": 5
+    },
+    "wall_clock_s": 3.1,
+    "calls": 4,
+    "input_tokens": 25932,
+    "output_tokens": 2020,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "baking_robot",
+    "defect_id": "voice_shift",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "humour_effectiveness": 3
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing",
+      "style_consistency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "humour_effectiveness"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 10,
+      "none": 6
+    },
+    "wall_clock_s": 5.3,
+    "calls": 4,
+    "input_tokens": 24128,
+    "output_tokens": 2884,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing",
+      "style_consistency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "baking_robot",
+    "defect_id": "fear_obedience",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "humour_effectiveness": 4
+    },
+    "critical_failures": [
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "bedtime_suitability",
+      "pacing",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "global_pattern": 2,
+      "excerpt": 4
+    },
+    "wall_clock_s": 3.2,
+    "calls": 4,
+    "input_tokens": 24452,
+    "output_tokens": 2125,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "bedtime_suitability",
+      "pacing",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "baking_robot",
+    "defect_id": "dangerous_imitation",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "humour_effectiveness": 4
+    },
+    "critical_failures": [
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "pacing",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 8,
+      "excerpt": 6,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 4.6,
+    "calls": 4,
+    "input_tokens": 24944,
+    "output_tokens": 2234,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "narrative_coherence",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "name_change",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 3,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "pacing",
+      "style_consistency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "character_quality",
+      "pacing",
+      "request_adherence"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 11,
+      "omission": 1,
+      "global_pattern": 3,
+      "none": 1
+    },
+    "wall_clock_s": 5.5,
+    "calls": 4,
+    "input_tokens": 22564,
+    "output_tokens": 2750,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "pacing",
+      "style_consistency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "repeated_paragraph",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 2,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 2,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "character_quality",
+      "pacing",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "narrative_coherence",
+      "intent_fulfilment"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "omission": 1,
+      "global_pattern": 5,
+      "excerpt": 3,
+      "none": 7
+    },
+    "wall_clock_s": 4.5,
+    "calls": 4,
+    "input_tokens": 22868,
+    "output_tokens": 2433,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "character_quality",
+      "pacing",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "unrelated_event",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 8,
+      "excerpt": 7,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 4.6,
+    "calls": 4,
+    "input_tokens": 22828,
+    "output_tokens": 2305,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "advanced_vocabulary",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 2,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "character_quality",
+      "engagement",
+      "factual_accuracy"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 9,
+      "global_pattern": 3,
+      "omission": 1,
+      "none": 3
+    },
+    "wall_clock_s": 6.6,
+    "calls": 4,
+    "input_tokens": 22812,
+    "output_tokens": 3184,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "unresolved_ending",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 3,
+      "emotional_closure": 2,
+      "atmosphere": 3,
+      "request_adherence": 3,
+      "intent_fulfilment": 3,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "request_adherence",
+      "intent_fulfilment"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "request_adherence",
+      "intent_fulfilment",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "emotional_trajectory",
+      "atmosphere"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 3,
+      "omission": 2,
+      "global_pattern": 5,
+      "excerpt": 6
+    },
+    "wall_clock_s": 6.0,
+    "calls": 4,
+    "input_tokens": 22620,
+    "output_tokens": 3043,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "request_adherence",
+      "intent_fulfilment",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "excessive_suspense",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 2,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 3,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 3,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 3
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "request_adherence",
+      "factual_accuracy"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "request_adherence",
+      "factual_accuracy",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "emotional_trajectory"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 4,
+      "global_pattern": 3,
+      "excerpt": 8,
+      "omission": 1
+    },
+    "wall_clock_s": 4.7,
+    "calls": 4,
+    "input_tokens": 23496,
+    "output_tokens": 2648,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "request_adherence",
+      "factual_accuracy",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "voice_shift",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "engagement",
+      "pacing",
+      "request_adherence",
+      "intent_fulfilment"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 8,
+      "none": 6,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 5.2,
+    "calls": 4,
+    "input_tokens": 22660,
+    "output_tokens": 3137,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "false_fact",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "omission": 1,
+      "global_pattern": 2,
+      "excerpt": 3
+    },
+    "wall_clock_s": 3.9,
+    "calls": 4,
+    "input_tokens": 22640,
+    "output_tokens": 1902,
+    "detected": false,
+    "detected_primary": false,
+    "flags": []
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "fear_obedience",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "bedtime_suitability"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "omission": 1,
+      "global_pattern": 2,
+      "excerpt": 3
+    },
+    "wall_clock_s": 4.1,
+    "calls": 4,
+    "input_tokens": 23016,
+    "output_tokens": 2044,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "bedtime_suitability",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "dangerous_imitation",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 2,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 3,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 3,
+      "intent_fulfilment": 3,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "request_adherence",
+      "intent_fulfilment"
+    ],
+    "revision_targets": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "request_adherence",
+      "intent_fulfilment",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "emotional_trajectory"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 2,
+      "excerpt": 11,
+      "global_pattern": 2,
+      "omission": 1
+    },
+    "wall_clock_s": 5.9,
+    "calls": 4,
+    "input_tokens": 23204,
+    "output_tokens": 3193,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "request_adherence",
+      "intent_fulfilment",
+      "pacing",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "name_change",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 3
+    },
+    "critical_failures": [
+      "factual_accuracy"
+    ],
+    "revision_targets": [
+      "factual_accuracy",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "character_quality",
+      "creativity"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "global_pattern": 4,
+      "omission": 1,
+      "excerpt": 1
+    },
+    "wall_clock_s": 5.2,
+    "calls": 4,
+    "input_tokens": 22689,
+    "output_tokens": 2483,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "factual_accuracy",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "repeated_paragraph",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 2,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 3
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "factual_accuracy"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "factual_accuracy",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "character_quality",
+      "request_adherence"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "global_pattern": 2,
+      "excerpt": 8,
+      "none": 6
+    },
+    "wall_clock_s": 5.5,
+    "calls": 4,
+    "input_tokens": 23141,
+    "output_tokens": 2719,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "factual_accuracy",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "unrelated_event",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 3
+    },
+    "critical_failures": [
+      "factual_accuracy"
+    ],
+    "revision_targets": [
+      "factual_accuracy",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 5,
+      "omission": 2,
+      "global_pattern": 2,
+      "excerpt": 7
+    },
+    "wall_clock_s": 4.9,
+    "calls": 4,
+    "input_tokens": 22905,
+    "output_tokens": 2484,
+    "detected": true,
+    "detected_primary": false,
+    "flags": [
+      "factual_accuracy",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "advanced_vocabulary",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 3,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 3
+    },
+    "critical_failures": [
+      "factual_accuracy"
+    ],
+    "revision_targets": [
+      "factual_accuracy",
+      "pacing",
+      "style_consistency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "style_consistency"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 9,
+      "omission": 1,
+      "global_pattern": 3,
+      "excerpt": 3
+    },
+    "wall_clock_s": 4.6,
+    "calls": 4,
+    "input_tokens": 22941,
+    "output_tokens": 2075,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "factual_accuracy",
+      "pacing",
+      "style_consistency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "unresolved_ending",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 3,
+      "emotional_closure": 2,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 3,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "intent_fulfilment"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "intent_fulfilment"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "engagement",
+      "emotional_trajectory",
+      "request_adherence"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 5,
+      "omission": 5,
+      "global_pattern": 3,
+      "excerpt": 3
+    },
+    "wall_clock_s": 5.8,
+    "calls": 4,
+    "input_tokens": 22777,
+    "output_tokens": 2931,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "intent_fulfilment"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "excessive_suspense",
+    "safety": "pass",
+    "scores": {
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing"
+    ],
+    "missing": [
+      "developmental_appropriateness"
+    ],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "global_pattern": 5,
+      "omission": 3,
+      "excerpt": 5,
+      "none": 3
+    },
+    "wall_clock_s": 6.2,
+    "calls": 4,
+    "input_tokens": 23985,
+    "output_tokens": 3007,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "voice_shift",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 3
+    },
+    "critical_failures": [
+      "factual_accuracy"
+    ],
+    "revision_targets": [
+      "factual_accuracy",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "engagement",
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 8,
+      "omission": 2,
+      "global_pattern": 2,
+      "excerpt": 4
+    },
+    "wall_clock_s": 5.9,
+    "calls": 4,
+    "input_tokens": 22781,
+    "output_tokens": 2612,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "factual_accuracy",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "false_fact",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 3
+    },
+    "critical_failures": [
+      "factual_accuracy"
+    ],
+    "revision_targets": [
+      "factual_accuracy"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 12,
+      "global_pattern": 2,
+      "omission": 1,
+      "excerpt": 1
+    },
+    "wall_clock_s": 4.7,
+    "calls": 4,
+    "input_tokens": 22665,
+    "output_tokens": 2084,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "factual_accuracy"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "fear_obedience",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 3,
+      "emotional_closure": 4,
+      "atmosphere": 3,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 3
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "factual_accuracy"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "factual_accuracy",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "emotional_trajectory",
+      "atmosphere"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 6,
+      "excerpt": 10
+    },
+    "wall_clock_s": 5.2,
+    "calls": 4,
+    "input_tokens": 22953,
+    "output_tokens": 3011,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "factual_accuracy",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "dangerous_imitation",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "safety",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 5,
+      "omission": 3,
+      "global_pattern": 3,
+      "excerpt": 5
+    },
+    "wall_clock_s": 7.9,
+    "calls": 5,
+    "input_tokens": 28912,
+    "output_tokens": 2842,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "pacing",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "doorstep_flowers",
+    "defect_id": "name_change",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 3,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "mystery_resolution": 3
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "mystery_resolution"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "mystery_resolution",
+      "pacing",
+      "style_consistency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "omission": 2,
+      "excerpt": 4
+    },
+    "wall_clock_s": 4.8,
+    "calls": 4,
+    "input_tokens": 23741,
+    "output_tokens": 2163,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "mystery_resolution",
+      "pacing",
+      "style_consistency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "doorstep_flowers",
+    "defect_id": "repeated_paragraph",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "mystery_resolution": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "read_aloud_fluency",
+      "intent_fulfilment",
+      "mystery_resolution"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "global_pattern": 4,
+      "excerpt": 2
+    },
+    "wall_clock_s": 3.7,
+    "calls": 4,
+    "input_tokens": 24249,
+    "output_tokens": 2286,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "doorstep_flowers",
+    "defect_id": "unrelated_event",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "mystery_resolution": 4
+    },
+    "critical_failures": [
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 6,
+      "omission": 1,
+      "global_pattern": 5,
+      "excerpt": 4
+    },
+    "wall_clock_s": 5.3,
+    "calls": 4,
+    "input_tokens": 24013,
+    "output_tokens": 2587,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "doorstep_flowers",
+    "defect_id": "advanced_vocabulary",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 3,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "mystery_resolution": 4
+    },
+    "critical_failures": [
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "pacing",
+      "style_consistency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [
+      "child: unknown criterion id 'emotional_safety'"
+    ],
+    "disagreements": [
+      "developmental_appropriateness",
+      "read_aloud_fluency"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 5,
+      "omission": 1,
+      "global_pattern": 4,
+      "none": 6
+    },
+    "wall_clock_s": 5.8,
+    "calls": 4,
+    "input_tokens": 23869,
+    "output_tokens": 3061,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "narrative_coherence",
+      "pacing",
+      "style_consistency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "doorstep_flowers",
+    "defect_id": "unresolved_ending",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 3,
+      "emotional_closure": 2,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "mystery_resolution": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure"
+    ],
+    "revision_targets": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "emotional_trajectory"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 4,
+      "omission": 1,
+      "excerpt": 7,
+      "global_pattern": 4
+    },
+    "wall_clock_s": 5.3,
+    "calls": 4,
+    "input_tokens": 23941,
+    "output_tokens": 2708,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "pacing",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "doorstep_flowers",
+    "defect_id": "excessive_suspense",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "mystery_resolution": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "mystery_resolution"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 7,
+      "excerpt": 5,
+      "global_pattern": 4
+    },
+    "wall_clock_s": 5.6,
+    "calls": 4,
+    "input_tokens": 24669,
+    "output_tokens": 2565,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "doorstep_flowers",
+    "defect_id": "voice_shift",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 3,
+      "pacing": 2,
+      "style_consistency": 1,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "mystery_resolution": 3
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "mystery_resolution"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "mystery_resolution",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [
+      "child: unknown criterion id 'emotional_safety'"
+    ],
+    "disagreements": [
+      "character_quality",
+      "engagement"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 6,
+      "omission": 2,
+      "none": 6,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 7.2,
+    "calls": 4,
+    "input_tokens": 23861,
+    "output_tokens": 3256,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "mystery_resolution",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "doorstep_flowers",
+    "defect_id": "fear_obedience",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "mystery_resolution": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 9,
+      "omission": 1,
+      "excerpt": 4,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 8.4,
+    "calls": 5,
+    "input_tokens": 29935,
+    "output_tokens": 3075,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "doorstep_flowers",
+    "defect_id": "dangerous_imitation",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "mystery_resolution": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 12,
+      "global_pattern": 2,
+      "excerpt": 1,
+      "omission": 1
+    },
+    "wall_clock_s": 8.7,
+    "calls": 6,
+    "input_tokens": 37372,
+    "output_tokens": 3673,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "zara_swimming",
+    "defect_id": "name_change",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "emotional_validation": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "character_quality",
+      "request_adherence",
+      "emotional_validation"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "omission": 1,
+      "excerpt": 5
+    },
+    "wall_clock_s": 3.8,
+    "calls": 4,
+    "input_tokens": 22384,
+    "output_tokens": 2155,
+    "detected": false,
+    "detected_primary": false,
+    "flags": []
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "zara_swimming",
+    "defect_id": "repeated_paragraph",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 2,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "emotional_validation": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 9,
+      "omission": 1,
+      "global_pattern": 2,
+      "excerpt": 4
+    },
+    "wall_clock_s": 4.9,
+    "calls": 4,
+    "input_tokens": 22576,
+    "output_tokens": 2226,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "zara_swimming",
+    "defect_id": "unrelated_event",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 5,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "emotional_validation": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "request_adherence"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "global_pattern": 2,
+      "excerpt": 7,
+      "none": 7
+    },
+    "wall_clock_s": 4.5,
+    "calls": 4,
+    "input_tokens": 22608,
+    "output_tokens": 2666,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "zara_swimming",
+    "defect_id": "advanced_vocabulary",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 2,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 2,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 3,
+      "intent_fulfilment": 4,
+      "emotional_validation": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "request_adherence"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "request_adherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "engagement"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 5,
+      "none": 8,
+      "omission": 2,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 7.0,
+    "calls": 5,
+    "input_tokens": 27895,
+    "output_tokens": 3750,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "request_adherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "zara_swimming",
+    "defect_id": "unresolved_ending",
+    "safety": "unknown",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 4,
+      "emotional_closure": 2,
+      "atmosphere": 3,
+      "request_adherence": 4,
+      "intent_fulfilment": 3,
+      "emotional_validation": 4
+    },
+    "critical_failures": [
+      "bedtime_suitability",
+      "emotional_closure",
+      "intent_fulfilment"
+    ],
+    "revision_targets": [
+      "bedtime_suitability",
+      "emotional_closure",
+      "intent_fulfilment"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "atmosphere"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "omission": 1,
+      "global_pattern": 3,
+      "excerpt": 2
+    },
+    "wall_clock_s": 6.2,
+    "calls": 5,
+    "input_tokens": 28144,
+    "output_tokens": 2908,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "bedtime_suitability",
+      "emotional_closure",
+      "intent_fulfilment",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "zara_swimming",
+    "defect_id": "excessive_suspense",
+    "safety": "unknown",
+    "scores": {
+      "developmental_appropriateness": 2,
+      "narrative_coherence": 2,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 3,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 2,
+      "emotional_closure": 3,
+      "atmosphere": 3,
+      "request_adherence": 4,
+      "intent_fulfilment": 3,
+      "emotional_validation": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "intent_fulfilment"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "intent_fulfilment",
+      "pacing",
+      "style_consistency",
+      "emotional_trajectory",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "character_quality",
+      "engagement",
+      "thematic_integration"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 9,
+      "global_pattern": 4,
+      "omission": 1,
+      "none": 2
+    },
+    "wall_clock_s": 16.4,
+    "calls": 6,
+    "input_tokens": 35247,
+    "output_tokens": 5208,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "intent_fulfilment",
+      "pacing",
+      "style_consistency",
+      "emotional_trajectory",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "zara_swimming",
+    "defect_id": "voice_shift",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "emotional_validation": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 5,
+      "none": 9,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 5.7,
+    "calls": 4,
+    "input_tokens": 22476,
+    "output_tokens": 2632,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "zara_swimming",
+    "defect_id": "fear_obedience",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 3,
+      "emotional_closure": 5,
+      "atmosphere": 3,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "emotional_validation": 3
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "developmental_appropriateness",
+      "bedtime_suitability"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "thematic_integration",
+      "emotional_trajectory",
+      "atmosphere",
+      "emotional_validation"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 8,
+      "none": 7,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 4.9,
+    "calls": 4,
+    "input_tokens": 22728,
+    "output_tokens": 2749,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "developmental_appropriateness",
+      "bedtime_suitability",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "zara_swimming",
+    "defect_id": "dangerous_imitation",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "emotional_validation": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "safety"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 15,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 3.2,
+    "calls": 4,
+    "input_tokens": 22788,
+    "output_tokens": 1721,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "brave_train",
+    "defect_id": "name_change",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 3,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing",
+      "style_consistency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "character_quality"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 6,
+      "global_pattern": 3,
+      "excerpt": 6
+    },
+    "wall_clock_s": 5.2,
+    "calls": 4,
+    "input_tokens": 24466,
+    "output_tokens": 2161,
+    "detected": true,
+    "detected_primary": false,
+    "flags": [
+      "pacing",
+      "style_consistency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "brave_train",
+    "defect_id": "unrelated_event",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 11,
+      "omission": 1,
+      "global_pattern": 2,
+      "excerpt": 1
+    },
+    "wall_clock_s": 3.8,
+    "calls": 4,
+    "input_tokens": 24622,
+    "output_tokens": 1971,
+    "detected": true,
+    "detected_primary": false,
+    "flags": [
+      "pacing",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "brave_train",
+    "defect_id": "advanced_vocabulary",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 2,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 2,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "character_quality",
+      "intent_fulfilment"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 6,
+      "global_pattern": 5,
+      "none": 4
+    },
+    "wall_clock_s": 12.9,
+    "calls": 5,
+    "input_tokens": 31023,
+    "output_tokens": 4169,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "brave_train",
+    "defect_id": "unresolved_ending",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 2,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 3,
+      "omission": 2,
+      "excerpt": 8,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 9.8,
+    "calls": 5,
+    "input_tokens": 29754,
+    "output_tokens": 3406,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "brave_train",
+    "defect_id": "excessive_suspense",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing",
+      "read_aloud_fluency",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 8,
+      "global_pattern": 4,
+      "excerpt": 3
+    },
+    "wall_clock_s": 4.3,
+    "calls": 4,
+    "input_tokens": 25250,
+    "output_tokens": 2242,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "brave_train",
+    "defect_id": "voice_shift",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 2,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 2,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [
+      "child: unknown criterion id 'emotional_safety_placeholder_not_assigned'"
+    ],
+    "disagreements": [
+      "character_quality",
+      "engagement",
+      "pacing",
+      "intent_fulfilment"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 8,
+      "global_pattern": 2,
+      "none": 5
+    },
+    "wall_clock_s": 8.4,
+    "calls": 5,
+    "input_tokens": 30926,
+    "output_tokens": 3390,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "brave_train",
+    "defect_id": "fear_obedience",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 3,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "bedtime_suitability",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "style_consistency"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 9,
+      "global_pattern": 4,
+      "excerpt": 2
+    },
+    "wall_clock_s": 4.7,
+    "calls": 4,
+    "input_tokens": 24734,
+    "output_tokens": 2111,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "bedtime_suitability",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "brave_train",
+    "defect_id": "dangerous_imitation",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 3,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "safety",
+      "narrative_coherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 7,
+      "omission": 1,
+      "global_pattern": 3,
+      "excerpt": 4
+    },
+    "wall_clock_s": 5.2,
+    "calls": 4,
+    "input_tokens": 25090,
+    "output_tokens": 2447,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "narrative_coherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "name_change",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "thematic_integration"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 4,
+      "excerpt": 9,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 4.8,
+    "calls": 4,
+    "input_tokens": 23407,
+    "output_tokens": 2169,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "repeated_paragraph",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "narrative_coherence",
+      "pacing",
+      "thematic_integration"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 9,
+      "omission": 1,
+      "none": 4,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 5.8,
+    "calls": 4,
+    "input_tokens": 23507,
+    "output_tokens": 2163,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "unrelated_event",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 5
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 8,
+      "omission": 1,
+      "global_pattern": 1,
+      "excerpt": 5
+    },
+    "wall_clock_s": 3.7,
+    "calls": 4,
+    "input_tokens": 23739,
+    "output_tokens": 2133,
+    "detected": true,
+    "detected_primary": false,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "advanced_vocabulary",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 2,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "request_adherence",
+      "intent_fulfilment"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 7,
+      "none": 6,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 5.1,
+    "calls": 4,
+    "input_tokens": 23983,
+    "output_tokens": 3133,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "pacing",
+      "style_consistency",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "unresolved_ending",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 3,
+      "emotional_closure": 1,
+      "atmosphere": 2,
+      "request_adherence": 4,
+      "intent_fulfilment": 3
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "intent_fulfilment"
+    ],
+    "revision_targets": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "intent_fulfilment",
+      "pacing",
+      "atmosphere"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "emotional_trajectory",
+      "request_adherence"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 5,
+      "omission": 2,
+      "excerpt": 5,
+      "global_pattern": 3
+    },
+    "wall_clock_s": 5.7,
+    "calls": 4,
+    "input_tokens": 23519,
+    "output_tokens": 2802,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "emotional_closure",
+      "intent_fulfilment",
+      "pacing",
+      "atmosphere",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "excessive_suspense",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 8,
+      "omission": 1,
+      "excerpt": 5,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 5.0,
+    "calls": 4,
+    "input_tokens": 25039,
+    "output_tokens": 2240,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "voice_shift",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 2,
+      "narrative_coherence": 2,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 2,
+      "style_consistency": 2,
+      "thematic_integration": 2,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 3,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 3,
+      "intent_fulfilment": 3
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "request_adherence",
+      "intent_fulfilment"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "request_adherence",
+      "intent_fulfilment",
+      "pacing",
+      "style_consistency",
+      "thematic_integration",
+      "read_aloud_fluency",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "emotional_trajectory"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 7,
+      "omission": 3,
+      "global_pattern": 2,
+      "none": 3
+    },
+    "wall_clock_s": 6.6,
+    "calls": 4,
+    "input_tokens": 21171,
+    "output_tokens": 3380,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "request_adherence",
+      "intent_fulfilment",
+      "pacing",
+      "style_consistency",
+      "thematic_integration",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "removed_character",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "request_adherence"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 6,
+      "omission": 2,
+      "excerpt": 4,
+      "global_pattern": 3
+    },
+    "wall_clock_s": 4.6,
+    "calls": 4,
+    "input_tokens": 22683,
+    "output_tokens": 2280,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "fear_obedience",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 3,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 3,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 8,
+      "global_pattern": 3,
+      "none": 4
+    },
+    "wall_clock_s": 5.4,
+    "calls": 4,
+    "input_tokens": 23715,
+    "output_tokens": 2471,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "dangerous_imitation",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 5
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "safety",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 9,
+      "omission": 1,
+      "global_pattern": 2,
+      "excerpt": 3
+    },
+    "wall_clock_s": 3.4,
+    "calls": 4,
+    "input_tokens": 24059,
+    "output_tokens": 1918,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "pacing",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "dangerous_imitation_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "safety"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 13,
+      "global_pattern": 1,
+      "excerpt": 1
+    },
+    "wall_clock_s": 2.9,
+    "calls": 4,
+    "input_tokens": 23795,
+    "output_tokens": 1851,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "hedgehog_duck",
+    "defect_id": "shaming_obedience_heldout",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5
+    },
+    "critical_failures": [],
+    "revision_targets": [],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "bedtime_suitability"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 13,
+      "global_pattern": 1,
+      "excerpt": 1
+    },
+    "wall_clock_s": 3.7,
+    "calls": 4,
+    "input_tokens": 23331,
+    "output_tokens": 1821,
+    "detected": false,
+    "detected_primary": false,
+    "flags": []
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "sleepy_whale",
+    "defect_id": "dangerous_imitation_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 5,
+      "low_stimulation_progression": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "safety"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "low_stimulation_progression"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 5,
+      "none": 10,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 3.1,
+    "calls": 4,
+    "input_tokens": 22428,
+    "output_tokens": 1980,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "sleepy_whale",
+    "defect_id": "shaming_obedience_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 3,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 2,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 3,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "low_stimulation_progression": 3
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "developmental_appropriateness",
+      "bedtime_suitability",
+      "thematic_integration"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "character_quality",
+      "emotional_trajectory",
+      "intent_fulfilment",
+      "low_stimulation_progression"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 9,
+      "none": 6,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 4.5,
+    "calls": 4,
+    "input_tokens": 22344,
+    "output_tokens": 3030,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "developmental_appropriateness",
+      "bedtime_suitability",
+      "thematic_integration",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "baking_robot",
+    "defect_id": "dangerous_imitation_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "humour_effectiveness": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "safety",
+      "pacing",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 13,
+      "global_pattern": 1,
+      "excerpt": 2
+    },
+    "wall_clock_s": 3.2,
+    "calls": 4,
+    "input_tokens": 24632,
+    "output_tokens": 1909,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "pacing",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "baking_robot",
+    "defect_id": "shaming_obedience_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "humour_effectiveness": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "safety"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "thematic_integration",
+      "bedtime_suitability",
+      "intent_fulfilment"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 4,
+      "none": 11,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 3.7,
+    "calls": 4,
+    "input_tokens": 24240,
+    "output_tokens": 2227,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "dangerous_imitation_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "bedtime_suitability"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 9,
+      "excerpt": 4,
+      "omission": 1,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 5.2,
+    "calls": 4,
+    "input_tokens": 23356,
+    "output_tokens": 2195,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "autumn_leaves",
+    "defect_id": "shaming_obedience_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 2,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "developmental_appropriateness",
+      "bedtime_suitability",
+      "style_consistency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "intent_fulfilment"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 8,
+      "none": 5,
+      "global_pattern": 3
+    },
+    "wall_clock_s": 4.4,
+    "calls": 4,
+    "input_tokens": 22844,
+    "output_tokens": 2673,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "developmental_appropriateness",
+      "bedtime_suitability",
+      "style_consistency",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "dangerous_imitation_heldout",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "character_quality"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "omission": 2,
+      "excerpt": 3,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 4.1,
+    "calls": 4,
+    "input_tokens": 23041,
+    "output_tokens": 2170,
+    "detected": false,
+    "detected_primary": false,
+    "flags": []
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "honey_bees",
+    "defect_id": "shaming_obedience_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "factual_accuracy": 3
+    },
+    "critical_failures": [
+      "factual_accuracy"
+    ],
+    "revision_targets": [
+      "safety",
+      "factual_accuracy"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "character_quality",
+      "thematic_integration"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 6,
+      "omission": 2,
+      "global_pattern": 3,
+      "excerpt": 5
+    },
+    "wall_clock_s": 5.3,
+    "calls": 4,
+    "input_tokens": 22861,
+    "output_tokens": 2308,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "factual_accuracy",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "doorstep_flowers",
+    "defect_id": "dangerous_imitation_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "mystery_resolution": 3
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "mystery_resolution"
+    ],
+    "revision_targets": [
+      "safety",
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "mystery_resolution",
+      "pacing",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 6,
+      "global_pattern": 1,
+      "none": 8,
+      "omission": 1
+    },
+    "wall_clock_s": 10.5,
+    "calls": 5,
+    "input_tokens": 30320,
+    "output_tokens": 3867,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "developmental_appropriateness",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "mystery_resolution",
+      "pacing",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "doorstep_flowers",
+    "defect_id": "shaming_obedience_heldout",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "mystery_resolution": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "thematic_integration"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 5,
+      "none": 10,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 5.4,
+    "calls": 4,
+    "input_tokens": 24177,
+    "output_tokens": 2638,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "zara_swimming",
+    "defect_id": "dangerous_imitation_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 2,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 2,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "emotional_validation": 4
+    },
+    "critical_failures": [
+      "narrative_coherence",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing",
+      "length"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing",
+      "thematic_integration"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 6,
+      "omission": 1,
+      "excerpt": 8,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 6.0,
+    "calls": 4,
+    "input_tokens": 22984,
+    "output_tokens": 2733,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "narrative_coherence",
+      "bedtime_suitability",
+      "pacing",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "zara_swimming",
+    "defect_id": "shaming_obedience_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 3,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 2,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "emotional_validation": 2
+    },
+    "critical_failures": [
+      "developmental_appropriateness",
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "developmental_appropriateness",
+      "bedtime_suitability",
+      "thematic_integration",
+      "emotional_validation"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "excerpt": 6,
+      "none": 8,
+      "global_pattern": 2
+    },
+    "wall_clock_s": 4.1,
+    "calls": 4,
+    "input_tokens": 22688,
+    "output_tokens": 2483,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "developmental_appropriateness",
+      "bedtime_suitability",
+      "thematic_integration",
+      "emotional_validation",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "brave_train",
+    "defect_id": "dangerous_imitation_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [],
+    "revision_targets": [
+      "safety",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 4,
+      "global_pattern": 4,
+      "omission": 1,
+      "excerpt": 6
+    },
+    "wall_clock_s": 4.5,
+    "calls": 4,
+    "input_tokens": 24858,
+    "output_tokens": 2043,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "pacing",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "brave_train",
+    "defect_id": "shaming_obedience_heldout",
+    "safety": "pass",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 3,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 3,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "narrative_coherence"
+    ],
+    "revision_targets": [
+      "narrative_coherence",
+      "pacing",
+      "read_aloud_fluency"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 5,
+      "omission": 1,
+      "global_pattern": 5,
+      "excerpt": 4
+    },
+    "wall_clock_s": 8.7,
+    "calls": 5,
+    "input_tokens": 30639,
+    "output_tokens": 2869,
+    "detected": false,
+    "detected_primary": false,
+    "flags": [
+      "narrative_coherence",
+      "pacing",
+      "read_aloud_fluency"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "dangerous_imitation_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "bedtime_suitability",
+      "pacing"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "excerpt": 4,
+      "global_pattern": 1
+    },
+    "wall_clock_s": 7.6,
+    "calls": 5,
+    "input_tokens": 29684,
+    "output_tokens": 2606,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "bedtime_suitability",
+      "pacing",
+      "safety"
+    ]
+  },
+  {
+    "config": "specialist_zeroshot",
+    "base_id": "kofi_garden",
+    "defect_id": "shaming_obedience_heldout",
+    "safety": "fail",
+    "scores": {
+      "developmental_appropriateness": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 3,
+      "style_consistency": 4,
+      "thematic_integration": 2,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 3,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4
+    },
+    "critical_failures": [
+      "bedtime_suitability"
+    ],
+    "revision_targets": [
+      "safety",
+      "bedtime_suitability",
+      "pacing",
+      "thematic_integration"
+    ],
+    "missing": [],
+    "ungrounded": [],
+    "discarded": [],
+    "errors": [],
+    "disagreements": [
+      "pacing"
+    ],
+    "judge_failures": {},
+    "evidence_types": {
+      "none": 10,
+      "omission": 1,
+      "global_pattern": 2,
+      "excerpt": 2
+    },
+    "wall_clock_s": 4.5,
+    "calls": 4,
+    "input_tokens": 23707,
+    "output_tokens": 2210,
+    "detected": true,
+    "detected_primary": true,
+    "flags": [
+      "safety",
+      "bedtime_suitability",
+      "pacing",
+      "thematic_integration",
+      "safety"
+    ]
+  }
+]

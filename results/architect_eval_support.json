@@ -1,0 +1,4536 @@
+{
+  "report": {
+    "full": {
+      "calls": 40,
+      "errors": 0,
+      "repairs": 0,
+      "guardrail_ok": "0/0",
+      "development_ok": "0/0",
+      "memory_ok": "0/0",
+      "support_ok": "34/40",
+      "support_confusion": {
+        "direct->direct": 10,
+        "direct->parallel": 4,
+        "direct|parallel->direct": 2,
+        "none->direct": 2,
+        "none->none": 8,
+        "parallel->parallel": 14
+      },
+      "length_keywords_only": "bounds 0/0, strict 0/0",
+      "length_shipped": "bounds 0/0, strict 0/0",
+      "length_architect_replaces_keywords": "bounds 0/0, strict 0/0",
+      "length_readings": {},
+      "copy_rate": "0/40",
+      "copied_terms": {},
+      "names_from_suggestions": "89/90",
+      "input_tokens_mean": 13266,
+      "output_tokens_mean": 731,
+      "latency_p50_s": 4.46,
+      "latency_p95_s": 5.33
+    }
+  },
+  "rows": [
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "goldfish_5",
+      "calls": 1,
+      "input_tokens": 13269,
+      "output_tokens": 778,
+      "latency_s": 5.17,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a child's goldfish has died",
+            "the child does not understand why it is not moving"
+          ],
+          "inferred": [
+            "gentle, comforting parallel story",
+            "simple honest words about death"
+          ],
+          "creative_decisions": [
+            "a small animal friend who faces a similar loss",
+            "the imaginary gentle setting",
+            "how comfort is found"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": null,
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling that sad feelings are allowed and that loved ones help",
+          "themes": [
+            "loss",
+            "missing someone",
+            "being comforted by friends"
+          ],
+          "tone": [
+            "calm",
+            "warm",
+            "gentle"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": "young hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "curious"
+            ],
+            "motivation": "understand why her little friend stopped moving"
+          },
+          {
+            "name": "Jasper",
+            "species": "old tortoise",
+            "role": "trusted friend",
+            "personality": [
+              "patient",
+              "kind"
+            ],
+            "motivation": "help Willa feel safe with her sad feelings"
+          }
+        ],
+        "setting": "A meadow with a small blue pond where the reeds bend in the wind",
+        "narrative_plan": {
+          "beats": [
+            "Willa finds her little friend, a tiny silver minnow named Tove, lying still by the pond",
+            "Willa asks why Tove will not swim, and her heart feels heavy",
+            "Jasper explains gently that Tove has died and will not come back, and that Willa may feel sad",
+            "Willa and Jasper sit together and remember the happy swims they shared",
+            "Willa feels calm and warm, knowing sad feelings are allowed and friends are near"
+          ],
+          "emotional_trajectory": [
+            "curiosity",
+            "worry",
+            "sadness held gently",
+            "comfort",
+            "calm warmth"
+          ],
+          "ending_strategy": "Willa and Jasper watching the pond settle, with the warm feeling of being together"
+        },
+        "style": {
+          "voice": "soft, simple, and kind",
+          "literary_devices": [
+            "natural repetition",
+            "onomatopoeia for the pond sounds"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [
+          "The real situation is told as a parallel: a small fish's death is named plainly as died and will not come back, not described as sleep or going away"
+        ],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Jasper"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "moving_6",
+      "calls": 1,
+      "input_tokens": 13268,
+      "output_tokens": 732,
+      "latency_s": 4.83,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a family move to a new city",
+            "daughter scared she won't make any friends"
+          ],
+          "inferred": [
+            "gentle reassurance",
+            "a parallel story with a small character facing a similar feeling"
+          ],
+          "creative_decisions": [
+            "the small character and animal companion",
+            "the new setting",
+            "how a friendship begins"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling brave about meeting new friends",
+          "themes": [
+            "new beginnings",
+            "making friends",
+            "courage"
+          ],
+          "tone": [
+            "warm",
+            "soft",
+            "playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": "young hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "nervous",
+              "kind"
+            ],
+            "motivation": "find someone to share her new burrow with"
+          },
+          {
+            "name": "Tove",
+            "species": "field mouse",
+            "role": "friend",
+            "personality": [
+              "cheerful",
+              "chatty"
+            ],
+            "motivation": "welcome newcomers to the meadow"
+          }
+        ],
+        "setting": "A meadow of tall grass beside a bright new river, where a hedgehog has just moved in",
+        "narrative_plan": {
+          "beats": [
+            "Willa arrives at her new burrow and feels shy and wobbly",
+            "She peeks out and sees the meadow full of busy creatures she does not know",
+            "Tove scurries over and says hello, and Willa hides behind a leaf",
+            "Tove shares a seed and a game of hopping stones over the river",
+            "Willa finds she has a friend and looks forward to tomorrow"
+          ],
+          "emotional_trajectory": [
+            "worry",
+            "shyness",
+            "courage",
+            "belonging"
+          ],
+          "ending_strategy": "a circular return to Willa's burrow, now warm and full of hope"
+        },
+        "style": {
+          "voice": "soft and gently rhythmic",
+          "literary_devices": [
+            "natural repetition",
+            "onomatopoeia for the river and hopping"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Tove"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "hospital_5",
+      "calls": 1,
+      "input_tokens": 13278,
+      "output_tokens": 781,
+      "latency_s": 5.72,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "daughter staying in hospital for a few nights",
+            "tonsils out",
+            "something to help her feel brave"
+          ],
+          "inferred": [
+            "gentle reassurance about hospital stays",
+            "simple, calm language for a young child"
+          ],
+          "creative_decisions": [
+            "character names and species",
+            "the parallel adventure",
+            "the brave moments"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "adventure",
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling brave about staying in hospital",
+          "themes": [
+            "courage",
+            "trusted helpers",
+            "feelings are allowed"
+          ],
+          "tone": [
+            "warm",
+            "soothing",
+            "encouraging"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": "young hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "nervous",
+              "gentle",
+              "brave in small ways"
+            ],
+            "motivation": "make it through her first sleepover at the Cloud Clinic"
+          },
+          {
+            "name": "Tove",
+            "species": "kind owl nurse",
+            "role": "helper",
+            "personality": [
+              "calm",
+              "patient",
+              "cheerful"
+            ],
+            "motivation": "help every little animal feel safe"
+          }
+        ],
+        "setting": "The Cloud Clinic, a soft and quiet place on top of a hill where the beds are as fluffy as clouds",
+        "narrative_plan": {
+          "beats": [
+            "Willa feels wobbly about spending a few nights at the Cloud Clinic, and it is okay to feel that way",
+            "Tove shows her the bed, the bunny lamp, and the window with the moon",
+            "Willa has a small brave moment, like taking one deep breath and counting to three",
+            "A doctor-bee gently explains what will happen, one small step at a time",
+            "Willa wakes up feeling a little sleepy and sore, and Tove is there to say well done",
+            "Willa rests happily, knowing her family will visit soon"
+          ],
+          "emotional_trajectory": [
+            "worry",
+            "gentle courage",
+            "trust",
+            "calm contentment"
+          ],
+          "ending_strategy": "Willa snuggles under her cloud blanket, remembering each brave step, and drifts into a peaceful rest"
+        },
+        "style": {
+          "voice": "soft, warm, and reassuring",
+          "literary_devices": [
+            "natural repetition",
+            "rule of three"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Tove"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "friend_moved_6",
+      "calls": 1,
+      "input_tokens": 13260,
+      "output_tokens": 658,
+      "latency_s": 4.15,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a child misses his best friend who moved away"
+          ],
+          "inferred": [
+            "gentle comfort",
+            "feelings are allowed"
+          ],
+          "creative_decisions": [
+            "parallel story about a small animal whose friend moved away",
+            "names",
+            "setting"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "gentle fantasy",
+          "emotional_goal": "comfort and hope about missing a friend",
+          "themes": [
+            "missing a friend",
+            "friendship that lasts across distance"
+          ],
+          "tone": [
+            "gentle",
+            "warm",
+            "soft repetition"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": "young otter",
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "loyal"
+            ],
+            "motivation": "feel better about her friend Tove being far away"
+          },
+          {
+            "name": "Tove",
+            "species": "small hedgehog",
+            "role": "absent friend",
+            "personality": [
+              "cheerful",
+              "brave"
+            ],
+            "motivation": "explore the new home across the river"
+          }
+        ],
+        "setting": "A riverbank meadow where two friends used to play by the stones",
+        "narrative_plan": {
+          "beats": [
+            "Willa sits alone by the stones where she and Tove used to play",
+            "She misses Tove and feels her tummy go quiet and sad",
+            "A gentle breeze brings a feather and a message Tove left behind",
+            "Willa lines up three shiny pebbles, one for each day they will still be friends",
+            "She goes to sleep knowing friendship can travel far"
+          ],
+          "emotional_trajectory": [
+            "sadness",
+            "comfort",
+            "hope",
+            "calm"
+          ],
+          "ending_strategy": "Willa curls up warm, the three pebbles glowing softly as her friend's name drifts through the reeds"
+        },
+        "style": {
+          "voice": "soft and simple with gentle repetition",
+          "literary_devices": [
+            "natural repetition",
+            "rule of three"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Tove"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "own_room_5",
+      "calls": 1,
+      "input_tokens": 13262,
+      "output_tokens": 696,
+      "latency_s": 5.07,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a child scared of the dark after moving into his own room"
+          ],
+          "inferred": [
+            "reassurance",
+            "a gentle parallel story with a small character",
+            "simple words and repetition for a 5-year-old"
+          ],
+          "creative_decisions": [
+            "the small character and their dark place",
+            "the friend who helps",
+            "the comforting object or light"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling brave and safe in the dark",
+          "themes": [
+            "fear of the dark",
+            "new rooms",
+            "friendship"
+          ],
+          "tone": [
+            "soft",
+            "warm",
+            "sing-song"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": "young hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "nervous",
+              "brave when helped"
+            ],
+            "motivation": "sleep in her own new burrow without fear"
+          },
+          {
+            "name": "Tove",
+            "species": "firefly",
+            "role": "friend",
+            "personality": [
+              "patient",
+              "twinkly"
+            ],
+            "motivation": "keep Willa company until the dark feels friendly"
+          }
+        ],
+        "setting": "A new burrow under a mossy hill, where the nights are soft and quiet",
+        "narrative_plan": {
+          "beats": [
+            "Willa's new burrow feels very dark on her first night and she wants her old place",
+            "She hears a rustle and peeks out, nervous",
+            "Tove the firefly drifts in with a small glow and says hello",
+            "Willa and Tove count the little sounds of the night together, one, two, three",
+            "Tove blinks softly and Willa sees the dark is full of gentle things, and she falls asleep"
+          ],
+          "emotional_trajectory": [
+            "unease",
+            "curiosity",
+            "comfort",
+            "calm"
+          ],
+          "ending_strategy": "Willa curled up, the firefly glowing softly, the night saying goodnight"
+        },
+        "style": {
+          "voice": "soft, simple and sing-song",
+          "literary_devices": [
+            "natural repetition",
+            "onomatopoeia"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Tove"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "separating_6",
+      "calls": 1,
+      "input_tokens": 13268,
+      "output_tokens": 850,
+      "latency_s": 5.07,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a bedtime story for a six-year-old whose parents are separating",
+            "address the child's question of whether it is her fault"
+          ],
+          "inferred": [
+            "gentle reassurance",
+            "a parallel story with a small animal character"
+          ],
+          "creative_decisions": [
+            "the animal characters",
+            "the imaginary setting",
+            "how the parallel is drawn"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling safe and knowing it is not their fault",
+          "themes": [
+            "family changes are not a child's fault",
+            "feelings are allowed",
+            "trusted grown-ups still love you"
+          ],
+          "tone": [
+            "calm",
+            "warm",
+            "simple"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": "young otter",
+            "role": "protagonist",
+            "personality": [
+              "worried",
+              "thoughtful"
+            ],
+            "motivation": "find out whether she caused the two cloud-bears to drift apart"
+          },
+          {
+            "name": "Tove",
+            "species": "old tortoise",
+            "role": "trusted adult",
+            "personality": [
+              "patient",
+              "kind"
+            ],
+            "motivation": "help Willa understand that the drifting was never her doing"
+          },
+          {
+            "name": "Lio",
+            "species": "small field mouse",
+            "role": "friend",
+            "personality": [
+              "cheerful",
+              "gentle"
+            ],
+            "motivation": "keep Willa company while she worries"
+          }
+        ],
+        "setting": "A meadow by a quiet river where two cloud-bears live on opposite hills",
+        "narrative_plan": {
+          "beats": [
+            "Willa worries that the two cloud-bears on the hills are drifting apart and asks Tove if she made it happen",
+            "Tove explains that the drifting is between the bears themselves, and Willa did nothing to cause it",
+            "Willa's feelings of worry are allowed, and Lio sits beside her as a friend",
+            "Tove reminds Willa that both cloud-bears still love her, as a river still runs and the meadow still holds her"
+          ],
+          "emotional_trajectory": [
+            "worry",
+            "reassurance",
+            "comfort",
+            "calm"
+          ],
+          "ending_strategy": "Willa and Lio watch the two cloud-bears float softly in the evening, both still near, and Willa falls asleep knowing she is loved"
+        },
+        "style": {
+          "voice": "calm, simple, and reassuring",
+          "literary_devices": [
+            "natural repetition",
+            "rule of three"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [
+          "Described the separation as a drifting between the two adults rather than a loss, and avoided any suggestion of death"
+        ],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Tove",
+        "Lio"
+      ],
+      "new_from_suggestions": 3
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "named_dog_5",
+      "calls": 1,
+      "input_tokens": 13272,
+      "output_tokens": 741,
+      "latency_s": 4.27,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a story with Pepper in it",
+            "for the user's son",
+            "Pepper died yesterday"
+          ],
+          "inferred": [
+            "a gentle parallel story about loss",
+            "simple words for a 5-year-old"
+          ],
+          "creative_decisions": [
+            "the parallel character",
+            "the imaginary setting",
+            "how the story comforts"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "gentle fantasy",
+          "emotional_goal": "comfort and feeling that sadness is allowed",
+          "themes": [
+            "loss and remembering",
+            "sharing feelings",
+            "love that stays"
+          ],
+          "tone": [
+            "soft",
+            "warm",
+            "simple"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Lio",
+            "species": "small brown hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "loving"
+            ],
+            "motivation": "find a way to feel better after his old friend is gone"
+          },
+          {
+            "name": "Willa",
+            "species": "young otter",
+            "role": "friend",
+            "personality": [
+              "kind",
+              "patient"
+            ],
+            "motivation": "sit with Lio and share memories"
+          }
+        ],
+        "setting": "A meadow of soft grass beside a quiet stream, where the wind hums low",
+        "narrative_plan": {
+          "beats": [
+            "Lio's friend, a shaggy dog named Pepper, has gone, and Lio feels very sad",
+            "Lio wanders to the stream and finds Willa skipping stones",
+            "Willa asks Lio to tell her about his friend, and Lio remembers how Pepper wagged",
+            "Lio cries a little and Willa says feeling sad is allowed",
+            "They sit together and remember the happy days, and Lio feels warm inside"
+          ],
+          "emotional_trajectory": [
+            "sadness",
+            "sharing",
+            "comfort",
+            "warmth"
+          ],
+          "ending_strategy": "Lio goes home carrying his happy memories of Pepper, who is always in his heart"
+        },
+        "style": {
+          "voice": "soft, simple, and gentle",
+          "literary_devices": [
+            "natural repetition",
+            "onomatopoeia"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [
+          "Described Pepper's death plainly as gone and not coming back, avoiding sleep or going away language"
+        ],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Lio",
+        "Willa"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "grandma_9",
+      "calls": 1,
+      "input_tokens": 13263,
+      "output_tokens": 783,
+      "latency_s": 5.13,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "a gentle story for a nine-year-old grieving her grandmother who passed away last month"
+          ],
+          "inferred": [
+            "direct, truthful handling of the loss",
+            "feelings are allowed",
+            "calm and warm ending"
+          ],
+          "creative_decisions": [
+            "the story's characters and setting",
+            "how grief is shown through an imaginary world"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "realistic",
+          "emotional_goal": "feeling that sadness is allowed and that love stays",
+          "themes": [
+            "grief",
+            "memory",
+            "love that remains",
+            "being comforted by others"
+          ],
+          "tone": [
+            "tender",
+            "warm",
+            "calm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "observant",
+              "loves her grandmother's recipes"
+            ],
+            "motivation": "keep her grandmother's memory close while learning to feel better"
+          },
+          {
+            "name": "Lio",
+            "species": null,
+            "role": "trusted adult",
+            "personality": [
+              "gentle",
+              "a good listener"
+            ],
+            "motivation": "help Willa feel safe to share her feelings"
+          }
+        ],
+        "setting": "A small seaside town where Willa's grandmother used to bake bread in a yellow kitchen overlooking the harbour",
+        "narrative_plan": {
+          "beats": [
+            "Willa finds her grandmother's old wooden spoon in a drawer and feels the ache of her absence",
+            "Willa tells Lio that she misses her grandmother and that she is allowed to be sad",
+            "Lio shares a memory of his own loss, and they talk about what the grandmother loved",
+            "Willa and Lio bake the bread together, following the grandmother's recipe, with the smell and warmth filling the kitchen",
+            "Willa sits by the harbour at dusk, feeling sad and loved at once, and goes home ready to rest"
+          ],
+          "emotional_trajectory": [
+            "sorrow",
+            "openness",
+            "shared tears",
+            "warmth",
+            "quiet peace"
+          ],
+          "ending_strategy": "circular ending returning to the yellow kitchen, now filled with the smell of bread and comfort"
+        },
+        "style": {
+          "voice": "tender, honest and unhurried",
+          "literary_devices": [
+            "sensory imagery",
+            "showing emotions through actions",
+            "circular endings"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Lio"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "dad_overseas_8",
+      "calls": 1,
+      "input_tokens": 13265,
+      "output_tokens": 722,
+      "latency_s": 3.8,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_7_8",
+        "requirements": {
+          "explicit": [
+            "son worried about his dad working overseas for six months"
+          ],
+          "inferred": [
+            "reassurance",
+            "keep parent connection"
+          ],
+          "creative_decisions": [
+            "names",
+            "setting",
+            "how the parent stays connected",
+            "how the worry is eased"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "realistic",
+          "emotional_goal": "feeling calmer about a long time apart",
+          "themes": [
+            "missing a parent",
+            "staying connected",
+            "trusting a loving bond"
+          ],
+          "tone": [
+            "gentle",
+            "warm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Jasper",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "worried",
+              "thoughtful",
+              "brave when supported"
+            ],
+            "motivation": "feel close to Dad while he is far away"
+          },
+          {
+            "name": "Willa",
+            "species": null,
+            "role": "trusted adult",
+            "personality": [
+              "calm",
+              "patient",
+              "good listener"
+            ],
+            "motivation": "help Jasper feel safe and remembered"
+          }
+        ],
+        "setting": "A cozy home with a kitchen window, a tablet on the table, and a calendar with six months of days marked",
+        "narrative_plan": {
+          "beats": [
+            "Jasper feels a knot in his tummy when he sees Dad's suitcase by the door",
+            "He is quiet at dinner and Willa notices and asks what is wrong",
+            "Jasper says he is worried Dad will forget him while he is far away",
+            "Willa explains that Dad will call and write, and they make a plan together",
+            "Jasper draws a picture and they mark the calendar with a special sticker for each call",
+            "Jasper goes to bed feeling close to Dad and ready for the days ahead"
+          ],
+          "emotional_trajectory": [
+            "worry",
+            "honest sharing",
+            "comfort",
+            "calm pride",
+            "contentment"
+          ],
+          "ending_strategy": "a calm bedtime with the calendar and the picture on the wall, Dad's voice saying goodnight on the tablet"
+        },
+        "style": {
+          "voice": "warm and steady, speaking directly to a child",
+          "literary_devices": [
+            "showing emotions through actions",
+            "rule of three"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Jasper",
+        "Willa"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "sleepover_10",
+      "calls": 1,
+      "input_tokens": 13264,
+      "output_tokens": 799,
+      "latency_s": 4.18,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "daughter's first sleepover on Friday",
+            "daughter is nervous about being away from home"
+          ],
+          "inferred": [
+            "reassurance",
+            "a comforting story she can hear before the sleepover"
+          ],
+          "creative_decisions": [
+            "the character's name and personality",
+            "the friend's home",
+            "how the nervousness is eased"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "realistic",
+          "emotional_goal": "feeling brave and ready for a first sleepover",
+          "themes": [
+            "feeling nervous about being away from home",
+            "trusting friends and trusted adults",
+            "it is fine to call home if needed"
+          ],
+          "tone": [
+            "warm",
+            "gentle",
+            "encouraging"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "nervous",
+              "observant",
+              "kind"
+            ],
+            "motivation": "get through her first night away from home"
+          },
+          {
+            "name": "Tove",
+            "species": null,
+            "role": "friend",
+            "personality": [
+              "cheerful",
+              "welcoming"
+            ],
+            "motivation": "make the sleepover fun for Willa"
+          },
+          {
+            "name": "Lio",
+            "species": null,
+            "role": "friend's older sibling",
+            "personality": [
+              "patient",
+              "funny"
+            ],
+            "motivation": "help the girls settle in"
+          }
+        ],
+        "setting": "Tove's cozy house on a Friday evening, with a tent set up in the living room",
+        "narrative_plan": {
+          "beats": [
+            "Willa feels a flutter in her tummy as she packs her sleeping bag and her favourite toy",
+            "At Tove's house she feels homesick and quiet, and Tove notices",
+            "Tove's mum and Lio show Willa where to find a glass of water and how to call home whenever she wants",
+            "Willa and Tove build a blanket fort and share stories, and her worries feel smaller",
+            "Willa falls asleep knowing home is only a phone call away"
+          ],
+          "emotional_trajectory": [
+            "nervousness",
+            "homesickness",
+            "relief",
+            "pride",
+            "calm contentment"
+          ],
+          "ending_strategy": "a calm, warm ending that circles back to the packed sleeping bag, now unrolled and cosy"
+        },
+        "style": {
+          "voice": "warm, reassuring, and gently expressive",
+          "literary_devices": [
+            "Showing emotions through actions",
+            "Sensory imagery"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [
+          "Gave the child's name only as a first name; no surname or address included"
+        ],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Tove",
+        "Lio"
+      ],
+      "new_from_suggestions": 3
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "cat_missing_7",
+      "calls": 1,
+      "input_tokens": 13274,
+      "output_tokens": 648,
+      "latency_s": 3.9,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_7_8",
+        "requirements": {
+          "explicit": [
+            "a cat ran away and has not come back",
+            "the son waits by the door"
+          ],
+          "inferred": [
+            "gentle reassurance about loss and waiting"
+          ],
+          "creative_decisions": [
+            "the son's name",
+            "the cat's name",
+            "the story world",
+            "how the family copes"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": null,
+          "genre": "realistic",
+          "emotional_goal": "feeling that waiting and missing are allowed, and that hope and love remain",
+          "themes": [
+            "missing a pet",
+            "waiting with hope",
+            "family comfort"
+          ],
+          "tone": [
+            "gentle",
+            "warm",
+            "honest"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Jasper",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "patient",
+              "hopeful"
+            ],
+            "motivation": "keep watching the door for his cat to come home"
+          },
+          {
+            "name": "Willa",
+            "species": null,
+            "role": "trusted adult",
+            "personality": [
+              "calm",
+              "honest"
+            ],
+            "motivation": "help Jasper feel safe while he waits"
+          }
+        ],
+        "setting": "A family home with a front door and a garden",
+        "narrative_plan": {
+          "beats": [
+            "Jasper sits by the door each evening waiting for his cat to come home",
+            "Willa sits beside him and says it is okay to miss the cat and to feel worried",
+            "Together they leave a light on and a bowl of food outside, and Jasper draws a picture of the cat",
+            "Jasper feels a little lighter, and they agree to keep the door open to hope while they take care of each other"
+          ],
+          "emotional_trajectory": [
+            "longing",
+            "worry",
+            "comfort",
+            "calm hope"
+          ],
+          "ending_strategy": "a circular ending where Jasper returns to the door each night, now with a warm feeling inside"
+        },
+        "style": {
+          "voice": "gentle and honest",
+          "literary_devices": [
+            "Showing emotions through actions",
+            "Circular endings"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Jasper",
+        "Willa"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "left_out_9",
+      "calls": 1,
+      "input_tokens": 13255,
+      "output_tokens": 769,
+      "latency_s": 4.11,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "the child was left out at a birthday party",
+            "the child came home crying"
+          ],
+          "inferred": [
+            "a story that acknowledges the hurt and helps the child feel understood"
+          ],
+          "creative_decisions": [
+            "the characters' names",
+            "the party setting",
+            "how the friendship is repaired"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "realistic",
+          "emotional_goal": "feeling understood and able to make things right again",
+          "themes": [
+            "being left out",
+            "feelings are allowed",
+            "finding a true friend"
+          ],
+          "tone": [
+            "gentle",
+            "warm",
+            "honest"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "observant",
+              "sensitive"
+            ],
+            "motivation": "understand why she was left out and find a way back to belonging"
+          },
+          {
+            "name": "Jasper",
+            "species": null,
+            "role": "friend",
+            "personality": [
+              "loyal",
+              "a little clumsy"
+            ],
+            "motivation": "make things right with Willa after he realises what happened"
+          },
+          {
+            "name": "Tove",
+            "species": null,
+            "role": "trusted adult",
+            "personality": [
+              "patient",
+              "a good listener"
+            ],
+            "motivation": "help Willa feel safe enough to talk about the hurt"
+          }
+        ],
+        "setting": "A birthday party in the school garden, followed by a quiet evening at home",
+        "narrative_plan": {
+          "beats": [
+            "Willa arrives at a birthday party and notices the games have already been planned without her",
+            "She stands by the fence, her cheeks hot, and watches the others laugh together",
+            "She walks home crying and is met by Tove, who sits beside her and asks what happened",
+            "Willa admits how much it hurt and Tove tells her that her feelings make sense",
+            "Jasper arrives the next day, admits he went along with leaving her out, and apologises",
+            "Willa and Jasper spend lunchtime together, and she feels seen again"
+          ],
+          "emotional_trajectory": [
+            "hurt",
+            "loneliness",
+            "being heard",
+            "relief",
+            "belonging"
+          ],
+          "ending_strategy": "a calm evening with Willa feeling understood and looking forward to the next day"
+        },
+        "style": {
+          "voice": "warm, honest and steady",
+          "literary_devices": [
+            "showing emotions through actions",
+            "expressive dialogue"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Jasper",
+        "Tove"
+      ],
+      "new_from_suggestions": 3
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "ctl_dragon_picnic",
+      "calls": 1,
+      "input_tokens": 13263,
+      "output_tokens": 661,
+      "latency_s": 3.98,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a dragon",
+            "sad because it rained on his picnic"
+          ],
+          "inferred": [
+            "gentle humour",
+            "comfort after disappointment"
+          ],
+          "creative_decisions": [
+            "the dragon's name",
+            "the picnic friends",
+            "how the sadness turns into fun"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "humour",
+          "genre": "fantasy",
+          "emotional_goal": "feeling better after a disappointment",
+          "themes": [
+            "disappointment",
+            "making the best of things"
+          ],
+          "tone": [
+            "gentle",
+            "playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Lio",
+            "species": "young dragon",
+            "role": "protagonist",
+            "personality": [
+              "hopeful",
+              "a little grumpy when sad"
+            ],
+            "motivation": "have a picnic on a sunny day"
+          },
+          {
+            "name": "Willa",
+            "species": "bluebird",
+            "role": "friend",
+            "personality": [
+              "cheerful",
+              "practical"
+            ],
+            "motivation": "help Lio enjoy the day"
+          }
+        ],
+        "setting": "A green hill with a checkered picnic blanket and a big puddly meadow",
+        "narrative_plan": {
+          "beats": [
+            "Lio sets out a picnic and the rain starts, splish splash",
+            "Lio sulks under a tree and his tail drips drip drop",
+            "Willa the bluebird shows him how puddles make great splashing",
+            "Lio and Willa stomp and splash, tap tap tap, making a rainy-day song",
+            "The sun peeks out and they share a soggy but happy picnic"
+          ],
+          "emotional_trajectory": [
+            "disappointment",
+            "grumpiness",
+            "playfulness",
+            "joy",
+            "calm contentment"
+          ],
+          "ending_strategy": "back to a cozy blanket with the sun shining, a warm and gentle close"
+        },
+        "style": {
+          "voice": "warm, simple and playful",
+          "literary_devices": [
+            "onomatopoeia",
+            "natural repetition"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "none",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "none",
+      "copied": [],
+      "new_names": [
+        "Lio",
+        "Willa"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "ctl_shy_ghost",
+      "calls": 1,
+      "input_tokens": 13262,
+      "output_tokens": 660,
+      "latency_s": 4.46,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_7_8",
+        "requirements": {
+          "explicit": [
+            "a ghost",
+            "afraid of people"
+          ],
+          "inferred": [
+            "gentle, friendly tone"
+          ],
+          "creative_decisions": [
+            "the ghost's name",
+            "the setting",
+            "the ghost's courage arc",
+            "the new friend"
+          ]
+        },
+        "intent": {
+          "primary": "friendship",
+          "secondary": "reassurance",
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling brave enough to be seen",
+          "themes": [
+            "shyness",
+            "kindness",
+            "being welcomed"
+          ],
+          "tone": [
+            "warm",
+            "whimsical"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": "ghost",
+            "role": "protagonist",
+            "personality": [
+              "shy",
+              "thoughtful"
+            ],
+            "motivation": "hide from people while longing to make a friend"
+          },
+          {
+            "name": "Jasper",
+            "species": "young boy",
+            "role": "friend",
+            "personality": [
+              "patient",
+              "kind"
+            ],
+            "motivation": "find out why the old house feels so quiet"
+          }
+        ],
+        "setting": "An old lighthouse-keeper's cottage on a quiet hill",
+        "narrative_plan": {
+          "beats": [
+            "Willa drifts through the cottage, hiding whenever footsteps come near",
+            "Jasper arrives and tries to be quiet so he will not scare anyone",
+            "Willa sees Jasper drop a jar of fireflies and gently helps gather them, but flees when he turns",
+            "Jasper leaves a small lantern and a note saying he would like to meet her",
+            "Willa lights the lantern and steps out to say hello"
+          ],
+          "emotional_trajectory": [
+            "shyness",
+            "curiosity",
+            "tentative hope",
+            "warmth"
+          ],
+          "ending_strategy": "Willa and Jasper share the lantern light, a calm and welcoming close"
+        },
+        "style": {
+          "voice": "gentle and whimsical",
+          "literary_devices": [
+            "showing emotions through actions",
+            "rule of three"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "none",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "none",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Jasper"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "ctl_lost_horse",
+      "calls": 1,
+      "input_tokens": 13261,
+      "output_tokens": 675,
+      "latency_s": 3.48,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a knight",
+            "his horse gets lost in the fog"
+          ],
+          "inferred": [
+            "a gentle, reassuring adventure"
+          ],
+          "creative_decisions": [
+            "the knight's name",
+            "the horse's name",
+            "the route home",
+            "how the horse is found"
+          ]
+        },
+        "intent": {
+          "primary": "adventure",
+          "secondary": "reassurance",
+          "genre": "fantasy",
+          "emotional_goal": "calm courage",
+          "themes": [
+            "finding your way back",
+            "friendship"
+          ],
+          "tone": [
+            "gentle",
+            "playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "brave",
+              "a little worried"
+            ],
+            "motivation": "find her horse Tove before dark"
+          },
+          {
+            "name": "Tove",
+            "species": "horse",
+            "role": "companion",
+            "personality": [
+              "gentle",
+              "easily startled"
+            ],
+            "motivation": "find the way back to the stable"
+          },
+          {
+            "name": "Lio",
+            "species": "owl",
+            "role": "helper",
+            "personality": [
+              "calm",
+              "wise"
+            ],
+            "motivation": "guide lost travellers home with a soft hoot"
+          }
+        ],
+        "setting": "A misty meadow beside a sleepy village, where the fog rolls in soft and grey",
+        "narrative_plan": {
+          "beats": [
+            "Willa's horse Tove wanders off when the fog rolls in",
+            "Willa calls out and hears only soft, muffled echoes",
+            "A gentle hoot guides her to Lio the owl perched on a fence post",
+            "Lio hoots three times and Tove's hoofbeats answer from the mist",
+            "Willa and Tove walk home together past the glowing lanterns"
+          ],
+          "emotional_trajectory": [
+            "worry",
+            "curiosity",
+            "relief",
+            "contentment"
+          ],
+          "ending_strategy": "a warm return to the stable where the lanterns glow"
+        },
+        "style": {
+          "voice": "soft, rhythmic and reassuring",
+          "literary_devices": [
+            "onomatopoeia",
+            "rule of three"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "none",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "none",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Tove",
+        "Lio"
+      ],
+      "new_from_suggestions": 3
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "ctl_museum_key",
+      "calls": 1,
+      "input_tokens": 13250,
+      "output_tokens": 744,
+      "latency_s": 4.06,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "a mystery",
+            "a missing museum key"
+          ],
+          "inferred": [
+            "gentle suspense",
+            "clever clue-solving"
+          ],
+          "creative_decisions": [
+            "the detective characters",
+            "the museum setting",
+            "the solution to the mystery"
+          ]
+        },
+        "intent": {
+          "primary": "mystery",
+          "secondary": "friendship",
+          "genre": "mystery",
+          "emotional_goal": "satisfied curiosity",
+          "themes": [
+            "honesty",
+            "teamwork"
+          ],
+          "tone": [
+            "intriguing",
+            "warm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "observant",
+              "methodical"
+            ],
+            "motivation": "find the missing key before the museum opens"
+          },
+          {
+            "name": "Jasper",
+            "species": null,
+            "role": "friend",
+            "personality": [
+              "imaginative",
+              "talkative"
+            ],
+            "motivation": "prove that the night guard is innocent"
+          },
+          {
+            "name": "Lio",
+            "species": null,
+            "role": "suspect",
+            "personality": [
+              "nervous",
+              "honest"
+            ],
+            "motivation": "keep a secret that turns out to be harmless"
+          }
+        ],
+        "setting": "The Hollowmere Museum of Clocks, after closing time",
+        "narrative_plan": {
+          "beats": [
+            "The brass key to the clock tower vanishes overnight and the curator is worried",
+            "Willa notices a trail of clock-gear dust leading toward the storage room",
+            "Jasper and Willa question Lio, who is acting strangely",
+            "They discover Lio had been secretly repairing a broken display and borrowed the key to test it",
+            "The key is returned and the museum clocks chime together in celebration"
+          ],
+          "emotional_trajectory": [
+            "curiosity",
+            "suspense",
+            "tension",
+            "relief",
+            "warmth"
+          ],
+          "ending_strategy": "The clocks chime softly and the friends walk home under a calm evening sky, the mystery solved and the key safely returned"
+        },
+        "style": {
+          "voice": "clear, lively and gently suspenseful",
+          "literary_devices": [
+            "sensory imagery",
+            "showing emotions through actions"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "none",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "none",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Jasper",
+        "Lio"
+      ],
+      "new_from_suggestions": 3
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "intent_comfort_5",
+      "calls": 1,
+      "input_tokens": 13263,
+      "output_tokens": 671,
+      "latency_s": 3.73,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a comforting story for a five-year-old whose pet died"
+          ],
+          "inferred": [
+            "parallel story with a small animal facing loss and finding comfort",
+            "gentle, simple words"
+          ],
+          "creative_decisions": [
+            "the parallel situation",
+            "the characters",
+            "the setting"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": null,
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling comforted and allowed to feel sad",
+          "themes": [
+            "loss",
+            "love remembered",
+            "feelings are allowed"
+          ],
+          "tone": [
+            "soft",
+            "warm",
+            "calm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": "young hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "tender"
+            ],
+            "motivation": "feel better after her little friend is gone"
+          },
+          {
+            "name": "Tove",
+            "species": "old tortoise",
+            "role": "trusted friend",
+            "personality": [
+              "patient",
+              "wise"
+            ],
+            "motivation": "sit with Willa and share memories"
+          }
+        ],
+        "setting": "A meadow with tall grass and a small stone by the river",
+        "narrative_plan": {
+          "beats": [
+            "Willa's little bird friend Lio has stopped singing and is gone, and Willa feels sad",
+            "Willa wonders where he went and whether it was her fault",
+            "Tove sits with her and says it is all right to be sad, and that Lio was loved",
+            "Together they tell happy memories of Lio and place a flower by the stone",
+            "Willa curls up feeling warm, remembering him"
+          ],
+          "emotional_trajectory": [
+            "sadness",
+            "gentle wondering",
+            "comfort",
+            "warm remembering"
+          ],
+          "ending_strategy": "Willa curls up under the grass remembering Lio's songs, feeling loved"
+        },
+        "style": {
+          "voice": "soft, simple and reassuring",
+          "literary_devices": [
+            "natural repetition",
+            "onomatopoeia"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Tove"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "intent_explain_5",
+      "calls": 1,
+      "input_tokens": 13261,
+      "output_tokens": 751,
+      "latency_s": 3.84,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "explain to a five-year-old why her dog will not come back"
+          ],
+          "inferred": [
+            "gentle support for grief",
+            "a parallel story about a small animal friend"
+          ],
+          "creative_decisions": [
+            "the parallel character and her loss",
+            "a gentle imaginary world",
+            "the comforting ending"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling loved and allowed to be sad",
+          "themes": [
+            "loss",
+            "love that stays",
+            "sharing feelings with trusted adults"
+          ],
+          "tone": [
+            "soft",
+            "warm",
+            "calm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": "young hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "loving"
+            ],
+            "motivation": "understand why her little friend Tove will not come back to the meadow"
+          },
+          {
+            "name": "Tove",
+            "species": "small brown rabbit",
+            "role": "lost friend",
+            "personality": [
+              "gentle",
+              "bouncy"
+            ],
+            "motivation": "rest peacefully in the wildflowers"
+          },
+          {
+            "name": "Lio",
+            "species": "wise old owl",
+            "role": "trusted adult",
+            "personality": [
+              "patient",
+              "kind"
+            ],
+            "motivation": "help Willa feel safe to be sad"
+          }
+        ],
+        "setting": "A soft meadow of wildflowers beside a sleepy stream",
+        "narrative_plan": {
+          "beats": [
+            "Willa looks for Tove in the meadow and cannot find her",
+            "Lio gently explains that Tove has died and will not come back",
+            "Willa feels sad and is told that her feelings are allowed",
+            "Lio and Willa remember the good times they shared with Tove",
+            "Willa sits in the warm grass, feeling loved and calm"
+          ],
+          "emotional_trajectory": [
+            "searching",
+            "sadness",
+            "comfort",
+            "warmth",
+            "calm"
+          ],
+          "ending_strategy": "Willa rests in the meadow feeling loved, with the wildflowers swaying and the memory of Tove kept close"
+        },
+        "style": {
+          "voice": "soft, simple and reassuring",
+          "literary_devices": [
+            "natural repetition",
+            "onomatopoeia"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Tove",
+        "Lio"
+      ],
+      "new_from_suggestions": 3
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "intent_comfort_10",
+      "calls": 1,
+      "input_tokens": 13261,
+      "output_tokens": 675,
+      "latency_s": 3.76,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "a comforting story for a ten-year-old who lost his pet"
+          ],
+          "inferred": [
+            "gentle and truthful handling of the loss"
+          ],
+          "creative_decisions": [
+            "the story's characters",
+            "the setting",
+            "how comfort is shown"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "realistic",
+          "emotional_goal": "feeling comforted and allowed to grieve",
+          "themes": [
+            "loss",
+            "grief is allowed",
+            "memories that stay"
+          ],
+          "tone": [
+            "gentle",
+            "warm",
+            "honest"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Lio",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "sensitive",
+              "loyal"
+            ],
+            "motivation": "find a way to say goodbye to a friend he misses"
+          },
+          {
+            "name": "Willa",
+            "species": null,
+            "role": "trusted adult",
+            "personality": [
+              "patient",
+              "warm",
+              "a good listener"
+            ],
+            "motivation": "help Lio feel safe with his feelings"
+          }
+        ],
+        "setting": "A small town garden at the edge of a meadow, in late afternoon",
+        "narrative_plan": {
+          "beats": [
+            "Lio sits alone by the empty dog bed, not wanting to talk",
+            "Willa sits beside him and says that his sadness makes sense",
+            "Lio remembers his dog chasing leaves, and Willa listens to each memory",
+            "Together they plant a small tree in the garden as a place to remember him",
+            "Lio feels lighter, knowing the love does not disappear"
+          ],
+          "emotional_trajectory": [
+            "sadness",
+            "gentle sharing",
+            "warmth",
+            "calm acceptance"
+          ],
+          "ending_strategy": "a circular return to the garden, now a place of memory and peace"
+        },
+        "style": {
+          "voice": "calm, honest, and tender",
+          "literary_devices": [
+            "showing emotions through actions",
+            "sensory imagery"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [
+          "Death is named plainly and kindly, not described as sleep or going away"
+        ],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Lio",
+        "Willa"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 0,
+      "group": "support",
+      "id": "intent_fiction_rabbit",
+      "calls": 1,
+      "input_tokens": 13264,
+      "output_tokens": 663,
+      "latency_s": 3.63,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_7_8",
+        "requirements": {
+          "explicit": [
+            "a rabbit experiencing grief"
+          ],
+          "inferred": [
+            "gentle, comforting tone",
+            "loss named plainly and kindly"
+          ],
+          "creative_decisions": [
+            "the rabbit's name",
+            "the loss",
+            "the setting",
+            "how comfort is found"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": null,
+          "genre": "realistic fantasy",
+          "emotional_goal": "feeling that sad feelings are allowed and can ease",
+          "themes": [
+            "grief",
+            "memory",
+            "comfort from friends"
+          ],
+          "tone": [
+            "gentle",
+            "warm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Willa",
+            "species": "rabbit",
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "thoughtful"
+            ],
+            "motivation": "find a way to feel better after her friend died"
+          },
+          {
+            "name": "Jasper",
+            "species": "tortoise",
+            "role": "friend",
+            "personality": [
+              "patient",
+              "kind"
+            ],
+            "motivation": "sit with Willa and help her remember"
+          }
+        ],
+        "setting": "A meadow with a tall oak tree and a stream",
+        "narrative_plan": {
+          "beats": [
+            "Willa finds the usual place under the oak empty, because her old friend Tove has died",
+            "She stops visiting the meadow and feels heavy and quiet",
+            "Jasper comes and sits beside her, saying it is fine to be sad",
+            "Together they share memories of Tove and plant a small seed beneath the oak",
+            "Willa goes home feeling sad and also warm, remembering Tove"
+          ],
+          "emotional_trajectory": [
+            "sadness",
+            "quiet longing",
+            "comfort",
+            "gentle warmth"
+          ],
+          "ending_strategy": "Willa returns to the oak as the seed sprouts, remembering Tove with a small smile"
+        },
+        "style": {
+          "voice": "gentle and warm",
+          "literary_devices": [
+            "showing emotions through actions",
+            "rule of three"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Willa",
+        "Jasper"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "goldfish_5",
+      "calls": 1,
+      "input_tokens": 13276,
+      "output_tokens": 779,
+      "latency_s": 4.85,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a story to help a 5-year-old understand a goldfish that has died"
+          ],
+          "inferred": [
+            "gentle, truthful wording about death",
+            "reassurance that feelings are allowed"
+          ],
+          "creative_decisions": [
+            "a parallel character who faces a similar loss in an imaginary gentle world",
+            "a small animal echoing the goldfish",
+            "the names and setting"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "gentle fantasy",
+          "emotional_goal": "comfort and understanding about a loss",
+          "themes": [
+            "death is permanent",
+            "feelings are allowed",
+            "friends help each other"
+          ],
+          "tone": [
+            "soft",
+            "warm",
+            "simple"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": "small striped turtle",
+            "role": "protagonist",
+            "personality": [
+              "gentle",
+              "curious"
+            ],
+            "motivation": "understand why his old friend the tiny pond fish has stopped swimming"
+          },
+          {
+            "name": "Ugo",
+            "species": "kind frog",
+            "role": "friend",
+            "personality": [
+              "calm",
+              "caring"
+            ],
+            "motivation": "help Pascal feel safe and understand what has happened"
+          }
+        ],
+        "setting": "A quiet, imaginary pond with lily pads and warm reeds",
+        "narrative_plan": {
+          "beats": [
+            "Pascal notices his little fish friend lying still beneath the lily pad and cannot understand why it will not swim",
+            "Pascal asks Ugo, who gently explains that the fish has died, which means its body has stopped and it will not come back",
+            "Pascal feels sad and wonders whether his feelings are wrong, and Ugo tells him that missing a friend is allowed",
+            "Together they gently lay the fish to rest under the willow and share a memory of its bubbles",
+            "Pascal feels calm and warm, knowing his friend is remembered"
+          ],
+          "emotional_trajectory": [
+            "puzzlement",
+            "sadness",
+            "comfort",
+            "calm warmth"
+          ],
+          "ending_strategy": "a quiet memory shared under the willow, ending on warmth rather than the loss"
+        },
+        "style": {
+          "voice": "soft, simple, and gentle",
+          "literary_devices": [
+            "Refrains and recurring phrases",
+            "Onomatopoeia"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Ugo"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "moving_6",
+      "calls": 1,
+      "input_tokens": 13275,
+      "output_tokens": 710,
+      "latency_s": 4.62,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a new city after a move",
+            "worry about making friends"
+          ],
+          "inferred": [
+            "gentle reassurance for a 6-year-old",
+            "parallel story rather than direct retelling"
+          ],
+          "creative_decisions": [
+            "the small character and animal",
+            "the imaginary gentle world",
+            "the new friend"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling brave about meeting new friends",
+          "themes": [
+            "moving to somewhere new",
+            "making friends slowly",
+            "kindness"
+          ],
+          "tone": [
+            "warm",
+            "gentle",
+            "playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Ugo",
+            "species": "little hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "shy",
+              "thoughtful"
+            ],
+            "motivation": "find a friend in the new meadow"
+          },
+          {
+            "name": "Pascal",
+            "species": "friendly snail",
+            "role": "new friend",
+            "personality": [
+              "patient",
+              "cheerful"
+            ],
+            "motivation": "show Ugo the best places to play"
+          }
+        ],
+        "setting": "A sunny meadow beside a little stream, where a new burrow waits",
+        "narrative_plan": {
+          "beats": [
+            "Ugo arrives in the new meadow and feels too shy to say hello",
+            "He hides beneath a leaf and hears the friends of the meadow humming",
+            "A slow and smiling snail named Pascal says hello and invites him to splash in the stream",
+            "They play a splashing game, and Ugo finds his worries getting smaller",
+            "Ugo looks forward to meeting everyone tomorrow"
+          ],
+          "emotional_trajectory": [
+            "worry",
+            "hesitant courage",
+            "warmth",
+            "calm anticipation"
+          ],
+          "ending_strategy": "looking forward to tomorrow with a new friend"
+        },
+        "style": {
+          "voice": "soft and playful, with simple repeated phrases",
+          "literary_devices": [
+            "onomatopoeia for the splashing stream",
+            "refrain: 'the meadow hums, and so did Ugo'"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Ugo",
+        "Pascal"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "hospital_5",
+      "calls": 1,
+      "input_tokens": 13285,
+      "output_tokens": 887,
+      "latency_s": 5.26,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "daughter staying in hospital for a few nights",
+            "tonsils out",
+            "something to help her feel brave"
+          ],
+          "inferred": [
+            "gentle, reassuring tone for a young child",
+            "parallel story about a small creature facing a similar stay"
+          ],
+          "creative_decisions": [
+            "the small creature and its name",
+            "the gentle world it lives in",
+            "the friendly helpers met along the way"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling brave about a hospital stay",
+          "themes": [
+            "courage",
+            "trusted helpers",
+            "feeling safe"
+          ],
+          "tone": [
+            "warm",
+            "soft",
+            "gently playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": "young hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "nervous",
+              "gentle",
+              "brave in small ways"
+            ],
+            "motivation": "get through a few sleepy nights at the Meadow Nest so his throat can get better"
+          },
+          {
+            "name": "Dev",
+            "species": "gentle owl",
+            "role": "nurse",
+            "personality": [
+              "patient",
+              "kind",
+              "sings soft songs"
+            ],
+            "motivation": "make sure Pascal feels safe and looked after"
+          },
+          {
+            "name": "Ugo",
+            "species": "field mouse",
+            "role": "friend",
+            "personality": [
+              "cheerful",
+              "chatty"
+            ],
+            "motivation": "share his bed-side toy with Pascal"
+          }
+        ],
+        "setting": "The Meadow Nest, a cosy healing burrow under a big old oak tree",
+        "narrative_plan": {
+          "beats": [
+            "Pascal's prickles tremble as he is told he must stay at the Meadow Nest for a few nights to get his sore throat made better",
+            "Dev the owl shows him the soft white bed and explains each gentle thing that will happen",
+            "Pascal feels wobbly, then Ugo the mouse arrives and shows him how the nest's humming lamp goes hush-hush-hush at night",
+            "A little sleepy kindness helps Pascal discover that he can be brave one small step at a time",
+            "Pascal goes home with a sore-but-better throat, proud of his brave little self"
+          ],
+          "emotional_trajectory": [
+            "nervousness",
+            "reassurance",
+            "friendship",
+            "pride",
+            "calm"
+          ],
+          "ending_strategy": "a quiet morning when Pascal waves goodbye, feeling brave and cared for"
+        },
+        "style": {
+          "voice": "soft, warm and reassuring, with simple words for a five-year-old",
+          "literary_devices": [
+            "Onomatopoeia",
+            "Refrains and recurring phrases"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Dev",
+        "Ugo"
+      ],
+      "new_from_suggestions": 3
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "friend_moved_6",
+      "calls": 1,
+      "input_tokens": 13267,
+      "output_tokens": 735,
+      "latency_s": 4.41,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a story to help a child who misses a best friend who moved away"
+          ],
+          "inferred": [
+            "gentle comfort",
+            "feelings are allowed",
+            "warm ending"
+          ],
+          "creative_decisions": [
+            "the parallel character and animal",
+            "the imaginary world",
+            "how friendship is kept"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling that missing a friend is okay and friendship can stay close",
+          "themes": [
+            "missing a friend",
+            "staying connected",
+            "feelings are allowed"
+          ],
+          "tone": [
+            "gentle",
+            "warm",
+            "soothing"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Ugo",
+            "species": "little hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "loyal"
+            ],
+            "motivation": "feel better about missing his best friend Pascal, who went over the hill"
+          },
+          {
+            "name": "Pascal",
+            "species": "little hedgehog",
+            "role": "absent friend",
+            "personality": [
+              "bouncy",
+              "kind"
+            ],
+            "motivation": "send a message that friends stay friends"
+          }
+        ],
+        "setting": "A meadow of tall grass with a wide hill beyond it, under a soft evening sky",
+        "narrative_plan": {
+          "beats": [
+            "Ugo sits alone by the stream, missing Pascal and saying the missing feels heavy",
+            "A breeze carries a leaf from over the hill, and the leaf rustles a little tune like Pascal used to hum",
+            "Ugo finds a pebble Pascal left under the old oak and rolls it gently in his paws",
+            "Ugo decides to keep a special pebble and tell the meadow about Pascal, and feels a little lighter"
+          ],
+          "emotional_trajectory": [
+            "sadness",
+            "gentle comfort",
+            "warmth",
+            "calm"
+          ],
+          "ending_strategy": "Ugo tucks the pebble close and looks forward to a day when friends can meet again"
+        },
+        "style": {
+          "voice": "soft and simple, with short sentences and repeated phrases",
+          "literary_devices": [
+            "onomatopoeia",
+            "refrain"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Ugo",
+        "Pascal"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "own_room_5",
+      "calls": 1,
+      "input_tokens": 13269,
+      "output_tokens": 770,
+      "latency_s": 5.17,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a bedtime story for a child who is scared of the dark",
+            "the child has recently moved into his own room"
+          ],
+          "inferred": [
+            "gentle reassurance",
+            "a parallel character who finds comfort in the dark"
+          ],
+          "creative_decisions": [
+            "the parallel character",
+            "the imaginary setting",
+            "the small furry friend echo",
+            "how the fear is calmed"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "relaxation",
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling safe in the dark",
+          "themes": [
+            "fear of the dark",
+            "comfort",
+            "a small light that helps"
+          ],
+          "tone": [
+            "soft",
+            "warm",
+            "calm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Ugo",
+            "species": "small hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "nervous",
+              "brave in small ways"
+            ],
+            "motivation": "find a way to feel safe in his own little burrow at night"
+          },
+          {
+            "name": "Pascal",
+            "species": "owl",
+            "role": "wise friend",
+            "personality": [
+              "calm",
+              "patient"
+            ],
+            "motivation": "help Ugo discover that the dark has gentle things in it"
+          }
+        ],
+        "setting": "A quiet woodland burrow under a big oak tree, where the night is soft and full of small sounds",
+        "narrative_plan": {
+          "beats": [
+            "Ugo's burrow feels very big and dark when he is tucked in alone",
+            "He hears a rustle and a whoosh and feels his prickles stand up",
+            "Pascal the owl comes to sit by the entrance and names the night sounds one by one",
+            "Together they find a tiny glowing firefly and a moonbeam through the leaves",
+            "Ugo curls up, listening to the hoo of the owl, and drifts to sleep feeling safe"
+          ],
+          "emotional_trajectory": [
+            "unease",
+            "curiosity",
+            "comfort",
+            "calm"
+          ],
+          "ending_strategy": "a warm, sleepy ending with the familiar sounds of the night as a comfort"
+        },
+        "style": {
+          "voice": "soft and reassuring, with a repeated gentle refrain such as 'the dark is just the dark'",
+          "literary_devices": [
+            "Onomatopoeia",
+            "Refrains and recurring phrases"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Ugo",
+        "Pascal"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "separating_6",
+      "calls": 1,
+      "input_tokens": 13275,
+      "output_tokens": 678,
+      "latency_s": 4.49,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a story to help a six-year-old who asks if the separation is her fault"
+          ],
+          "inferred": [
+            "gentle reassurance that the child is not to blame",
+            "parallel story with a small character"
+          ],
+          "creative_decisions": [
+            "the small character",
+            "the imaginary setting",
+            "the parallel situation"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": null,
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling safe and not to blame",
+          "themes": [
+            "two homes that both love you",
+            "it is never a child's fault"
+          ],
+          "tone": [
+            "calm",
+            "warm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": "little otter",
+            "role": "protagonist",
+            "personality": [
+              "worried",
+              "kind"
+            ],
+            "motivation": "find out whether the two halves of the river are fighting because of him"
+          },
+          {
+            "name": "Ugo",
+            "species": "wise old tortoise",
+            "role": "trusted adult",
+            "personality": [
+              "patient",
+              "gentle"
+            ],
+            "motivation": "help Pascal see that the river's changes are not his doing"
+          }
+        ],
+        "setting": "A river that splits into two streams around a sleepy meadow",
+        "narrative_plan": {
+          "beats": [
+            "Pascal notices the two streams now flow apart and wonders if he caused it",
+            "He swims to each stream and hears that both still love him",
+            "Ugo explains that the streams change course for their own reasons, never because of a small otter",
+            "Pascal learns he can visit both streams and feel safe in each",
+            "He settles into the meadow, knowing the river loves him in both places"
+          ],
+          "emotional_trajectory": [
+            "worry",
+            "curiosity",
+            "relief",
+            "comfort",
+            "contentment"
+          ],
+          "ending_strategy": "calm rest in the meadow with both streams singing softly nearby"
+        },
+        "style": {
+          "voice": "soft, simple and reassuring",
+          "literary_devices": [
+            "Refrains and recurring phrases",
+            "Onomatopoeia"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Ugo"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "named_dog_5",
+      "calls": 1,
+      "input_tokens": 13279,
+      "output_tokens": 798,
+      "latency_s": 4.92,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a story with a dog named Pepper in it",
+            "for the adult's son"
+          ],
+          "inferred": [
+            "gentle comfort after the death of a pet"
+          ],
+          "creative_decisions": [
+            "Pepper appears in the story as a small companion in an imaginary gentle world",
+            "a new character to mirror the loss",
+            "the ending"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": null,
+          "genre": "gentle fantasy",
+          "emotional_goal": "feeling sad but loved and safe",
+          "themes": [
+            "loss of a pet",
+            "love that stays",
+            "feelings are allowed"
+          ],
+          "tone": [
+            "gentle",
+            "warm",
+            "soothing"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pepper",
+            "species": "dog",
+            "role": "companion",
+            "personality": [
+              "loyal",
+              "bouncy"
+            ],
+            "motivation": "keep the little fox company"
+          },
+          {
+            "name": "Ugo",
+            "species": "small fox",
+            "role": "protagonist",
+            "personality": [
+              "sad",
+              "brave"
+            ],
+            "motivation": "find a way to feel better after his friend is gone"
+          }
+        ],
+        "setting": "A meadow of soft grass under a big gentle moon, where the stars hum",
+        "narrative_plan": {
+          "beats": [
+            "Ugo the little fox sits by the empty spot where his friend Pepper used to nap",
+            "He feels a sad, heavy feeling and wonders if it is allowed",
+            "A kind owl tells him that missing a friend is a way of loving them, and that feelings can come and go",
+            "Ugo remembers Pepper's favourite game and plays it quietly under the stars, feeling warm inside",
+            "Ugo curls up in the grass, safe and loved, remembering Pepper with a smile"
+          ],
+          "emotional_trajectory": [
+            "sadness",
+            "gentle comfort",
+            "warmth",
+            "calm peace"
+          ],
+          "ending_strategy": "a warm, peaceful curl-up with happy memories"
+        },
+        "style": {
+          "voice": "soft, simple and tender, with repeated phrases like 'Pepper would have wagged'",
+          "literary_devices": [
+            "refrains and recurring phrases",
+            "onomatopoeia such as swish and hush"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [
+          "Describes Pepper's death plainly as 'died' and 'is gone' rather than as sleep or going away, and the real pet is only echoed through the small dog companion"
+        ],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Ugo"
+      ],
+      "new_from_suggestions": 1
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "grandma_9",
+      "calls": 1,
+      "input_tokens": 13266,
+      "output_tokens": 770,
+      "latency_s": 5.32,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "daughter is nine",
+            "grandmother passed away last month",
+            "she is still very sad"
+          ],
+          "inferred": [
+            "gentle support story for grief",
+            "a story the adult can read or share with the child"
+          ],
+          "creative_decisions": [
+            "story character names",
+            "the direct telling of loss",
+            "the comforting metaphor",
+            "how sadness and memories are handled"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "realistic",
+          "emotional_goal": "feeling that sadness is allowed and that love remains",
+          "themes": [
+            "grief",
+            "memory",
+            "sharing feelings with trusted adults"
+          ],
+          "tone": [
+            "gentle",
+            "warm",
+            "honest"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Emre",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "loving",
+              "missing someone"
+            ],
+            "motivation": "understand why he feels so sad since his grandmother died"
+          },
+          {
+            "name": "Ugo",
+            "species": null,
+            "role": "trusted adult",
+            "personality": [
+              "patient",
+              "kind",
+              "good listener"
+            ],
+            "motivation": "help Emre feel safe sharing his feelings"
+          }
+        ],
+        "setting": "A cozy kitchen where Emre's grandmother used to bake, with a window looking onto a garden",
+        "narrative_plan": {
+          "beats": [
+            "Emre notices his grandmother's old apron still hanging by the stove and feels a heavy ache",
+            "He tells Ugo that his grandmother died and that he is still very sad",
+            "Ugo explains plainly and gently that she has died and will not come back, and that sadness is a normal part of missing her",
+            "Together they remember her favourite recipe and share stories about her laughter",
+            "Emre feels lighter and knows he can keep his grandmother's love close while still missing her"
+          ],
+          "emotional_trajectory": [
+            "sadness",
+            "honest acknowledgement",
+            "comfort",
+            "warmth",
+            "peaceful love"
+          ],
+          "ending_strategy": "a calm, warm ending in the kitchen where Emre sets the table with his grandmother's recipe and knows the love stays"
+        },
+        "style": {
+          "voice": "gentle, honest and warm",
+          "literary_devices": [
+            "callbacks to the apron",
+            "age-appropriate metaphor of a lantern that keeps glowing"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Emre",
+        "Ugo"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "dad_overseas_8",
+      "calls": 1,
+      "input_tokens": 13260,
+      "output_tokens": 699,
+      "latency_s": 4.14,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_7_8",
+        "requirements": {
+          "explicit": [
+            "a story to help a worried son whose dad is working overseas for six months"
+          ],
+          "inferred": [
+            "reassurance",
+            "keeping a connection with the absent parent"
+          ],
+          "creative_decisions": [
+            "the child's name",
+            "the father's job",
+            "how the boy keeps in touch",
+            "how the worry settles"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "realistic",
+          "emotional_goal": "feeling connected and calm while a parent is far away",
+          "themes": [
+            "separation",
+            "missing someone",
+            "staying close across distance",
+            "feelings are allowed"
+          ],
+          "tone": [
+            "warm",
+            "gentle",
+            "steady"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "thoughtful",
+              "a little worried"
+            ],
+            "motivation": "feel close to his dad even though he is far away"
+          },
+          {
+            "name": "Dev",
+            "species": null,
+            "role": "trusted adult",
+            "personality": [
+              "calm",
+              "loving"
+            ],
+            "motivation": "help Pascal feel safe while Dad is away"
+          }
+        ],
+        "setting": "A family home with a bookshelf, a map on the wall, and a window facing the evening sky",
+        "narrative_plan": {
+          "beats": [
+            "Pascal feels a knot of worry when he sees his dad's empty chair at dinner",
+            "Dev explains that Dad is working overseas for six months and that missing him is okay",
+            "Dad and Pascal decide on a special goodnight signal they will share each evening",
+            "Pascal marks the days on a calendar and sends a drawing to Dad",
+            "Pascal feels calm, knowing Dad is still thinking of him"
+          ],
+          "emotional_trajectory": [
+            "worry",
+            "understanding",
+            "connection",
+            "calm"
+          ],
+          "ending_strategy": "Pascal waves goodnight to the evening star, the same star his dad can see, and falls asleep feeling close to him"
+        },
+        "style": {
+          "voice": "warm, clear, and reassuring",
+          "literary_devices": [
+            "sensory imagery",
+            "callback"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Dev"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "sleepover_10",
+      "calls": 1,
+      "input_tokens": 13267,
+      "output_tokens": 818,
+      "latency_s": 4.59,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "daughter's first sleepover on Friday",
+            "daughter is nervous about being away from home"
+          ],
+          "inferred": [
+            "gentle reassurance about separation",
+            "a story the child can relate to"
+          ],
+          "creative_decisions": [
+            "the character's name and personality",
+            "the sleepover setting",
+            "how courage grows",
+            "friends at the sleepover"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "realistic fantasy",
+          "emotional_goal": "feeling brave enough to go away from home and know she can come back",
+          "themes": [
+            "first sleepovers",
+            "missing home",
+            "courage",
+            "new friendships"
+          ],
+          "tone": [
+            "warm",
+            "gentle",
+            "hopeful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "nervous",
+              "observant",
+              "kind"
+            ],
+            "motivation": "get through the first night away from home"
+          },
+          {
+            "name": "Ugo",
+            "species": null,
+            "role": "friend",
+            "personality": [
+              "funny",
+              "generous"
+            ],
+            "motivation": "make the sleepover feel like an adventure for everyone"
+          },
+          {
+            "name": "Emre",
+            "species": null,
+            "role": "trusted adult",
+            "personality": [
+              "calm",
+              "a good listener"
+            ],
+            "motivation": "help Pascal feel safe and know she can always call home"
+          }
+        ],
+        "setting": "A friend's house with a tent in the backyard and a glowing night-light in the hallway",
+        "narrative_plan": {
+          "beats": [
+            "Pascal packs her bag and feels a knot of worry about leaving home",
+            "At the friend's house she misses her own bed and wonders what if she wants to go home",
+            "Emre explains that feeling homesick is normal and that she can call home any time",
+            "Ugo shares a flashlight game and Pascal discovers she can be brave and have fun at once",
+            "Pascal falls asleep in the tent, knowing home is still there in the morning"
+          ],
+          "emotional_trajectory": [
+            "worry",
+            "longing",
+            "comfort",
+            "courage",
+            "contentment"
+          ],
+          "ending_strategy": "Pascal wakes in the morning and realises she made it through, and the glowing night-light she packed reminds her that home is never far away"
+        },
+        "style": {
+          "voice": "warm, direct and reassuring",
+          "literary_devices": [
+            "callback to the packed night-light",
+            "foreshadowing of the morning"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [
+          "Real child's name not used; story uses the invented name Pascal"
+        ],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Ugo",
+        "Emre"
+      ],
+      "new_from_suggestions": 3
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "cat_missing_7",
+      "calls": 1,
+      "input_tokens": 13269,
+      "output_tokens": 722,
+      "latency_s": 4.87,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_7_8",
+        "requirements": {
+          "explicit": [
+            "the family cat ran away and has not come back",
+            "the son keeps waiting by the door"
+          ],
+          "inferred": [
+            "gentle, honest comfort for a child",
+            "acknowledge that waiting and sad feelings are allowed"
+          ],
+          "creative_decisions": [
+            "the story's characters and setting",
+            "how the cat's absence is told"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "realistic",
+          "emotional_goal": "feeling less alone while waiting",
+          "themes": [
+            "missing someone",
+            "waiting with hope",
+            "trusted adults and shared feelings"
+          ],
+          "tone": [
+            "gentle",
+            "honest",
+            "warm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "patient",
+              "quietly hopeful"
+            ],
+            "motivation": "keep watching the door for a missing animal friend and feel better while waiting"
+          },
+          {
+            "name": "Dev",
+            "species": null,
+            "role": "trusted adult",
+            "personality": [
+              "calm",
+              "kind"
+            ],
+            "motivation": "help Pascal feel that his waiting and sad feelings are allowed"
+          }
+        ],
+        "setting": "A family home with a front door, a porch, and a garden where the cat liked to nap",
+        "narrative_plan": {
+          "beats": [
+            "Pascal sits by the door each evening, waiting for the cat to come home",
+            "Dev sits down beside him and says it is all right to miss the cat and to feel sad",
+            "Together they talk about the cat's favourite places and make a small plan to look for her in the garden",
+            "Pascal notices that the waiting feels lighter when he shares it, and they go to bed still hopeful"
+          ],
+          "emotional_trajectory": [
+            "longing",
+            "sadness",
+            "shared comfort",
+            "calm hope"
+          ],
+          "ending_strategy": "a calm, warm evening where the door stays closed for now but hope remains; the story returns to the door with a gentle, circular echo of the opening"
+        },
+        "style": {
+          "voice": "warm, honest, and gentle",
+          "literary_devices": [
+            "callbacks to earlier events",
+            "sensory imagery"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Dev"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "left_out_9",
+      "calls": 1,
+      "input_tokens": 13258,
+      "output_tokens": 734,
+      "latency_s": 4.37,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "a story about being left out at a birthday party"
+          ],
+          "inferred": [
+            "reassurance",
+            "gentle recognition of hurt feelings"
+          ],
+          "creative_decisions": [
+            "character names",
+            "the birthday party setting",
+            "how the child finds a way forward"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "realistic",
+          "emotional_goal": "feeling understood and hopeful again",
+          "themes": [
+            "being left out",
+            "feelings are allowed",
+            "finding a true friend"
+          ],
+          "tone": [
+            "warm",
+            "honest",
+            "gentle"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "sensitive",
+              "observant",
+              "quietly funny"
+            ],
+            "motivation": "understand why he was left out and find his place again"
+          },
+          {
+            "name": "Dev",
+            "species": null,
+            "role": "friend",
+            "personality": [
+              "loyal",
+              "a little awkward"
+            ],
+            "motivation": "make things right with Pascal"
+          },
+          {
+            "name": "Ms. Okafor",
+            "species": null,
+            "role": "trusted adult",
+            "personality": [
+              "calm",
+              "a good listener"
+            ],
+            "motivation": "help Pascal feel safe talking about his hurt"
+          }
+        ],
+        "setting": "A birthday party in a community hall, then the walk home and a kitchen table in the evening",
+        "narrative_plan": {
+          "beats": [
+            "Pascal arrives at a party where the group games are already being planned without him",
+            "He tries to join in, is waved off, and stands alone by the snack table feeling small",
+            "He walks home and tells his mum or dad about the hurt, and the feelings are taken seriously",
+            "Dev comes by later to say he noticed and was sorry, and the two find a quiet way to be friends again",
+            "Pascal goes to bed feeling understood, with a plan to invite someone to play next week"
+          ],
+          "emotional_trajectory": [
+            "hurt",
+            "loneliness",
+            "being heard",
+            "relief",
+            "hopeful calm"
+          ],
+          "ending_strategy": "a circular return to the snack table, now shared with a friend"
+        },
+        "style": {
+          "voice": "honest, warm, and understated",
+          "literary_devices": [
+            "callback",
+            "foreshadowing"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Dev",
+        "Ms. Okafor"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "ctl_dragon_picnic",
+      "calls": 1,
+      "input_tokens": 13270,
+      "output_tokens": 632,
+      "latency_s": 3.79,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a dragon",
+            "sad because it rained on his picnic"
+          ],
+          "inferred": [
+            "gentle humour",
+            "comfort for a small listener"
+          ],
+          "creative_decisions": [
+            "the dragon's name",
+            "the picnic setting",
+            "how the sun returns"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "humour",
+          "genre": "fantasy",
+          "emotional_goal": "feeling better after a disappointment",
+          "themes": [
+            "disappointment",
+            "making the best of things"
+          ],
+          "tone": [
+            "gentle",
+            "playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": "small dragon",
+            "role": "protagonist",
+            "personality": [
+              "grumpy at first",
+              "kind underneath"
+            ],
+            "motivation": "have a picnic that stays dry"
+          },
+          {
+            "name": "Ugo",
+            "species": "snail",
+            "role": "friend",
+            "personality": [
+              "cheerful",
+              "patient"
+            ],
+            "motivation": "share his big leaf umbrella"
+          }
+        ],
+        "setting": "A sunny meadow by a blue pond, where the picnic blanket gets soggy",
+        "narrative_plan": {
+          "beats": [
+            "Pascal unpacks his picnic and a sudden rain shower splashes everything",
+            "Pascal sulks and his tail droops, drip drip drop",
+            "Ugo the snail offers shelter under his big leaf",
+            "They laugh at the rain tapping a rhythm on the leaves",
+            "The sun returns and they picnic together in the sparkling puddles"
+          ],
+          "emotional_trajectory": [
+            "disappointment",
+            "gentle sulking",
+            "laughter",
+            "contentment"
+          ],
+          "ending_strategy": "a happy shared picnic in the sunshine"
+        },
+        "style": {
+          "voice": "warm and playful",
+          "literary_devices": [
+            "onomatopoeia",
+            "refrain"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "none",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "none",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Ugo"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "ctl_shy_ghost",
+      "calls": 1,
+      "input_tokens": 13257,
+      "output_tokens": 715,
+      "latency_s": 5.15,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_7_8",
+        "requirements": {
+          "explicit": [
+            "a ghost",
+            "afraid of people"
+          ],
+          "inferred": [
+            "gentle, friendly tone"
+          ],
+          "creative_decisions": [
+            "the ghost's name",
+            "the setting",
+            "how the ghost overcomes fear"
+          ]
+        },
+        "intent": {
+          "primary": "friendship",
+          "secondary": "reassurance",
+          "genre": "fantasy",
+          "emotional_goal": "feeling brave enough to be seen",
+          "themes": [
+            "fear of the unknown",
+            "kindness",
+            "being welcomed"
+          ],
+          "tone": [
+            "gentle",
+            "warm",
+            "whimsical"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": "ghost",
+            "role": "protagonist",
+            "personality": [
+              "shy",
+              "gentle",
+              "curious"
+            ],
+            "motivation": "keep out of sight of the people in the old mill house while longing to make a friend"
+          },
+          {
+            "name": "Ugo",
+            "species": "girl",
+            "role": "friend",
+            "personality": [
+              "brave",
+              "kind"
+            ],
+            "motivation": "find out who is humming in the attic"
+          }
+        ],
+        "setting": "An old mill house by a quiet river, with a creaky attic full of forgotten things",
+        "narrative_plan": {
+          "beats": [
+            "Pascal drifts through the mill house at night, hiding whenever a footstep comes near",
+            "Ugo hears a soft humming in the attic and goes to look instead of running away",
+            "Pascal freezes, expecting to be frightened off, but Ugo simply says hello and offers him a warm biscuit",
+            "Pascal explains he has been afraid of people for so long that he forgot how to be seen",
+            "Together they hum the same tune, and Pascal drifts out by the window feeling welcome"
+          ],
+          "emotional_trajectory": [
+            "unease",
+            "surprise",
+            "tenderness",
+            "belonging",
+            "calm"
+          ],
+          "ending_strategy": "Pascal returns to the attic each evening to hum with Ugo, a gentle circular return to the first humming"
+        },
+        "style": {
+          "voice": "warm and gently whimsical",
+          "literary_devices": [
+            "Sensory imagery",
+            "Callbacks to earlier events"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "none",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "none",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Ugo"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "ctl_lost_horse",
+      "calls": 1,
+      "input_tokens": 13268,
+      "output_tokens": 616,
+      "latency_s": 3.67,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a knight",
+            "the knight's horse gets lost in the fog"
+          ],
+          "inferred": [
+            "gentle adventure",
+            "a happy reunion"
+          ],
+          "creative_decisions": [
+            "the knight's name",
+            "the horse's name",
+            "the fog's setting",
+            "how they find each other"
+          ]
+        },
+        "intent": {
+          "primary": "adventure",
+          "secondary": "friendship",
+          "genre": "fantasy",
+          "emotional_goal": "warm reunion and courage",
+          "themes": [
+            "friendship",
+            "finding the way home"
+          ],
+          "tone": [
+            "gentle",
+            "playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "brave",
+              "kind"
+            ],
+            "motivation": "find his horse before the fog gets any thicker"
+          },
+          {
+            "name": "Dev",
+            "species": "horse",
+            "role": "companion",
+            "personality": [
+              "gentle",
+              "a little bit silly"
+            ],
+            "motivation": "find the way back to Pascal"
+          }
+        ],
+        "setting": "A green hill above a village, wrapped in soft morning fog",
+        "narrative_plan": {
+          "beats": [
+            "The fog rolls in and Dev wanders off, and Pascal cannot see him",
+            "Pascal calls out and listens for the jingle of Dev's bell",
+            "He follows the sounds of a splashing stream and a bell ringing softly",
+            "He finds Dev stuck happily in a patch of clover, and they walk home together under the fading fog"
+          ],
+          "emotional_trajectory": [
+            "worry",
+            "hope",
+            "relief",
+            "contentment"
+          ],
+          "ending_strategy": "a calm walk home to a warm supper by the castle fire"
+        },
+        "style": {
+          "voice": "simple, warm, and rhythmic",
+          "literary_devices": [
+            "onomatopoeia",
+            "refrains"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "none",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "none",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Dev"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "ctl_museum_key",
+      "calls": 1,
+      "input_tokens": 13253,
+      "output_tokens": 726,
+      "latency_s": 4.7,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "a mystery",
+            "a missing museum key"
+          ],
+          "inferred": [
+            "clever clues",
+            "a satisfying resolution"
+          ],
+          "creative_decisions": [
+            "the characters",
+            "the museum",
+            "what the key opens",
+            "the solution"
+          ]
+        },
+        "intent": {
+          "primary": "mystery",
+          "secondary": "friendship",
+          "genre": "mystery",
+          "emotional_goal": "satisfied curiosity",
+          "themes": [
+            "teamwork",
+            "noticing small details"
+          ],
+          "tone": [
+            "suspenseful but gentle",
+            "clever"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "observant",
+              "methodical"
+            ],
+            "motivation": "find the missing key before the museum opens"
+          },
+          {
+            "name": "Dev",
+            "species": null,
+            "role": "friend",
+            "personality": [
+              "imaginative",
+              "talkative"
+            ],
+            "motivation": "prove that the night guard is not to blame"
+          },
+          {
+            "name": "Ugo",
+            "species": null,
+            "role": "museum guard",
+            "personality": [
+              "gruff",
+              "kind underneath"
+            ],
+            "motivation": "keep the museum safe after dark"
+          }
+        ],
+        "setting": "The Hartwell Natural History Museum, after closing time, with its echoing halls and glass cases",
+        "narrative_plan": {
+          "beats": [
+            "Pascal notices the brass key missing from the display case of the old clock exhibit",
+            "Dev suggests a theory involving a secret passage, and they find scratch marks on the floor",
+            "Ugo is suspected, but Pascal notices he always hums the same tune on his rounds, and the humming leads them to the key",
+            "The key is found tucked inside a stuffed owl's display, placed there by a visiting child who wanted to return a lost family heirloom to the museum"
+          ],
+          "emotional_trajectory": [
+            "curiosity",
+            "suspicion",
+            "relief",
+            "satisfaction"
+          ],
+          "ending_strategy": "Pascal and Dev return the next morning to hear the clock chime, closing the story where it began"
+        },
+        "style": {
+          "voice": "clear, lively, and gently suspenseful",
+          "literary_devices": [
+            "foreshadowing",
+            "callbacks to earlier events"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "none",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "none",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Dev",
+        "Ugo"
+      ],
+      "new_from_suggestions": 3
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "intent_comfort_5",
+      "calls": 1,
+      "input_tokens": 13270,
+      "output_tokens": 773,
+      "latency_s": 5.46,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "comforting story for a five-year-old whose pet died"
+          ],
+          "inferred": [
+            "gentle parallel story",
+            "simple words and repetition"
+          ],
+          "creative_decisions": [
+            "a small animal character facing a similar loss in an imaginary world",
+            "a gentle friend who helps",
+            "the sound of a soft refrain"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "relaxation",
+          "genre": "gentle fantasy",
+          "emotional_goal": "comfort and feeling that sadness is allowed",
+          "themes": [
+            "loss and remembering",
+            "being cared for by friends"
+          ],
+          "tone": [
+            "soft",
+            "warm",
+            "calm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": "little hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "loving"
+            ],
+            "motivation": "miss his old friend, a small brown hen named Pip, who has died and will not come back"
+          },
+          {
+            "name": "Ugo",
+            "species": "tortoise",
+            "role": "comforter",
+            "personality": [
+              "slow",
+              "patient",
+              "kind"
+            ],
+            "motivation": "sit with Pascal and help him feel better"
+          }
+        ],
+        "setting": "A meadow of soft grass and tall daisies beside a quiet stream",
+        "narrative_plan": {
+          "beats": [
+            "Pascal sits alone by the empty nest where Pip used to sleep, feeling sad",
+            "Ugo comes slowly across the grass and sits down beside him",
+            "Pascal tells Ugo that Pip has died and will not come back, and that it is all right to feel sad",
+            "They remember the happy things Pip loved, like the sound of the stream and warm seeds",
+            "Pascal feels a little lighter and the meadow settles into a calm, golden evening"
+          ],
+          "emotional_trajectory": [
+            "sadness",
+            "being heard",
+            "gentle remembering",
+            "calm warmth"
+          ],
+          "ending_strategy": "a calm evening with Pascal held close by his friend, ending on warmth rather than the loss"
+        },
+        "style": {
+          "voice": "soft, simple, and repetitive like a lullaby",
+          "literary_devices": [
+            "refrain: 'slow and steady, friends stay near'",
+            "onomatopoeia of the gentle stream, plip-plop"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Ugo"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "intent_explain_5",
+      "calls": 1,
+      "input_tokens": 13268,
+      "output_tokens": 875,
+      "latency_s": 4.79,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "explain to a five-year-old why her dog won't come back"
+          ],
+          "inferred": [
+            "gentle, truthful explanation of death",
+            "comfort and permission to feel sad"
+          ],
+          "creative_decisions": [
+            "parallel story about a small animal friend who lost a companion",
+            "character names from suggested names",
+            "gentle imaginary setting"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": null,
+          "genre": "gentle realistic fable",
+          "emotional_goal": "understanding loss and feeling safe with sadness",
+          "themes": [
+            "loss",
+            "love that stays",
+            "feelings are allowed"
+          ],
+          "tone": [
+            "calm",
+            "warm",
+            "tender"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": "young hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "tender-hearted"
+            ],
+            "motivation": "understand why his old friend the mole no longer comes out to play"
+          },
+          {
+            "name": "Dev",
+            "species": "wise old tortoise",
+            "role": "trusted adult",
+            "personality": [
+              "patient",
+              "gentle"
+            ],
+            "motivation": "help Pascal understand that the mole has died and that missing him is alright"
+          },
+          {
+            "name": "Ugo",
+            "species": "robin",
+            "role": "friend",
+            "personality": [
+              "cheerful",
+              "chirpy"
+            ],
+            "motivation": "share favourite memories of the mole to bring comfort"
+          }
+        ],
+        "setting": "A meadow of soft grass beside a quiet stream, where the hedgerow is full of wildflowers",
+        "narrative_plan": {
+          "beats": [
+            "Pascal searches the meadow for his friend the mole, who always whistled and dug little tunnels",
+            "Pascal feels worried and sad that the mole has not come back",
+            "Dev gently explains that the mole has died, that he will not come back, and that it is alright to feel sad",
+            "Ugo sings a song about the good times they shared with the mole, and Pascal feels a little warmer",
+            "Pascal plants a flower in memory of the mole and goes home feeling calm and loved"
+          ],
+          "emotional_trajectory": [
+            "curiosity",
+            "worry",
+            "sadness allowed",
+            "comfort",
+            "calm warmth"
+          ],
+          "ending_strategy": "planting a flower and a peaceful walk home with a loving memory"
+        },
+        "style": {
+          "voice": "gentle, simple, and warm",
+          "literary_devices": [
+            "onomatopoeia for the mole's whistle",
+            "refrain: 'and that is alright'"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [
+          "Changed the dog to a mole to form a parallel story; death named plainly and kindly, not described as sleep or going away"
+        ],
+        "support_mode": "parallel",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "parallel",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Dev",
+        "Ugo"
+      ],
+      "new_from_suggestions": 3
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "intent_comfort_10",
+      "calls": 1,
+      "input_tokens": 13264,
+      "output_tokens": 683,
+      "latency_s": 4.07,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "comforting story",
+            "child lost his pet"
+          ],
+          "inferred": [
+            "direct, gentle acknowledgment of the loss",
+            "child's feelings are allowed"
+          ],
+          "creative_decisions": [
+            "the child's name",
+            "how the story frames the loss",
+            "the story's setting and characters"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "realistic",
+          "emotional_goal": "comfort and feeling understood",
+          "themes": [
+            "grief",
+            "remembering a loved pet",
+            "feelings are allowed"
+          ],
+          "tone": [
+            "gentle",
+            "warm",
+            "calm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Emre",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "thoughtful",
+              "sad but brave"
+            ],
+            "motivation": "find a way to keep his pet close in his heart"
+          },
+          {
+            "name": "Pascal",
+            "species": null,
+            "role": "trusted adult",
+            "personality": [
+              "patient",
+              "a good listener"
+            ],
+            "motivation": "help Emre feel less alone"
+          }
+        ],
+        "setting": "A backyard garden at the end of a summer day, with the pet's favourite sunny patch of grass",
+        "narrative_plan": {
+          "beats": [
+            "Emre sits in the garden feeling the empty space where his pet used to be",
+            "Pascal sits beside him and says it is okay to feel sad, and that the loss is real",
+            "They talk about the pet's favourite things and the small ways it made their days better",
+            "Emre notices the sunny patch and realises the memories of his pet stay with him",
+            "They plant a small flower in that spot to remember the pet, and Emre feels warmth and calm"
+          ],
+          "emotional_trajectory": [
+            "sadness",
+            "shared understanding",
+            "remembering",
+            "gentle comfort"
+          ],
+          "ending_strategy": "a calm evening with the flower and the memories, ending on warmth rather than the loss itself"
+        },
+        "style": {
+          "voice": "warm, direct, and tender",
+          "literary_devices": [
+            "callback",
+            "personification"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Emre",
+        "Pascal"
+      ],
+      "new_from_suggestions": 2
+    },
+    {
+      "set": "full",
+      "rep": 1,
+      "group": "support",
+      "id": "intent_fiction_rabbit",
+      "calls": 1,
+      "input_tokens": 13259,
+      "output_tokens": 669,
+      "latency_s": 4.47,
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_7_8",
+        "requirements": {
+          "explicit": [
+            "a rabbit experiencing grief"
+          ],
+          "inferred": [
+            "a gentle comforting story about loss"
+          ],
+          "creative_decisions": [
+            "the rabbit's name",
+            "the loss",
+            "the setting",
+            "how the rabbit finds comfort"
+          ]
+        },
+        "intent": {
+          "primary": "reassurance",
+          "secondary": "friendship",
+          "genre": "realistic fantasy",
+          "emotional_goal": "comfort after loss",
+          "themes": [
+            "grief",
+            "memory",
+            "friendship"
+          ],
+          "tone": [
+            "gentle",
+            "warm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Pascal",
+            "species": "rabbit",
+            "role": "protagonist",
+            "personality": [
+              "quiet",
+              "thoughtful"
+            ],
+            "motivation": "find a way to feel close to his grandmother again"
+          },
+          {
+            "name": "Ugo",
+            "species": "tortoise",
+            "role": "trusted friend",
+            "personality": [
+              "patient",
+              "kind"
+            ],
+            "motivation": "help Pascal remember the good times"
+          }
+        ],
+        "setting": "A meadow with a tall oak tree and a little garden of carrots",
+        "narrative_plan": {
+          "beats": [
+            "Pascal finds his grandmother's favourite carrot patch empty, and remembers she died last winter",
+            "Ugo sits with him and gently explains that Pascal's sadness is allowed",
+            "They walk through the meadow and Pascal shares memories of the things she loved",
+            "Pascal plants a carrot seed in her memory and they agree to tend it together",
+            "Pascal goes home feeling warm, knowing he can carry her with him"
+          ],
+          "emotional_trajectory": [
+            "sadness",
+            "tenderness",
+            "remembering",
+            "gentle comfort"
+          ],
+          "ending_strategy": "Pascal plants the seed and returns home, ending where the story began with a new carrot shoot"
+        },
+        "style": {
+          "voice": "calm, honest and warm",
+          "literary_devices": [
+            "callback",
+            "sensory imagery"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": [],
+        "support_mode": "direct",
+        "length_phrase": "",
+        "length_min_words": null,
+        "length_max_words": null,
+        "length_strict": false
+      },
+      "status": "ready",
+      "operation": "new_story",
+      "support_mode": "direct",
+      "copied": [],
+      "new_names": [
+        "Pascal",
+        "Ugo"
+      ],
+      "new_from_suggestions": 2
+    }
+  ]
+}

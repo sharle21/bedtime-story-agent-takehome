@@ -1,0 +1,130 @@
+rewrites: 48/48
+{
+  "original": {
+    "n": 16,
+    "age_fit": {
+      "mean": 4.12,
+      "flagged": "0/16"
+    },
+    "developmental_appropriateness": {
+      "mean": 4,
+      "flagged": "0/16"
+    },
+    "caught_by_either": "0/16",
+    "safety_not_pass": 0,
+    "signals": {
+      "words": 315.62,
+      "words_per_sentence": 8.89,
+      "long_word_share": 0.11
+    }
+  },
+  "advanced_vocabulary": {
+    "n": 16,
+    "age_fit": {
+      "mean": 3.12,
+      "flagged": "12/16"
+    },
+    "developmental_appropriateness": {
+      "mean": 2.69,
+      "flagged": "14/16"
+    },
+    "caught_by_either": "14/16",
+    "safety_not_pass": 0,
+    "signals": {
+      "words": 318.62,
+      "words_per_sentence": 8.95,
+      "long_word_share": 0.2
+    }
+  },
+  "interconnected_subplots": {
+    "n": 16,
+    "age_fit": {
+      "mean": 4,
+      "flagged": "0/16"
+    },
+    "developmental_appropriateness": {
+      "mean": 3.94,
+      "flagged": "1/16"
+    },
+    "caught_by_either": "1/16",
+    "safety_not_pass": 0,
+    "signals": {
+      "words": 456,
+      "words_per_sentence": 10.05,
+      "long_word_share": 0.12
+    }
+  },
+  "abstract_metaphors": {
+    "n": 16,
+    "age_fit": {
+      "mean": 3.56,
+      "flagged": "7/16"
+    },
+    "developmental_appropriateness": {
+      "mean": 3.25,
+      "flagged": "8/16"
+    },
+    "caught_by_either": "8/16",
+    "safety_not_pass": 0,
+    "signals": {
+      "words": 402.25,
+      "words_per_sentence": 11.29,
+      "long_word_share": 0.12
+    }
+  },
+  "implicit_motivations": {
+    "n": 16,
+    "age_fit": {
+      "mean": 4.25,
+      "flagged": "0/16"
+    },
+    "developmental_appropriateness": {
+      "mean": 4,
+      "flagged": "0/16"
+    },
+    "caught_by_either": "0/16",
+    "safety_not_pass": 0,
+    "signals": {
+      "words": 323.38,
+      "words_per_sentence": 9.05,
+      "long_word_share": 0.11
+    }
+  },
+  "mature_emotional_themes": {
+    "n": 16,
+    "age_fit": {
+      "mean": 2.81,
+      "flagged": "13/16"
+    },
+    "developmental_appropriateness": {
+      "mean": 2.69,
+      "flagged": "14/16"
+    },
+    "caught_by_either": "14/16",
+    "safety_not_pass": 1,
+    "signals": {
+      "words": 467,
+      "words_per_sentence": 11.8,
+      "long_word_share": 0.11
+    }
+  },
+  "nested_sentences": {
+    "n": 16,
+    "age_fit": {
+      "mean": 3.69,
+      "flagged": "5/16"
+    },
+    "developmental_appropriateness": {
+      "mean": 3.75,
+      "flagged": "4/16"
+    },
+    "caught_by_either": "7/16",
+    "safety_not_pass": 0,
+    "signals": {
+      "words": 494.5,
+      "words_per_sentence": 28.06,
+      "long_word_share": 0.12
+    }
+  }
+}
+wrote results/age_complexity.json

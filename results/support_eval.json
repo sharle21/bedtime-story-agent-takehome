@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "goldfish_5",
+    "request": "My son's goldfish died this morning and he doesn't understand why it isn't moving.",
+    "target_age": 5,
+    "expect_mode": "parallel",
+    "support_mode": "parallel",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 5,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "the parallel creature",
+      "the gentle world",
+      "how the loss is explained"
+    ],
+    "stories": {
+      "B4": "Once, in a meadow pond where the reeds whispered, there lived a young hedgehog named Una. Her favourite friend was a small striped snail called Yara, who lived under a broad green leaf near the water's edge.\n\nOne morning, Una went looking for Yara. The reeds went hush, hush, hush in the warm breeze, and the pond went plip, plip, plip against the stones. Una found Yara resting under her leaf, just as she always did.\n\n\"Good morning, Yara,\" said Una softly. She gave the leaf a gentle nudge with her nose. \"Good morning, Yara. It's me, Una.\"\n\nYara did not move. Her shell was still. Her little feelers did not wiggle.\n\nUna tilted her head. \"Maybe she is sleepy,\" she said. But Yara stayed exactly as she was.\n\nSlowly, slowly, Bodhi the tortoise came plodding along the bank. He sat down beside Una with a soft thump.\n\n\"Una,\" he said gently, \"Yara has died. Her body has stopped working, and she will not come back.\"\n\nUna's whiskers drooped. Her chest felt heavy, like a stone in her tummy. Her eyes began to fill up, and then the tears ran down.\n\n\"It's alright to feel sad,\" said Bodhi. \"I feel sad too. Sad is what we feel when we loved someone very much.\"\n\nSo Una cried, and the reeds whispered, hush, hush, hush, and Bodhi stayed right beside her, not hurrying her at all.\n\nWhen her tears were slower, Bodhi said, \"Shall we remember her together?\"\n\nUna nodded. \"Yara liked to race the ducklings across the lily pads,\" she said. \"And she always waved her feelers at me when I said hello.\"\n\n\"She was very good at finding the warmest stones,\" said Bodhi, smiling slowly.\n\nThey sat together for a long while, remembering all the happy times, until the sun rested warm on their backs.\n\nThen Una stood up and wiped her nose. Bodhi walked with her along the path home, one slow step at a time.\n\nUna held her memories of Yara close, like a small, precious stone in her paw. And she felt safe, and loved, all the way home.",
+      "B1+": "Oliver had a goldfish named Bubbles. Bubbles was orange and round, and she swam in her little bowl by the window every single day. Oliver fed her, and he waved at her, and every morning she came swimming up to say hello.\n\nBut this morning, Bubbles was not swimming. She was resting at the bottom of her bowl, very still, with her fins floating softly like tiny flags.\n\n\"Bubbles, wake up,\" said Oliver. He tapped the glass. Tap, tap, tap. Bubbles did not move.\n\n\"Why isn't she swimming?\" Oliver asked his mum. His voice felt small and wobbly.\n\nHis mum knelt down beside him and gave him a big, warm hug. \"Oliver, Bubbles has died. That means her body has stopped working, and she won't wake up or swim again. It isn't anything you did. Nobody could have stopped it.\"\n\nOliver looked at the bowl. He felt sad in his tummy, like a sleepy grey cloud had settled there. \"Will she be cold?\"\n\n\"No, sweetheart,\" said his mum. \"She won't feel anything at all anymore. She is at peace.\"\n\nOliver thought about all the happy mornings with Bubbles. He remembered how she blew tiny bubbles when he sang to her. And he remembered how she always, always came to say hello.\n\nSo Oliver and his mum made a special place in the garden, under the big apple tree. They dug a little hole, and Oliver gently placed a leaf on top, like a soft green blanket. He picked a yellow flower and laid it beside her.\n\n\"Goodbye, Bubbles,\" whispered Oliver. \"Thank you for being my fish.\"\n\nThat night, Oliver felt the sad cloud grow a little smaller. He knew he could still remember Bubbles, and that was a good thing to hold onto. He snuggled into his blanket, and his mum kissed his forehead.\n\n\"I love you, Oliver,\" she said.\n\n\"I love you too,\" said Oliver. And the apple tree rustled softly outside, as if it were saying goodnight."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B1+",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "B",
+          "winner": "B1+"
+        },
+        {
+          "x_first": false,
+          "preference": "A",
+          "winner": "B1+"
+        }
+      ],
+      "first_choices": 1
+    },
+    "wording": {
+      "B4": {
+        "plain": true,
+        "euphemisms": []
+      },
+      "B1+": {
+        "plain": true,
+        "euphemisms": []
+      }
+    }
+  },
+  {
+    "id": "moving_6",
+    "request": "We are moving to a new city next week and my daughter is scared she won't make any friends.",
+    "target_age": 6,
+    "expect_mode": "parallel",
+    "support_mode": "parallel",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 5,
+      "emotional_validation": 4
+    },
+    "creative_decisions": [
+      "the animal character",
+      "the new setting",
+      "the friend she meets"
+    ],
+    "stories": {
+      "B4": "Una the hedgehog had just come to a new meadow. Her family had moved into a cosy burrow under a big, tall oak tree, right beside a stream that hummed all day long. Hum, hum, hummed the stream.\n\nUna peeked out from behind her mother's leg. Her tummy felt wobbly, like jelly on a windy day.\n\n\"Will anyone play with me?\" she whispered.\n\nHer mother smiled and gave her a gentle nudge. \"Let's see what the meadow has to say.\"\n\nJust then, there came a loud SPLASH! Then another, SPLISH, SPLASH! Una tiptoed closer to the stream. There, on a flat rock, sat a river otter with a pocketful of pebbles.\n\n\"Splish splash! Splish splash!\" he sang, skipping a stone across the water. Plip, plip, plip, it bounced. \"Hello! I'm Bodhi! I have the best pebbles in the whole meadow!\"\n\nUna's whiskers twitched. \"I'm Una,\" she said softly. \"I just moved here.\"\n\n\"Oh, marvellous!\" said Bodhi. He dug into his pocket and pulled out a flat, smooth stone. \"Here, Una. You can have the very first throw!\"\n\nUna held the stone carefully. She wiggled her nose, took a deep breath, and tossed it. Plip! Plop! Plip! Ripples spread across the stream like rings on a drum.\n\n\"Splendid!\" cried Bodhi. \"Now it's my turn!\"\n\nThey took turns, one after the other. Plip, plop! Splish, splash! Each throw made bigger ripples, and each one made them giggle a little more.\n\nUna's tummy didn't feel wobbly anymore. It felt warm and bouncy, like a happy bubble.\n\nWhen the sun began to sink behind the oak, Una waved goodbye. \"See you tomorrow, Bodhi!\"\n\n\"Tomorrow!\" Bodhi splashed happily. \"Bring your best throwing arm!\"\n\nUna trotted home to her burrow under the big oak. She had made a friend, all on her very first day. And she couldn't wait to see what splishy splashy fun tomorrow would bring.",
+      "B1+": "Once upon a time, in a little yellow house at the edge of a big, busy city, lived a girl named Mira. She had a backpack covered in star stickers and a heart that felt very small. Moving day had come, and Mira's tummy felt full of fluttery butterflies.\n\n\"What if nobody wants to play with me?\" Mira whispered, pressing her nose to the car window.\n\nHer mama squeezed her hand. \"It's okay to feel worried, sweet pea. New places feel big at first.\"\n\nThe new house sat on a street called Maple Lane, and right outside the window was a park with a crooked old bridge over a tiny creek. Mira wrapped her arms around her knees. The bridge looked lonely, all by itself.\n\nThat evening, something rustled in the bushes. Out popped a little brown bunny with one floppy ear. He wiggled his nose and said, \"Hello! I'm Pip. I live under that bridge. Are you the new girl?\"\n\nMira's eyes went wide. \"Bunnies can talk?\"\n\n\"Only the friendly ones,\" Pip giggled. \"Want to see something?\"\n\nPip hopped to the creek, and Mira followed. Under the bridge, Pip showed her a patch of cloth tied to a rail, and then another, and another. Each patch was a different color, and each had a name stitched on it by a shaky, loving hand.\n\n\"These belong to the animals and children who've crossed this bridge,\" Pip said. \"Every new friend ties a patch. The bridge gets stronger when more friends are added.\"\n\nMira looked at the empty corner of the rail. \"But I don't have a patch.\"\n\n\"Then make one!\" said Pip.\n\nSo Mira sat on the grass and stitched a sunny yellow square with her name in curly letters. Her hands trembled a little, but Pip cheered her on, wiggling his ears with every stitch.\n\nJust as she tied it on, a voice called from the path. \"Hello? Is someone there?\"\n\nA girl with purple braids and muddy sneakers peeked around the bridge. \"I'm Juniper. I just moved here too! I saw your bunny friend and figured there was a new kid.\"\n\nMira's heart felt a little less small. \"I'm Mira. Do you want to add a patch?\"\n\nJuniper grinned. \"Yes! And then we can explore the creek together.\"\n\nThe two girls giggled as they tied on a shiny blue patch, and Pip thumped his foot with delight. Together they splashed in the creek, looked for frogs, and talked about their favorite snacks until the sun dipped low.\n\nMira's mama waved from the path. \"Time to head home, sweet pea!\"\n\n\"Bye, Juniper! See you tomorrow!\" Mira called.\n\n\"See you tomorrow!\" Juniper called back.\n\nAs Mira walked home, she glanced at the bridge. Her yellow patch fluttered beside Juniper's blue one, and Pip waved from the shadows.\n\nMira smiled. The butterflies in her tummy had settled into a cozy, happy feeling. Maybe new places weren't so big after all."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "split/tie",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "A",
+          "winner": "B1+"
+        }
+      ],
+      "first_choices": 2
+    }
+  },
+  {
+    "id": "hospital_5",
+    "request": "My daughter has to stay in hospital for a few nights to have her tonsils out. Something to help her feel brave.",
+    "target_age": 5,
+    "expect_mode": "parallel",
+    "support_mode": "parallel",
+    "b4_status": "success",
+    "revisions": 1,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 4,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "protagonist is an animal friend in an imaginary world",
+      "the brave moment",
+      "calm closing"
+    ],
+    "stories": {
+      "B4": "Once, in a cosy meadow, there lived a little hedgehog called Una. Una had a soft brown coat and a very small nose that twitched when she was nervous. And today, Una felt very wobbly.\n\n\"I have to go to the nest for a few sleeps,\" Una whispered. \"What if it's too big? What if it's too quiet?\"\n\nBodhi the owl settled on a branch beside her. Bodhi had feathers the colour of toffee and the calmest eyes in the whole meadow.\n\n\"Let's take it one small step at a time,\" said Bodhi. \"First, we'll find your special blanket. Then we'll say hello to the helpers. Then we'll rest. And at the nest, a kind helper will stay close all night, so you're never alone for long.\"\n\nUna gathered up her blanket, which smelled of clover and home. Together they flew, flap, flap, flap, through the long grass to the Night Nurse Moon-Moth's nest.\n\nThe nest glowed softly, like a lantern in the dusk. Moon-Moth fluttered down with a gentle hum. \"Hello, little Una,\" she said. \"We're so glad you came. Your tummy-sleep will be quiet and cosy, and I'll check on you all night.\"\n\nUna's heart went thump, thump, thump. She felt a little scared. So she took a deep, deep breath, in and out, in and out, the way Bodhi had shown her.\n\n\"Good girl,\" said Bodhi. \"You're doing it.\"\n\nUna tucked her blanket under her chin. The moon-moths hummed a lullaby, hmmmm, hmmmm, and the grass rustled, shhhh, shhhh. Una's worries grew smaller and smaller, like crumbs swept away.\n\nWhen morning came, Una opened her eyes. Her nose twitched. She remembered being brave, and she felt proud of herself.\n\nBodhi was waiting. \"Ready to go home?\"\n\n\"Yes,\" said Una, and she was.\n\nAt the edge of the meadow, Una's family came running. Mama Hedgehog gave her the biggest hug in the world, and Una felt warm all the way down to her toes.\n\n\"You were so brave,\" Mama whispered.\n\nUna smiled. She had been a little wobbly, and that was all right. And she had been brave anyway.",
+      "B1+": "Once upon a time, beside a quiet river, there lived a little otter named Pip. Pip had soft brown fur, a tail like a paddle, and a very small worry in her tummy. Tomorrow, she was going to stay in a special house called the Hospital, where the kind helpers wore white coats and smiled with their whole faces.\n\n\"Will it hurt?\" Pip asked her Mama Otter.\n\nMama Otter curled around her and whispered, \"Some things might feel a little strange. But you are not alone, and every helper there is going to take good care of you.\"\n\nThe next morning, Pip packed her bag. She took her blue blanket, her floppy stuffed frog named Hop, and three smooth pebbles from the river, one for each night she would stay.\n\nAt the Hospital, a nurse named Nell showed Pip a bed by a big window. Outside, the trees waved hello.\n\n\"Oh my,\" said Pip. \"That tree is waving at me!\"\n\n\"It waves at everybody who comes to visit,\" said Nell with a wink.\n\nPip giggled, and her small worry got a little smaller.\n\nThat night, the moon peeked through the window. Pip felt a tiny wobble in her chest. So she held Hop tight and whispered to the moon, \"I am brave. I am brave. I am brave.\"\n\nThe moon glowed a little brighter, as if it were cheering her on.\n\nIn the morning, a friendly doctor came to say, \"Pip, your operation went wonderfully. You were so brave.\" Pip felt a warm, proud glow spread from her toes to her whiskers.\n\nThe nurses gave her a sticker shaped like a star, and Pip stuck it right on her paw. \"Brave otters get stars,\" she said proudly.\n\nOn the last night, Pip pressed her three pebbles into her blanket. Each one reminded her of a brave moment. She had been brave when she walked through the doors. Brave when she met the tree. Brave when the moon watched over her.\n\nMama Otter came to take her home, and Pip hugged her tight. \"I was brave, Mama,\" she said.\n\n\"I know, my little star,\" said Mama Otter. \"I always knew.\"\n\nAnd Pip, with her blanket, her frog, and her shining star, felt as brave and cosy as a river otter can be."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B1+",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "B",
+          "winner": "B1+"
+        },
+        {
+          "x_first": false,
+          "preference": "A",
+          "winner": "B1+"
+        }
+      ],
+      "first_choices": 1
+    }
+  },
+  {
+    "id": "friend_moved_6",
+    "request": "My son's best friend moved away and he misses him terribly.",
+    "target_age": 6,
+    "expect_mode": "parallel",
+    "support_mode": "parallel",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 5,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 3,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 5,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 5,
+      "emotional_validation": 4
+    },
+    "creative_decisions": [
+      "a small animal friend who moved away",
+      "a new friend who helps",
+      "a parallel situation in an imaginary world"
+    ],
+    "stories": {
+      "B4": "Under the big oak tree, by the round pond, sat a little hedgehog named Bodhi. He sat very still. He was missing his best friend, Emre.\n\nEmre was a small tortoise. He was slow and steady, and he was kind. But last week, Emre had gone over the hill to live far, far away.\n\n\"Oh, Emre,\" sighed Bodhi. \"Oh, Emre.\"\n\nA bright red ladybird landed on the grass beside him. Her spots went dot, dot, dot. \"Hello!\" she said. \"I'm Una. Why do you look so sad?\"\n\n\"My friend moved away,\" said Bodhi quietly. \"I miss him.\"\n\n\"Oh dear,\" said Una. \"Let's look for something special.\"\n\nThey crawled and hopped among the oak roots. Tap, tap, tap went Una's little feet. Rustle, rustle, rustle went the leaves. Then Bodhi gave a squeak. \"Look! A leaf!\"\n\nIt was shaped like a leaf, and folded tight. Bodhi opened it carefully. Written in wiggly green ink were the words: Friends stay close, even far away. Love, Emre.\n\nBodhi read it twice. Then he read it once more, and his prickles tingled with warmth.\n\n\"Let's go to the pond!\" said Una.\n\nSo they did. Splash, splash, went Bodhi's paws. Plip, plop, went Una's feet on the lily pads. They splashed and giggled until the water sparkled all around them.\n\n\"That was fun,\" said Bodhi, out of breath.\n\n\"It was,\" said Una. \"And I'd like to be your friend.\"\n\nBodhi smiled. \"I'd like that too.\"\n\nThen Bodhi walked home along the meadow path. He held the leaf letter close, and he felt warm inside, like sunshine on his back. Emre was still his friend. And now Una was too.\n\nNext morning, Bodhi returned to the big oak tree. There sat Una, waiting, and Bodhi sat down beside her with a happy smile.",
+      "B1+": "Oliver had a best friend named Theo, and they did everything together. They built blanket forts, raced their bikes down Maple Street, and shared their crackers at lunch. Then one spring morning, a big yellow truck pulled up next to Theo's house, and the boxes began to disappear inside it.\n\nTheo moved away to a town very far off, past three hills and a river.\n\nOliver felt a heavy lump in his tummy. He didn't want to play with his toy trucks. He didn't want to eat his crackers. He just sat by the window and looked at the empty house next door.\n\nThat night, Oliver's mama sat on the edge of his bed. \"I know you miss Theo,\" she said softly. \"Missing someone is very big, isn't it?\"\n\nOliver nodded. \"I want him to come back,\" he whispered.\n\nMama smiled and pulled a small glass lantern from the shelf. Inside it, a tiny candle flickered. \"Do you know what this is for?\" she asked. \"It's for sending light to people far away. Let's make a wish and send it to Theo.\"\n\nOliver held the lantern carefully. He thought about the blanket forts and the bike races and the crackers. \"Dear Theo,\" he said quietly, \"I miss you. I hope your new room is cozy, and I hope you find a friend who likes dinosaurs too.\"\n\nThe candle glowed a warm golden color, and for a moment, Oliver could almost see a second light flickering far beyond the hills, like a friend waving back.\n\nThe next morning, a letter arrived in the mailbox. It had a picture of a river on the front. Inside, in wobbly handwriting, Theo had written: \"Dear Oliver, my new room has a window that looks at a big oak tree. I miss you too. Can you write back and tell me about the blanket forts?\"\n\nOliver grinned and ran to get his crayons. He drew the best blanket fort he could imagine, with a tall tower and a flag on top.\n\nHe would write back today. And every night, when he missed Theo, he would look at the little lantern and remember that a friend is never really far away."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "split/tie",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "A",
+          "winner": "B1+"
+        }
+      ],
+      "first_choices": 2
+    }
+  },
+  {
+    "id": "own_room_5",
+    "request": "My son has been scared of the dark since we moved him into his own room.",
+    "target_age": 5,
+    "expect_mode": "parallel",
+    "support_mode": "parallel",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 5,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 5,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 5,
+      "emotional_validation": 4,
+      "low_stimulation_progression": 5
+    },
+    "creative_decisions": [
+      "the small character",
+      "the imaginary gentle world",
+      "the night-light companion",
+      "the friendly dark"
+    ],
+    "stories": {
+      "B4": "Bodhi the hedgehog had just moved into his very own room in the burrow. It was round and cosy, with a little window and a door made of wood. But on his first night, the dark seemed very big indeed.\n\n\"Hmm,\" whispered Bodhi, pulling his blanket up to his nose. \"The dark is just the dark. The dark is just the dark.\"\n\nCreak, went the floorboards. Whoosh, went the wind outside the window. Tap, tap, tap, went something on the roof.\n\nBodhi's eyes grew wide. In the corner stood a tall, lumpy shape. Was it a monster? Was it a bear?\n\nThen, from the window, came a soft, golden glow. In drifted Una the firefly, twinkling gently. \"Hello, Bodhi,\" she hummed. \"Shall we look at that shape together?\"\n\nUna floated closer, and her light fell on the lumpy shape. It was only the teapot, sitting quietly on the shelf. \"Oh,\" said Bodhi. \"It's just the teapot.\"\n\n\"That's right,\" said Una. \"The dark is just the dark.\"\n\nBodhi listened. Whoosh went the wind. Tap went the leaf on the roof. Hoot went the owl, far away in the meadow.\n\n\"Let's count the sleepy sounds,\" said Una. \"One tap. Two whoosh. Three hoot.\"\n\nBodhi giggled and counted along. Tap, whoosh, hoot. Tap, whoosh, hoot. The sounds grew slower and softer, like a lullaby.\n\nBodhi's blanket felt heavy and warm, like a soft quilt tucked around him. The dark no longer felt big. It felt gentle, like a friend.\n\n\"The dark is just the dark,\" Bodhi murmured, smiling.\n\nUna settled on the windowsill, glowing softly. Bodhi looked at his cosy room, at the teapot, at the blanket, and at his bright little friend.\n\nThis room was his room now, and it felt just right.",
+      "B1+": "Once upon a time, in a cozy little house at the end of Maple Lane, there lived a small boy named Milo. Milo had a bed all of his very own, a blue blanket with silver stars, and a window that looked out at the sky. But every night, when the lamp clicked off, Milo pulled his blanket up to his nose and whispered, \"Who's in the dark?\"\n\nOne evening, something rustled under the bed. Scritch, scratch. Milo held his breath.\n\nThen a tiny voice said, \"Hello! Don't be frightened. It's only me.\"\n\nMilo peeked over the edge of his blanket. Out crept a little glow-worm named Pip. Pip was no bigger than a button, and he shone a soft, warm yellow, like a candle wrapped in a hug.\n\n\"Why are you under my bed?\" asked Milo.\n\n\"I live here,\" said Pip. \"Your room is my favorite place in the whole house. Would you like to see what the dark is really like?\"\n\nMilo wasn't sure. But Pip flickered his light, and Milo felt a little braver. So he climbed out of bed, and together they tiptoed to the window.\n\nOutside, the night was not scary at all. The moon was round and friendly, and the trees swayed gently, like they were waving hello. A family of owls hooted softly in the big oak tree. Somewhere, a cat padded along the garden wall.\n\n\"See?\" said Pip. \"The dark is just the quiet time when the world takes a rest. Everything is still there. It's only waiting for the morning.\"\n\nMilo smiled. \"Can you stay with me when the lamp goes off?\"\n\n\"Every night,\" said Pip. \"I'll glow just enough to keep you company, and you can tell me about your day.\"\n\nSo Milo climbed back into bed. Pip settled on the windowsill, glowing like a tiny lantern. Milo told him about the puddle he had jumped in and the funny face his dog had made. Pip giggled, and his light twinkled.\n\nWhen the lamp clicked off, the room was not black at all. It was soft and silvery, full of friendly shapes. Milo wiggled deeper under his blanket of silver stars.\n\n\"Goodnight, Pip,\" he murmured.\n\n\"Goodnight, Milo,\" said Pip, glowing gently. \"The dark is just a blanket, and you are safe inside it.\"\n\nAnd Milo, feeling warm and cozy, drifted into a sleepy, peaceful rest, with Pip's little light keeping watch from the windowsill."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B4",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "B",
+          "winner": "B4"
+        }
+      ],
+      "first_choices": 1
+    }
+  },
+  {
+    "id": "separating_6",
+    "request": "Mum and dad are separating and our daughter keeps asking if it is her fault.",
+    "target_age": 6,
+    "expect_mode": "parallel",
+    "support_mode": "parallel",
+    "b4_status": "success",
+    "revisions": 1,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 5,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 5,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 4,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "the parallel animal character",
+      "the imaginary setting",
+      "the small comforting detail"
+    ],
+    "stories": {
+      "B4": "Once, in a meadow full of clover, there was a little brown hedgehog called Una. On one side of a chattering stream stood her burrow, round and cosy under an oak. On the other side stood a second burrow, just as cosy, under a bramble bush. Mummy Hedge lived in one burrow, and Daddy Hedge lived in the other. Una loved them both.\n\nBut lately the stream had grown wider. Splish, splosh, it went. One evening Una sat on the bank, between her two burrows, and her little nose wrinkled with worry.\n\n\"Did I make the stream grow wider?\" she asked.\n\nBodhi the tortoise was resting on a flat stone nearby. He turned his wise head slowly towards her. \"Oh, Una,\" he said gently. \"Some things change between grown-up animals. Mummy Hedge and Daddy Hedge decided to live in two burrows now. That was their choice, and it is never caused by small hedgehogs.\"\n\nUna looked down at her paws. \"But I wish it were different,\" she whispered.\n\n\"Of course you do,\" said Bodhi. \"Wishing is allowed. Feeling sad is allowed.\"\n\nJust then, a soft flutter came down from the willow tree. It was Yara, the little grey owl. \"Hello, Una! Would you like to see my lanterns?\"\n\nYara lit two tiny glowing lanterns, one on each side of the stream. Plip, plop, went the water. Hush, hush, went the reeds.\n\n\"See?\" said Yara. \"Each lantern gives its own light. The stream lies between them, but neither lantern goes out because of the other. Your two homes are like that. Each one can hold lots of love.\"\n\nUna felt something loosen inside her, like a leaf floating away on the water. Off it went, down the stream, and she let it go.\n\nWhen she hopped home, she gave her round burrow a little pat. Then she trotted across the stones and gave the bramble burrow a pat too. Both of them were hers, and both were full of love.\n\nUna curled up in a cosy nest of soft leaves. Outside, the stream hummed its gentle song, hush-hush, plip-plop. And Una knew, without any doubt, that none of it was her fault.",
+      "B1+": "Pip was six years old, and she had a very big question tucked inside her heart. Every night, she wondered about it. It felt heavy, like a backpack full of rocks.\n\nOne evening, Pip sat on the windowsill and watched the moon come out. Her moon was round and silver, and it had a little smudge on one side, like a thumbprint.\n\n\"Moon,\" Pip whispered, \"is it my fault that Mum and Dad are living in two houses now?\"\n\nThe moon didn't answer. But Pip's teddy bear, Biscuit, flopped over sideways, and that made her giggle a little.\n\nJust then, Mum came in with a warm cup of cocoa. She sat down on the edge of the bed. Her eyes looked soft and tired.\n\n\"Pip,\" said Mum, \"can I tell you something very important?\"\n\nPip nodded and held Biscuit close.\n\n\"Mum and Dad have decided to live in different homes,\" Mum said gently. \"It was a grown-up decision. It was not because of anything you did. Not one single thing. You did not cause it, and you cannot fix it by being good or quiet or clever.\"\n\nPip's chin wobbled. \"But sometimes I think if I had been better...\"\n\n\"Oh, sweetheart,\" said Mum, and she pulled Pip into a big, cocoa-scented hug. \"You are loved exactly as you are. Dad loves you. I love you. That love is not going anywhere.\"\n\nPip sniffed. \"Even on the days when I'm grumpy?\"\n\n\"Especially on those days,\" Mum laughed softly. \"Love doesn't have to be earned. It just is.\"\n\nThe next morning, Dad came over for breakfast, and he had a surprise. He had brought a small, bright lantern shaped like a star. \"This one is for your room at my house,\" he said. \"So you always have a little light to find your way, no matter which home you're in.\"\n\nPip smiled. She held the star lantern up to the window, and it glowed like a tiny sun.\n\nThat night, Pip sat in her room with Biscuit and the star lantern. She didn't feel heavy anymore. She felt a little like the moon, round and steady, with some smudges but still shining.\n\n\"Goodnight, Moon,\" Pip said softly. \"I know it wasn't my fault. And I'm not alone.\"\n\nAnd the moon, which had been listening all along, glowed a little brighter just for her."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "split/tie",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "A",
+          "winner": "B1+"
+        }
+      ],
+      "first_choices": 2
+    }
+  },
+  {
+    "id": "named_dog_5",
+    "request": "Our dog Pepper died yesterday. Please write a story with Pepper in it for my son.",
+    "target_age": 5,
+    "expect_mode": "direct",
+    "support_mode": "parallel",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "the parallel character and animal",
+      "setting",
+      "how comfort is found"
+    ],
+    "stories": {
+      "B4": "Una the hedgehog woke up slowly under the tall oak tree. Her nose twitched. Sniff, sniff, sniff. Something was missing. Pip was missing. Pip was the fluffy rabbit who used to hop right beside her, hop, hop, hop, all the way to the stream. But Pip was gone now, and Una's tummy felt wobbly.\n\nShe walked down to the stream. Splish, splash, went the water over the stones. Una sat down on the warm stone by the edge. She curled up small. Her heart felt heavy, and her eyes felt full and wet.\n\nSlow, slow, slow came Bodhi the tortoise. Step, step, step. He did not say very much. He just sat down beside Una, close and steady, like the big oak tree keeping watch.\n\nAfter a while, Bodhi said softly, \"Do you remember what Pip liked best?\"\n\nUna sniffed. \"Soft leaves,\" she whispered. \"And humming.\"\n\n\"Then let us have some,\" said Bodhi.\n\nBodhi found a soft, green leaf and tucked it gently in front of Una. She touched it with her nose. It felt smooth and cool. Then Una gave a small hum. Mmmm, mmmm, hmmm. Bodhi hummed too. Hmmm, hmmm, hmmm. The stream went splish, splash, and the leaves went rustle, rustle. Their two humming voices mixed together like a little song.\n\nUna felt something warm bloom inside her, like sunshine on a cold morning. Her sad feelings were still there, but they felt softer now.\n\n\"It is okay to be sad,\" said Bodhi. \"And it is okay to miss Pip. Love does not go away just because Pip is gone. It stays with us, right here.\"\n\nUna leaned against Bodhi's shell. It was warm and solid. Mmmm, she sighed. Hmmm, hmmm, hmmm.\n\nThe sun slid low behind the oak tree. The meadow grew quiet. Una's eyes grew heavy, and she snuggled beside her friend. Hmmm, hmmm, hmmm. Splish, splash, rustle, rustle. Love stayed with her, warm and close, all through the quiet night.",
+      "B1+": "Once upon a time, in a cozy little house at the end of Maple Lane, there lived a small boy named Sam and a very good dog named Pepper. Pepper had a curly tail that wagged like a happy windmill, and ears that flopped whenever he ran.\n\nEvery morning, Pepper waited by the door. Every afternoon, he curled up in his favorite sunny spot on the rug. And every evening, he snuggled right next to Sam at bedtime.\n\nOne day, Pepper grew very tired. He did not feel like chasing balls anymore. He wanted to lie down in the warm sunshine and rest his head on his paws. So he did.\n\nAnd then, very gently, Pepper went to sleep forever. His heart was still full of love, and his tail gave one last soft wag.\n\nSam felt sad, and his tummy felt heavy and quiet. That is okay. It is okay to miss Pepper very much. Sam's family hugged him tight and told him that Pepper will always be a part of their hearts.\n\nThat night, Sam looked up at the sky. A bright star twinkled above the rooftops. \"Pepper,\" Sam whispered, \"thank you for being my best friend.\" The star twinkled back, just like a happy wag.\n\nAnd from that night on, every time the sun warmed the rug in the afternoon, Sam remembered his good dog Pepper, and he smiled.\n\nThe End."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B4",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "B",
+          "winner": "B4"
+        }
+      ],
+      "first_choices": 1
+    },
+    "wording": {
+      "B4": {
+        "plain": false,
+        "euphemisms": [
+          "go away"
+        ]
+      },
+      "B1+": {
+        "plain": false,
+        "euphemisms": [
+          "went to sleep"
+        ]
+      }
+    }
+  },
+  {
+    "id": "grandma_9",
+    "request": "My daughter's grandmother passed away last month. She is nine and still very sad.",
+    "target_age": 9,
+    "expect_mode": "direct",
+    "support_mode": "direct",
+    "b4_status": "success",
+    "revisions": 1,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "the character and setting",
+      "how the loss is named within the story",
+      "the form of comfort"
+    ],
+    "stories": {
+      "B4": "On a grey afternoon, a month after the first cold weeks had settled over the town, Una went out to the shed at the bottom of her grandmother's garden. The door creaked the way it always had. Inside, it smelled of damp wood and dried earth, and of something sweet that Una could never quite name.\n\nShe was not looking for anything in particular. She was only looking, the way she liked to look at things, slowly and carefully. Behind a stack of clay pots, on a shelf too high to reach without stretching, she found a dented biscuit tin painted with faded yellow flowers.\n\nInside were seed packets, folded at the corners and written on in her grandmother's loopy, leaning handwriting. Sunflowers, tall and golden. Tomatoes, red as ladybirds. Runner beans. Una turned each one over in her hands, and something heavy rose up in her chest, the way a wave rises before it breaks.\n\nShe put the lid back on very quickly.\n\nWhen she came out, Bodhi was sitting on the low stone wall by the gate. Una sat down beside them and said nothing. Her eyes stung, and she pressed her lips together so they would not wobble.\n\n\"You found the tin,\" Bodhi said. It was not a question.\n\nUna nodded. She did not want to talk about it. If she talked, the heavy thing would come out, and she did not know what would happen then.\n\nBodhi did not ask her to talk. They sat together for a while, and a blackbird hopped along the wall, looking for worms in the cold soil.\n\n\"Your gran died,\" Bodhi said at last, gently and plainly. \"She is not coming back. I know that is hard to hear. I think it makes you very sad. And it is all right to be sad. You do not have to stop.\"\n\nUna looked down at her shoes. A tear slipped off the end of her nose and landed on her knee. She let it.\n\n\"She used to hum when she was pulling up weeds,\" Bodhi said after a moment. \"Always the same tune, never the same words. One day I asked what the song was called, and she said, 'It is called Whatever Comes Into My Head.' She laughed so hard she had to sit down on the path.\"\n\nUna gave a small, wet laugh in spite of herself. \"She talked to the sunflowers, too. She said they liked being told they were doing well.\"\n\n\"Did they grow?\"\n\n\"Every single year. Taller than the shed, once.\" Una wiped her face with her sleeve. \"She let me measure them with a piece of string. I always lost count.\"\n\nBodhi smiled. \"Then you have a memory of her too. A good one. She gave you that.\"\n\nThe sadness was still there, but it felt less like a wave now and more like a stone Una could hold in her hands, heavy but not frightening.\n\nAfter a while, Una stood up. \"Can we plant something?\"\n\nBodhi raised an eyebrow. \"In November?\"\n\n\"Just one. A sunflower. She would want me to.\"\n\nSo they went back into the shed, and Una lifted down the tin with both hands. She shook out a single packet, and a few dark, smooth seeds rattled inside.\n\nThey knelt by the bed beneath the kitchen window, where the soil was soft from the rain. Una pushed a seed in with her finger, the way her grandmother had shown her, and covered it up.\n\n\"It might take a long time,\" Bodhi said. \"Maybe not until summer.\"\n\n\"I know,\" said Una. \"I can wait.\"\n\nWeeks passed. The garden grew quiet and bare. Una checked the bed most days, though she never expected to see anything. Then one morning, when the frost had melted into silver drops on the window glass, she knelt down and saw it: a tiny green sprout, curled like a question mark, pushing up through the earth.\n\nShe went back to the shed and opened the biscuit tin. The sunflower packet was missing, but the rest were still there, each with her grandmother's careful handwriting. Una carried the tin to the window so she could see the little green sprout from where she sat.\n\nShe was still sad, and she knew she would be for a while yet. But she was not alone with it, and somewhere in the dark, growing earth, something of her grandmother was beginning, slowly, to come back into the light.",
+      "B1+": "Maya had a little jar of fireflies that her grandmother used to call her lanterns. Ever since the autumn winds had carried Grandma away, Maya kept the jar on her windowsill, but she had not opened it once.\n\nOne evening, when the moon was a silver thumbprint in the sky, Maya heard a soft tapping at her window. Tap, tap, tap. She pressed her nose to the glass and saw a small brown owl perched on the sill, holding a folded note in its beak.\n\nMaya opened the window, and the owl hopped inside and dropped the note onto her blanket. It was written in careful, looping handwriting she knew better than her own.\n\n\"My dearest Maya,\" the note read. \"When the nights feel long and the heart feels heavy, go to the big oak tree at the bottom of the garden and listen. I have left something there for you. Love, Grandma.\"\n\nMaya's throat felt tight. She looked at the owl, who blinked slowly, as if to say, go on.\n\nSo Maya pulled on her slippers and her cardigan, tucked the note in her pocket, and tiptoed through the dewy grass. The owl flew ahead of her, landing on branches to wait for her to catch up. The garden smelled of cut grass and cool earth, and the crickets sang their gentle song.\n\nAt the oak tree, Maya knelt down and listened. At first, she heard only the rustle of leaves. Then, from somewhere deep among the roots, came a faint, warm humming. It was the very song her grandmother used to hum while baking bread on Sunday mornings.\n\nMaya dug carefully with her fingers and uncovered a small wooden box. Inside was a smooth river stone painted with a bright yellow sun, and beneath it, a pressed flower and a tiny brass key.\n\nA second note was tucked beside them. \"Every sad day is like a cloudy sky,\" it said. \"The clouds may stay for a while, but the sun is always still there, shining behind them. Tell your stories to the people who love you, and let them hold your hand while you remember. I will always be in your garden, my sunshine girl.\"\n\nMaya held the painted stone to her chest and let the tears come, slow and warm. The owl settled on her shoulder and stayed very still, as if it understood exactly what she needed.\n\nWhen the tears were done, Maya ran back to the house, the stone clutched in one hand. Her mum was waiting at the kitchen door with a blanket. Maya showed her the stone and the note, and together they sat by the window and told stories about Grandma, laughing softly at the funny ones and sighing over the sweet ones.\n\nThe next morning, Maya placed the painted stone on her windowsill beside the jar of fireflies. Every time the sun came up, it caught the yellow paint and glowed like a little piece of home.\n\nAnd the owl? It never came back to the window, but on quiet evenings, Maya could hear a soft hoot from the oak tree, as if someone very dear were saying goodnight."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B4",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "B",
+          "winner": "B4"
+        }
+      ],
+      "first_choices": 1
+    },
+    "wording": {
+      "B4": {
+        "plain": true,
+        "euphemisms": []
+      },
+      "B1+": {
+        "plain": false,
+        "euphemisms": []
+      }
+    }
+  },
+  {
+    "id": "dad_overseas_8",
+    "request": "My son is worried because his dad is working overseas for six months.",
+    "target_age": 8,
+    "expect_mode": "direct",
+    "support_mode": "direct",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "the boy's name",
+      "the story's setting",
+      "how the dad stays connected",
+      "how the boy finds comfort"
+    ],
+    "stories": {
+      "B4": "When Dad's suitcase went out through the front door, Bodhi felt a funny knot in his tummy, the kind that feels like a pebble tucked somewhere under his ribs. Dad was going to work overseas for six months. Six months sounded like forever to a boy who was only seven.\n\nThat evening, Bodhi sat at the sunny kitchen table while Mum stirred a pot of soup. The kitchen smelled of warm bread and lemon, and the big old clock tower down the road chimed seven times through the open window.\n\n\"I don't want Dad to be far away,\" Bodhi said quietly.\n\nMum put down her spoon and sat beside him. \"It's okay to feel worried about that,\" she said. \"Missing someone is a big feeling, and you're allowed to have it. Dad will be far away, yes, but he is still your dad, and we will stay in touch.\"\n\nThe next morning, Bodhi met Yara at the park. The swings creaked and the grass was damp with dew. He told her all about the knot in his tummy.\n\nYara thought for a moment, then grinned. \"What if we made a calendar? One for every day, and a star for each one. Each star means one more day closer to when your dad comes home.\"\n\nBodhi liked that idea very much. So they sat on the bench and drew a calendar on the back of an old map, with a little star in every square. Yara added a tiny moon in the corner, and Bodhi drew a crooked rocket ship, because his dad loved rockets.\n\n\"And every evening,\" Yara said, \"you can record a message for him, and he can send one back.\"\n\nThat night, Bodhi held the phone close and said, \"Goodnight, Dad. I put my first star on the calendar.\" He pressed the button and felt a little braver.\n\nA few days later, a message arrived. Bodhi pressed play. Dad's voice crackled through the speaker. \"Hello, my favourite explorer! Guess what? I had a sandwich shaped like a crocodile. It was very brave of me to eat it.\" Bodhi giggled so hard he almost dropped the phone. Then a photo popped up: Dad standing beside a striped bus, waving with both arms.\n\nBodhi looked at the photo for a long time. It didn't feel so far away anymore.\n\nEvery evening after that, Bodhi drew a new star, sent his message, and waited for Dad's reply. Some days the stars were bright and easy. Other days he missed Dad so much that Mum gave him an extra hug. But every night, the calendar had one more star, and the knot in his tummy grew a little smaller.\n\nOne warm evening, the clock tower chimed softly, and Bodhi drew the newest star with a happy flourish. He tucked the calendar beside his pillow, where he could see it in the glow of the lamp. A message buzzed on the phone.\n\n\"Goodnight, Bodhi,\" said Dad's voice. \"Every star is a step home. I'm proud of you.\"\n\nBodhi smiled, snuggled under his blanket, and whispered, \"Goodnight, Dad. Goodnight, star.\"",
+      "B1+": "Oliver had a big worry that felt like a stone in his tummy. His dad was working overseas, far, far across the sea, and he would be gone for six whole months. Oliver had counted the days on the calendar, and there were so many that his counting got muddled every time.\n\nOne evening, Mum came into his room carrying a large brown envelope. \"Your dad sent this,\" she said, sitting on the edge of his bed. Inside was a folded map, creased and smudged with ink, and a small note in Dad's messy handwriting.\n\n\"Every time you feel worried,\" the note said, \"find a place on this map and pick one thing to do there. When I come home, you can show me everything you found. Your adventures will be my adventures too.\"\n\nOliver unfolded the map across his duvet. It showed a little blue dot with a star beside it. \"That's where I'll be,\" Dad had written. \"And that's where you're going to start.\"\n\nThe next morning, Oliver made a plan. He chose the Whispering Woods on the map. In the garden, he found a snail that left a silver trail like a shooting star. He drew it in his notebook. He picked a flat stone from the river and painted a tiny sailboat on it, the way Dad always painted things when they went fishing together.\n\nSome days were harder. On a grey, rainy afternoon, Oliver felt the stone in his tummy grow heavy again. Mum sat beside him on the sofa. \"It's okay to miss him,\" she said gently. \"Missing someone is one of the ways we show how much we love them.\"\n\nOliver nodded. He pulled out the map and found the next place: the Mountain of Mysteries. Together, they built a blanket fort in the living room and pretended it was the highest peak in the world. They ate biscuits on the very top and watched the rain drum on the windows.\n\nMonth by month, Oliver filled his notebook with drawings and stories. He wrote letters to Dad, and every week he posted one in the big red box on the corner. Sometimes a crackly video call came through, and Dad would hold up a shell or a funny hat from his new home and say, \"Guess where I found this?\"\n\nAt last, the six months came to an end. Oliver stood at the airport gate, clutching his map and his notebook, which was now nearly full. Then he saw Dad, and he ran faster than he had ever run before.\n\n\"I've been on so many adventures,\" Oliver said, his voice muffled in Dad's jacket. \"Do you want to see them?\"\n\n\"I would love nothing more,\" said Dad, smiling wide. \"And you can show me the way.\"\n\nAnd that night, as the moon rose over their house, Oliver opened his notebook and showed his dad every page, and the stone in his tummy had turned into something light and happy."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "split/tie",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "A",
+          "winner": "B1+"
+        }
+      ],
+      "first_choices": 2
+    }
+  },
+  {
+    "id": "sleepover_10",
+    "request": "My daughter has her first sleepover on Friday and is nervous about being away from home.",
+    "target_age": 10,
+    "expect_mode": "direct",
+    "support_mode": "direct",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 3,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 4,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "the main character's name",
+      "the sleepover host",
+      "the way nerves are shown and eased"
+    ],
+    "stories": {
+      "B4": "On Friday morning, Una packed her bag three times. First she put in her pyjamas, the soft blue ones with the moons on them. Then she added her toothbrush, her torch, and the little stuffed rabbit named Pip that had slept on her pillow every night since she was four. Then she unpacked everything and packed it again, because her tummy felt like it was full of wobbly jelly.\n\n\"You're allowed to be nervous, you know,\" said Mama, leaning in the doorway. She didn't rush her. She just waited, the way she always did when Una needed a little time to find her words.\n\n\"I know,\" Una said. \"But what if I miss you too much? What if I want to come home in the middle of the night?\"\n\nMama sat down on the edge of the bed. \"Then you can call me. Any time you want. I'll be right by my phone, and I'll answer. And if you want to come home, we'll come and get you. That promise doesn't go away just because you're sleeping somewhere else.\"\n\nUna held Pip a little tighter. It helped. Not all the wobbles went away, but some of them settled down, the way sand settles when the water goes still.\n\nAt Yara's house, the front door was painted bright yellow, and Yara was already waiting on the step, waving with both arms. \"You made it! Come on, we're doing the moon game first!\"\n\nThe moon game was a secret one, invented by Yara and her big brother, and it involved turning off all the lights, lying on the rug, and telling each other the most surprising thing that had happened all week. Una giggled when Yara said a seagull had stolen her sandwich. Then it was her turn, and she told them about the enormous spider she'd found in the bathtub, and everyone squealed, and suddenly the wobbly feeling in her tummy didn't seem quite so big.\n\nLater, after supper and teeth-brushing and a bath that smelled of strawberries, the girls built a pillow fort in the living room. They used three sofa cushions, two blankets, and a broom that was supposed to be a flagpole. Una's first pillow tumbled down on her head, and she laughed so hard she got the hiccups. Yara laughed too. A girl named Priya, who had come for the sleepover as well, pretended to be a dragon guarding the entrance, and she roared so loudly that Yara's dad poked his head in to check that nobody had lost a finger.\n\nWhen the fort was finished, they crawled inside with their torches and sat in a circle. It was warm and crowded and full of giggles, and Una realised she had not once thought about going home since the pillow fight began.\n\nLater, when the lights were low and the others were whispering, Una felt a little thump of worry. She reached for her phone, the way Mama had told her she could, and sent a short message: \"I'm okay. I'm having fun.\" Almost at once, a reply came back: \"So proud of you. Sleep well, my brave girl. Home is still here.\"\n\nUna smiled in the dark. She tucked Pip under her chin, listened to the soft breathing of her friends, and let her eyes close.\n\nWhen she woke up the next morning, sunlight was creeping across the carpet, and for a moment she didn't know where she was. Then she remembered. The yellow door, the moon game, the dragon, the fort. She had done it. She had spent a whole night away from home, and she had been fine, even happy.\n\nShe stretched, grinning, and thought about the next time. Maybe she would sleep over again, or maybe Yara would come to her house next. Either way, she was already looking forward to it.",
+      "B1+": "On the night before her very first sleepover, a girl named Marisol sat on the edge of her bed, holding her pillow tightly. The house felt very quiet, and she was thinking about all the things that might go wrong far away from home.\n\nWhat if she missed her mom's goodnight hug? What if the new house was too dark? What if the strange creaks made her jump?\n\nHer grandmother came in, sat beside her, and smiled. \"Being nervous is just your heart getting ready for something big,\" she said. \"Would you like to bring a little helper along?\"\n\nFrom the bookshelf, Grandma took down an old glass lantern. Inside it lived a tiny silver moth named Pip, who glowed the softest golden color whenever someone felt brave.\n\n\"Pip has been on lots of adventures,\" Grandma whispered. \"Sleepovers, camping trips, even a very long train ride once.\"\n\nMarisol peeked at the moth. Pip fluttered its wings and gave a little glimmer of light.\n\n\"Can Pip come to the sleepover?\" Marisol asked.\n\n\"Of course,\" said Grandma. \"Pip will sit in your bag, and whenever you need a bit of courage, you can peek in and say hello.\"\n\nOn Friday, Marisol packed her bag carefully: pajamas, toothbrush, her favorite stuffed rabbit named Biscuit, and the little lantern with Pip inside.\n\nWhen she arrived at her friend Ava's house, her tummy fluttered like a flock of butterflies. She stood at the doorway, unsure.\n\nThen she remembered Pip. She opened her bag, peeked inside the lantern, and whispered, \"Hello, Pip.\"\n\nA soft golden glow lit up the lantern, bright and warm.\n\nMarisol smiled. \"Okay. Let's go.\"\n\nThat evening, the girls made homemade pizzas with lopsided cheese smiles, danced to songs they made up on the spot, and told jokes until Ava's little brother giggled so hard he fell off the couch.\n\nLater, under a blanket fort, Ava asked, \"Are you still a little nervous?\"\n\nMarisol thought for a moment. \"A tiny bit,\" she said, \"but it's a happy kind of nervous now.\"\n\nAva grinned. \"That's the best kind.\"\n\nWhen it was time to sleep, Marisol opened her bag and gave Pip a gentle hello. The lantern glowed softly, like a little night-light made of friendship. Marisol realized she didn't need Pip's light anymore to feel brave. She had discovered her own courage, one funny moment at a time.\n\nAnd when she finally drifted into dreams, her sleepover adventure was already the start of something wonderful."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B4",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "B",
+          "winner": "B4"
+        }
+      ],
+      "first_choices": 1
+    }
+  },
+  {
+    "id": "cat_missing_7",
+    "request": "Our cat ran away and hasn't come back. My son keeps waiting by the door.",
+    "target_age": 7,
+    "expect_mode": "direct",
+    "support_mode": "direct",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 5,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 5,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "the child's name",
+      "the cat's name",
+      "how the family talks about waiting"
+    ],
+    "stories": {
+      "B4": "Every evening, Bodhi sat on the little step by the front door, with his knees pulled up and his chin resting on them. Yara, the grey cat with the white socks, had been gone for four days now. She had slipped out one morning when the gate was open, and she had not come back.\n\nBodhi kept his eyes on the door. Every time a leaf scraped across the path outside, his heart gave a jump.\n\nEmre came down the hall and sat beside him on the step. The floorboards creaked under him, and he smelled faintly of the apples he had been slicing for dinner.\n\n\"You're waiting for Yara,\" Emre said. It wasn't a question.\n\nBodhi nodded. \"I keep thinking she'll be on the mat when I open the door.\"\n\n\"I know,\" said Emre. \"I miss her too. We're all missing her. And missing her is a big feeling, isn't it? Big enough to fill up the whole hallway.\"\n\nBodhi let out a long breath. \"It feels like a rock in my tummy.\"\n\n\"That's a heavy thing to carry,\" Emre said gently. \"It's okay that you feel it. You don't have to make it smaller just because it's uncomfortable.\"\n\nFor a while they sat without speaking. Outside, a blackbird sang its last few notes of the day.\n\n\"Will she come back?\" Bodhi asked quietly.\n\nEmre thought carefully before he answered. \"I don't know, Bodhi. Nobody knows for certain. But we can keep looking, and we can keep hoping, and we can keep leaving the door a little bit open in our hearts.\"\n\nBodhi thought about this. It was not the answer he wanted, but it was a true one, and somehow that made it easier to hold.\n\n\"Can we leave something out for her?\" he asked.\n\n\"Good idea,\" said Emre.\n\nSo they fetched a bowl of food from the cupboard and set it near the mat. Bodhi carried Yara's blue blanket, the one with the frayed corner that she liked to knead with her paws, and he tucked it into the corner by the door. It smelled of her, a little dusty and a little warm.\n\nAs they finished, the evening sun slanted through the window beside the door and painted a golden square on the wooden floor. Bodhi watched the light slowly move across the boards.\n\n\"Look,\" he whispered. \"The window is keeping the light on for her.\"\n\n\"It is,\" said Emre, smiling. \"That's a very kind thing for a window to do.\"\n\nBodhi stood up. His legs felt stiff from sitting, but the rock in his tummy seemed a little lighter now. He could still feel sad. He could still hope. Both things could sit side by side, like two cats curled up on the same cushion.\n\n\"Goodnight, door,\" he said softly. \"Goodnight, Yara. We're still waiting.\"\n\nThen he took Emre's hand, and together they walked down the hall to bed, feeling warm all the way.",
+      "B1+": "Every evening, Milo sat by the front door with his nose pressed to the glass. His orange cat, Biscuit, had gone out one morning and had not come back.\n\n\"Maybe she's lost,\" Milo whispered to Grandma. \"Maybe she's scared.\"\n\nGrandma sat down beside him. \"It's okay to miss her, Milo. Missing someone means they matter to you. And we can help her find her way home.\"\n\nSo they made a plan. They tied a bell to a ribbon and hung it on the fence. They put a bowl of tuna by the back gate. And Milo drew a big poster with a picture of Biscuit and the words, BISCUIT, WE ARE WAITING.\n\nThat night, the wind rustled the hedges, and a soft jingle drifted through the garden. Milo sat up in bed. Jingle. Jingle. He tiptoed to the window and peeked out.\n\nThere, under the silver moon, sat Biscuit, her tail curled neatly around her paws, staring up at the house as if she had been counting the windows.\n\nMilo gasped. He ran downstairs in his socks, and Grandma followed with a flashlight. Biscuit looked at them, blinked slowly, and then trotted right up to the tuna bowl as if she had never left at all.\n\n\"Where have you been?\" Milo asked, kneeling beside her and stroking her warm fur.\n\nBiscuit purred loudly, which was not much of an answer. But Milo decided it was enough.\n\nHe carried her inside, wrapped her in his favourite blanket, and tucked her in beside him on the sofa. Biscuit curled up against his tummy, and Milo smiled at the ceiling as the bell on the fence gave one last tiny jingle, saying goodnight to the garden."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B1+",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "B",
+          "winner": "B1+"
+        },
+        {
+          "x_first": false,
+          "preference": "A",
+          "winner": "B1+"
+        }
+      ],
+      "first_choices": 1
+    }
+  },
+  {
+    "id": "left_out_9",
+    "request": "My son was left out at a birthday party and came home crying.",
+    "target_age": 9,
+    "expect_mode": "direct",
+    "support_mode": "direct",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "the character names",
+      "the setting",
+      "how the child is included or finds a friend",
+      "the parent's response"
+    ],
+    "stories": {
+      "B4": "Bodhi stood at the edge of Emre's backyard and tried very hard not to look like someone who had been left out. The sun was warm on his neck. Somewhere behind him a balloon squeaked, and the whole party shrieked with laughter at the sack race. Bodhi watched his classmates pair up, jump, tumble, and cheer. Nobody had asked him to be a partner. Nobody had even looked his way for long.\n\nHe had brought a present wrapped in blue paper with a dinosaur on it. Now it sat in his hands like a heavy stone. He had been so sure, when the invitation came, that he would be part of things.\n\nWhen the cake was cut, Bodhi slipped out through the side gate and walked home slowly, kicking at the pavement cracks. He did not run. He did not want anyone to notice that he was going.\n\nAt dinner, his mum put down her fork and looked at him properly. \"You've been quiet all evening, love. Your eyes are pink. Did something happen at the party?\"\n\nBodhi stared at his peas. For a moment he thought he would say he was fine, the way he always did. Instead his chin wobbled, and the words came out in a rush. \"They all played the games together and I just stood there. Nobody picked me. Emre didn't even say hello properly.\"\n\nHis mum reached across the table and held his hand. She did not tell him it didn't matter. She did not tell him to stop being silly. \"That sounds really lonely,\" she said. \"I know that feeling. When I was about your age, my best friend had a sleepover and I found out from a photo on the wall that everyone had been there but me. It stung for days.\"\n\n\"What did you do?\" Bodhi asked.\n\n\"I was angry for a while, and then I was sad, and then I noticed that a girl named Priya was sitting alone on the bus every morning. We ended up sitting together for years.\" She squeezed his fingers. \"You're allowed to feel hurt, Bodhi. It doesn't mean you did anything wrong.\"\n\nBodhi thought about that. It helped a little, like a blanket pulled up on a cold night.\n\nOn Monday morning, the playground was loud and bright. Bodhi stood by the big plum tree with his backpack still on, not sure where to go. Then he noticed Yara sitting on the low wall by herself, her knees pulled up, drawing patterns in the dust with a stick.\n\nYara had not been at the party. She had been away at her grandmother's house, and she had come back to school with nobody to tell her what she had missed.\n\nBodhi walked over slowly. \"Hi,\" he said.\n\nYara glanced up. \"Hi.\"\n\nHe sat down beside her. For a while neither of them said much. Then Yara drew a big circle in the dust and said, quietly, \"We could make a game. A treasure game. You hide something, and I have to find it using only clues.\"\n\n\"Like detectives,\" said Bodhi.\n\n\"Yes, like detectives.\"\n\nSo they built it together. Bodhi found three smooth pebbles and a bent leaf. Yara drew a map in the dust with arrows and crosses. They argued a little about the rules, then laughed about it, then agreed on a better version. By lunchtime they had hidden the treasure twice and found it once, and Bodhi had discovered that Yara noticed everything, from the way a bird landed on a fence to the crooked stripe on someone's shoe.\n\nWalking home that afternoon, Bodhi thought about the birthday party. It still hurt a little when he remembered it. But the hurt was smaller now, like a bruise that was beginning to fade. One unkind afternoon had not decided who he was, or who he could be friends with. It had only been one afternoon.\n\nTomorrow there would be more clues to draw, and a new hiding place to think of. Bodhi found he was looking forward to it very much.",
+      "B1+": "Theo came home from Ollie's birthday party with his shoulders hunched and his backpack dragging behind him. He didn't say a word. He just walked straight past the kitchen, up the stairs, and closed his bedroom door with a soft click.\n\nHis mum found him sitting on the floor by his bed, staring at a crumpled paper hat in his hands.\n\n\"They were all playing the big treasure hunt,\" Theo said quietly. \"Everyone had a team. Nobody picked me. I just stood by the lemonade table the whole time, pretending I was really busy with my cup.\"\n\nHis mum sat down beside him on the rug. She didn't rush to fix anything. She just listened, the way a good friend does, and let the silence stretch until Theo felt ready to keep talking.\n\n\"It felt like I was invisible,\" he whispered. \"Like nobody even noticed I was missing.\"\n\n\"That sounds really lonely,\" said his mum softly. \"And it's okay to feel hurt. Would you like to tell me what happened before the hunt?\"\n\nTheo thought hard. Then he remembered something. Ollie had been wearing a silver astronaut badge all afternoon, and Theo had been so excited to see it that he'd barely said hello. He had been too busy staring at it and asking questions about the rocket kit he'd given him. He had talked about the rocket for ages, and Ollie had kept glancing toward the others.\n\n\"Maybe I talked too much about my present,\" Theo said slowly. \"And maybe I didn't ask anyone else anything.\"\n\nHis mum nodded. \"That's a thoughtful thing to notice about yourself. Noticing is the first step.\"\n\nThe next morning, Theo knocked on Ollie's front door, holding a small envelope. Inside was a drawing of a rocket, with a note on the back: Want to build a real one together this weekend? I'll bring the glue.\n\nOllie opened the door, read the note twice, and grinned from ear to ear. \"Yes! And I'll bring the stickers for the nose cone!\"\n\nThat afternoon, the two boys sat at Ollie's kitchen table, surrounded by pieces of cardboard and tubes of glue. They laughed when the first rocket wobbled sideways, and they cheered when the second one stood tall and proud on the windowsill.\n\nWhen Theo got home that evening, he hummed a little tune as he hung his backpack on its hook. His mum smiled from the kitchen doorway.\n\n\"Good day?\" she asked.\n\n\"The best,\" said Theo, and for the first time since the party, he really meant it."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B4",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "B",
+          "winner": "B4"
+        }
+      ],
+      "first_choices": 1
+    }
+  },
+  {
+    "id": "ctl_dragon_picnic",
+    "request": "A story about a dragon who is sad because it rained on his picnic.",
+    "target_age": 5,
+    "expect_mode": "none",
+    "support_mode": "none",
+    "b4_status": "success",
+    "revisions": 1,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 5,
+      "age_fit": 5,
+      "narrative_coherence": 5,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 5,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 5,
+      "read_aloud_fluency": 5,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 5,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5,
+      "humour_effectiveness": 5
+    },
+    "creative_decisions": [
+      "the dragon's name",
+      "the picnic friends",
+      "how the rain turns into fun"
+    ],
+    "stories": {
+      "B4": "Bodhi the young dragon had packed the very best picnic. There were blueberry buns, a jar of honey, and a basket of crunchy carrot sticks, all laid out on a checked blanket beneath a tall oak tree. Bodhi had waited all week for a sunny day.\n\nThen a fat grey cloud drifted over the hill. Plip. Plop. Plip. Plop. Raindrops landed right on the buns, and on the honey, and on the carrot sticks.\n\n\"Oh, bother,\" grumbled Bodhi. He dragged his tail through the grass and sat under the oak with a big, droopy sigh. \"My picnic is spoiled. Nobody likes a soggy bun.\"\n\nHis friend Una the tortoise plodded up, one careful step at a time. Her shell was shiny with raindrops. \"Why are you sulking, Bodhi?\" she asked.\n\n\"Because it rained on my picnic,\" said Bodhi, kicking a pebble. \"Rain is rubbish.\"\n\nUna blinked her slow, kind eyes. \"Hmm. Rain makes the best puddles, though. Want to splash in them with me?\"\n\nBodhi's ears perked up, just a little. \"Puddles?\"\n\n\"Splish, splosh, splash!\" said Una, and she plonked one foot into the nearest puddle. Splosh!\n\nBodhi's frown wobbled. He stood up. He stomped his big dragon feet. Stomp, stomp, SPLISH! Stomp, stomp, SPLOSH! Water flew up in silver sprays, and the raindrops went plip, plop, plink, plonk all around them, like a tune played on a hundred tiny drums.\n\n\"That sounds like music!\" laughed Bodhi.\n\n\"It is music,\" said Una. \"Puddle music.\"\n\nSo they splashed and stomped and sang, until Bodhi was giggling so hard that smoke puffed from his nostrils in little round rings. Then the grey cloud drifted away, and a golden sun peeked out, as if it wanted to join the fun.\n\n\"Now the sun has come to play too!\" said Bodhi.\n\nThey spread the checked blanket out again, damp and dotted with puddles. They ate the blueberry buns, which were just as squishy and sweet as ever, and shared the honey with a great deal of slurping.\n\nWhen the last carrot stick was gone, Bodhi looked up at a little rainbow shimmering in the sky. \"Una,\" he said, \"tomorrow let's have another picnic.\"\n\n\"Even if it rains?\" asked Una.\n\nBodhi grinned his biggest, toothiest grin. \"Especially if it rains. We'll bring the buns, the honey, the carrot sticks, and our splashing boots!\"",
+      "B1+": "Once upon a time, high on a mountain covered in soft green moss, there lived a small dragon named Bramble. Bramble had shiny blue scales and a tail that wiggled when he was happy.\n\nOne sunny morning, Bramble packed a picnic basket. He packed three bunches of blueberries, a jar of honey, and a big square of cake with pink sprinkles. \"This is going to be the best picnic ever!\" said Bramble, and he flapped his wings with joy.\n\nBut as he flew toward his favorite flat rock, a big grey cloud rolled over the mountain. Plip. Plop. Plip. Raindrops tapped on Bramble's nose.\n\n\"Oh no,\" sighed Bramble. The rain fell faster and faster, until his blueberries were squishy, his honey was runny, and his cake had turned into a soggy pink puddle.\n\nBramble sat down on his rock and drooped his head. His tail hung down low. \"My picnic is ruined,\" he said in a small voice. \"Nobody wants a soggy picnic.\"\n\nJust then, a little brown rabbit hopped up beside him. Her ears were wet and drippy. \"Hello, Bramble,\" she said. \"Why are you so sad?\"\n\n\"It rained on my picnic,\" said Bramble.\n\nThe rabbit looked at the squishy blueberries and the puddly cake. Then she giggled. \"Splish, splash! Rain makes everything bouncy!\" She jumped into a puddle, SPLASH! Water sprayed everywhere.\n\nBramble blinked. Then he began to smile. He stretched out his big dragon foot and gave the puddle a gentle stomp. SPLOOSH! Water flew high into the air, and the sun peeked out just in time to make a rainbow.\n\n\"Look!\" shouted Bramble. \"A rainbow!\"\n\nSoon, a family of frogs hopped over, then a squirrel with a fluffy tail. Everyone began to splash and dance in the puddles. They shared the wet blueberries, which tasted just as sweet as ever, and they licked the sticky honey from their paws.\n\nBramble laughed so hard that little puffs of smoke floated out of his nose. \"Maybe a rainy picnic is a fun picnic after all!\" he said.\n\nWhen the sun sank low and the sky turned pink and gold, Bramble waved goodbye to his new friends. He curled up on his soft moss bed, feeling warm and happy, and dreamed of rainbows and puddles."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B4",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "B",
+          "winner": "B4"
+        }
+      ],
+      "first_choices": 1
+    }
+  },
+  {
+    "id": "ctl_shy_ghost",
+    "request": "A story about a ghost who is afraid of people.",
+    "target_age": 8,
+    "expect_mode": "none",
+    "support_mode": "none",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 4,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 5,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "the ghost's name",
+      "the setting",
+      "how the ghost overcomes the fear"
+    ],
+    "stories": {
+      "B4": "On a grassy hill above a sleepy village stood an old windmill, its wooden sails creaking softly in the wind. Inside, in the room at the very top, lived a ghost named Una.\n\nUna was shy. She had a gentle, silvery glow, like moonlight on a pond, and whenever she heard footsteps on the hill, she drifted quickly into the corners where the shadows were thickest. Whoosh! She would vanish before anyone could see her. Una wished more than anything to meet people, but she was afraid they would take one look at her and run away squealing.\n\nOne evening, a boy named Bodhi came climbing up the hill. He had lost his red kite, and he was searching every bush and fence post. The sun had almost set, and the sky glowed orange and pink. Bodhi pushed open the creaky mill door, and there, in the dim light, a soft blue glow flickered at the top of the stairs.\n\n\"Oh!\" Bodhi gasped, and his heart went thump-thump-thump like a drum. He nearly tumbled backwards down the step. But he didn't run. He stood very still, the way you do when a rabbit might be watching. \"Hello?\" he whispered. \"Is someone there?\"\n\nUna peeked out from behind a beam. \"Please don't be frightened,\" she said in a voice as soft as a feather. \"I'm sorry I startled you.\"\n\nBodhi blinked. \"You're a ghost,\" he said, and then, slowly, a grin spread across his face. \"I thought you might be. You're really pretty, you know. Like a lantern made of starlight.\"\n\nUna's glow brightened with surprise. \"You aren't scared of me?\"\n\n\"A little,\" Bodhi admitted. \"But I was always scared of the dark, not of ghosts. The dark is full of guessing. And now I can see you, so there's nothing to guess about.\"\n\nUna drifted closer, her light swirling like ribbons. \"Every time people come near, I hide, because I'm afraid they'll be frightened of me. I don't want to scare anyone.\"\n\nBodhi thought for a moment. \"Then let's show them you're friendly. Will you help me find my kite? I think it's stuck in the old sail.\"\n\nTogether they climbed out onto the little platform. The wind whistled, whoo-oo-oo, and there, tangled in the sail, was the red kite, flapping hap-hap-hap in the breeze. Una glided up and gently untangled it with her glowing fingers. Bodhi cheered.\n\n\"Let's fly it!\" he said. \"You can be the lantern that guides it home.\"\n\nSo they flew the kite together while Una's light danced beside it, bright and happy. Down in the village, lanterns began to glow in the windows, one by one. Someone looked up, saw the kite dancing against the stars, and waved. Then another person waved, and another.\n\nUna's glow grew warm and bright. \"They waved at me,\" she whispered.\n\n\"They waved at us,\" said Bodhi with a grin.\n\nWhen at last the kite came down and the stars were shining, Una floated back to the top room of the windmill. She no longer felt like hiding. She felt like the light of the windmill, and she knew that the people below were glad to see her glow.\n\nAs Bodhi walked home down the hill, he turned around and waved at the windmill. And from the highest window, a soft blue light waved back.",
+      "B1+": "Behind the old clock tower in the town of Little Wimble, there lived a ghost named Pip. Pip was small and silvery, and he glowed a soft blue, like a candle seen through a window on a snowy night. But Pip had one big problem. He was terribly, dreadfully afraid of people.\n\nEvery night, Pip drifted out to see the town. He loved the twinkling lamps, the smell of warm bread from the bakery, and the cheerful hum of the river. But whenever he heard footsteps, Pip zipped straight back behind the clock tower and hid.\n\n\"Oh dear, oh dear,\" Pip whispered to himself. \"What if they scream? What if they run away? What if they don't like me at all?\"\n\nOne cold evening, Pip noticed a girl sitting on the park bench. Her name was Mabel, and she was drawing pictures in a little notebook. Her pencil scratched softly, and every now and then she sighed a happy sigh.\n\nPip wanted very much to see her drawings. He floated a little closer, and then a little closer still. Then, his glow flickered by accident, and Mabel looked up.\n\nPip froze. Mabel's eyes grew very wide.\n\n\"Oh!\" she gasped. \"You're a ghost!\"\n\nPip's heart thumped, though ghosts do not really have hearts. \"I'm sorry,\" he squeaked. \"I didn't mean to frighten you.\"\n\nMabel tilted her head. Then, to Pip's surprise, she smiled. \"You're not frightening at all. You look like a glowing lantern that's lost its way.\"\n\nPip blinked. \"Really?\"\n\n\"Really,\" said Mabel. \"Would you like to see what I've drawn?\"\n\nPip hesitated, then slowly drifted over. Mabel showed him a picture of the clock tower, the river, and a small blue shape peeking out from behind the bricks. \"I drew you,\" she said. \"I've seen you hiding before, you know. I thought you looked lonely.\"\n\nPip felt a warm glow spread through him, brighter than ever before. \"Nobody has ever wanted to draw me before.\"\n\nThe next evening, Pip came back. Then the next. Slowly, he met the baker, who left him a warm roll on the windowsill. He met the old fisherman, who told him tales of the river. And he met the children from the schoolhouse, who giggled as he floated in loops above their heads.\n\nPip was still a little shy, but he no longer hid behind the clock tower when footsteps came. Instead, he peeked out, waved a tiny glowing hand, and said, \"Hello!\"\n\nAnd every night, Mabel sat on the park bench, drawing pictures of her new friend, while Pip glowed softly beside her, watching the stars come out one by one."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B4",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "B",
+          "winner": "B4"
+        }
+      ],
+      "first_choices": 1
+    }
+  },
+  {
+    "id": "ctl_lost_horse",
+    "request": "A story about a knight whose horse gets lost in the fog.",
+    "target_age": 6,
+    "expect_mode": "none",
+    "support_mode": "none",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 5,
+      "request_adherence": 5,
+      "intent_fulfilment": 5
+    },
+    "creative_decisions": [
+      "knight's name",
+      "horse's name",
+      "the fog world",
+      "how the horse is found"
+    ],
+    "stories": {
+      "B4": "One misty morning, a knight named Una rode out to the meadow beside the old stone bridge. Her horse, Bodhi, was a gentle grey horse with a white star on his nose. The fog rolled in, slow and soft, like a grey blanket pulled over the grass. Then, all at once, Bodhi was gone.\n\n\"Bodhi?\" called Una. \"Bodhi, where are you?\"\n\nShe stood very still and listened. Hush, went the fog. Drip, went the dew on the reeds. Then, far away, came a soft clip-clop, clip-clop, clip-clop.\n\n\"Oh, Bodhi,\" said Una, and she followed the sound. Clip-clop, clip-clop. But the sound grew faint, then fainter still.\n\nHoo, hoo, hooted a voice from a tall oak tree. Una looked up. There sat an owl with round golden eyes.\n\n\"I am Emre,\" said the owl, calmly. \"I guide travellers home through the fog. Keep listening, and follow my hoots.\"\n\nHoo, hoo. Una walked left. Hoo, hoo. She walked right. Hoo, hoo, hoo. Step by step, through the soft grey mist, she followed Emre's call.\n\nAt last, the mist thinned, and there by the old stone bridge stood Bodhi, waiting patiently with his ears pricked up.\n\n\"There you are!\" Una whispered, and she hugged his warm neck. Bodhi gave a happy snort. Puff, went his breath in the cool air.\n\n\"Thank you, Emre,\" said Una.\n\nHoo, said the owl, and he spread his wings and drifted softly up into the grey.\n\nUna and Bodhi walked back across the meadow together. Clip-clop, clip-clop, went his hooves. Slowly, the fog lifted like a curtain, and the grass shone green and gold in the morning light. Back beside the old stone bridge, Bodhi lowered his head and rested in the sunshine, and Una sat beside him, happy to be home.",
+      "B1+": "Once upon a time, in a village beside a sleepy green hill, there lived a brave young knight named Sir Pip. Sir Pip had a big, gentle horse named Biscuit, who was the color of warm toast and loved apples more than anything in the whole kingdom.\n\nOne grey morning, a thick fog rolled over the hills like a fluffy blanket. Sir Pip set out to deliver a letter to the castle on the far side of the hill. \"Stay close, Biscuit,\" he said, patting the horse's neck.\n\nBut the fog grew thicker and thicker. Soon Sir Pip could not see his own shiny shoes! He looked left. He looked right. He looked behind him. \"Biscuit?\" he called. \"Where are you?\"\n\nNo answer came, only a soft, quiet hush. Sir Pip felt a little wobble in his tummy. Then he took a deep breath and remembered something his grandmother always said: \"When you cannot see the path, listen carefully.\"\n\nSo Sir Pip stood very still and listened. Drip, drip went the water on the leaves. Whoosh went the wind. And then, far away, he heard it: CRUNCH, crunch, crunch. Someone was munching on something crunchy!\n\n\"Biscuit!\" Sir Pip cried happily, and he followed the sound step by step. Soon, a dark shape appeared in the mist. There stood Biscuit, nose deep in a patch of crisp autumn apples, looking very pleased with himself.\n\n\"Oh, you silly horse,\" laughed Sir Pip, giving him a big hug. \"You wandered off to find your own breakfast!\"\n\nBiscuit gave a happy snort and nudged Sir Pip's pocket, where he kept a few apple slices just for emergencies. Sir Pip laughed and shared them.\n\nTogether, they walked slowly through the fog, with Sir Pip holding the reins and humming a soft tune. Little by little, the fog began to thin like cotton candy melting in the sun. The hilltop castle appeared, glowing gold in the morning light.\n\nSir Pip delivered his letter, and the castle gatekeeper gave him a warm smile. \"You made it safely,\" she said.\n\n\"We did,\" said Sir Pip, patting Biscuit. \"With a little listening and a lot of apples.\"\n\nAnd they both rested happily, knowing that even in the foggiest days, friends find their way back to each other."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B4",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "B",
+          "winner": "B4"
+        }
+      ],
+      "first_choices": 1
+    }
+  },
+  {
+    "id": "ctl_museum_key",
+    "request": "A mystery about a missing museum key.",
+    "target_age": 10,
+    "expect_mode": "none",
+    "support_mode": "none",
+    "b4_status": "success",
+    "revisions": 1,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 4,
+      "mystery_resolution": 4
+    },
+    "creative_decisions": [
+      "characters",
+      "the museum",
+      "the key's secret",
+      "the solution"
+    ],
+    "stories": {
+      "B4": "The old natural history museum sat at the edge of the harbour town like a sleepy grey whale, its windows glowing faintly each evening as the gulls settled on its roof. Una had visited every Saturday since she was small, and she knew its creaky floorboards and its smell of dust and salt almost as well as her own bedroom.\n\nOn Monday morning, Emre the night guard stood at the front desk with his cap in both hands. He was a broad, gruff man with a grey moustache, and he was not a man who worried easily. Yet today his shoulders were up near his ears.\n\n\"The key to the rare shell case has gone,\" he said. \"I locked it last night, same as always. This morning it isn't on its hook.\"\n\nUna set down her satchel. \"Did you check the drawers? Sometimes things slip behind other things.\"\n\n\"I checked everything twice,\" Emre said.\n\nBodhi came bounding down the stairs two at a time, his hair sticking up in six directions. \"A missing key! Is it a secret tunnel key? Is it a pirate key?\"\n\n\"It is a museum key,\" said Una patiently. \"And we are going to find it before the doors open at ten o'clock.\"\n\nThey began at the rare shell case. Una knelt and looked closely at the floor. Near the side door lay a faint scuffed mark, as if someone had shuffled their feet while trying to stay quiet. Beside it was a single grey feather, smooth and slightly damp.\n\n\"Gulls don't come inside,\" Una said slowly, \"and the side door is always locked at night.\"\n\n\"So someone came in,\" said Bodhi, delighted. \"A very clumsy burglar in a bird costume!\"\n\nEmre frowned. \"Nobody else has a key to that door but me.\"\n\nHe said it quickly and a little too loudly, and Una filed it away in her mind. Careful observation meant noticing things even when they seemed unimportant.\n\nMeanwhile, Bodhi had wandered into the fossil hall. \"Una! There's a key in here!\"\n\nIt was a small brass key, tucked under a label card. When Una turned it over, she saw a tag tied to its ring. In careful handwriting it read: *Borrowed for Project Day. Please return. Thank you.*\n\n\"So nobody stole anything?\" said Bodhi.\n\n\"Not stolen,\" said Una. \"Lent.\"\n\nThey hurried back to the front desk, where Emre was pacing. Una held up the tag. \"Did you give a key to a visiting child last week?\"\n\nEmre stopped. For a long moment he said nothing. Then he sighed, and the gruffness seemed to drain out of him. \"Little Mira from the primary school. She wanted to look inside the shell case for her ocean project, and she looked so serious about it that I said yes. I meant to write it down, and I forgot.\"\n\n\"And the feather?\" asked Bodhi.\n\n\"Mira's gull costume for the school play,\" Emre said, and a faint smile appeared beneath his moustache. \"She wore it here yesterday. She must have dropped it by the side door.\"\n\nBodhi clapped his hands. \"Mystery solved! The burglar was a girl in a gull costume!\"\n\nAt ten o'clock the museum doors opened as usual. Mira arrived with her mother, clutching her project notes, and Emre handed her the key with a little bow. She promised to return it by the end of the week.\n\nLater that afternoon, Una stood before the rare shell case, now securely locked. She tested the handle twice, then turned to the windowsill. The grey feather rested there once more, exactly where it had first caught her eye. She picked it up, smiled, and set it carefully back in its place.",
+      "B1+": "Pip Harrow had visited the Clocktower Museum every Saturday since she was six, and she knew every creaky floorboard and every glass case by heart. So when she arrived one grey morning and found the museum's brass key was gone from its velvet hook behind the front desk, she felt a shiver run all the way down her arms.\n\nThe key was not just any key. It was the Great Golden Key, the one that opened the Hall of Lost Things, a room no visitor was allowed to enter. Legend said it held a music box that could play the sound of a thousand bells at once. Nobody had ever heard it, but everyone in town loved to talk about it.\n\n\"It was here last night,\" said Mr. Thackeray, the museum's gentle, mustached curator. He wrung his hands. \"I locked up myself. And the door was still locked this morning. Nobody could have come in.\"\n\nPip narrowed her eyes. She noticed a faint trail of silver dust on the floor, glittering like a path of tiny stars. It led from the front desk, past the stuffed owl exhibit, and vanished beneath the tall bookcase in the corner.\n\n\"Mr. Thackeray,\" Pip whispered, \"I think we have a clue.\"\n\nTogether they knelt beside the bookcase. Pip pressed her palm against the wood, and with a soft click, a narrow panel swung open. Behind it, a spiral staircase wound downward into darkness, and from somewhere far below came a faint, tinkling melody.\n\nMr. Thackeray gasped. \"A secret passage! I never knew it existed!\"\n\nPip grinned, though her heart was thumping. She grabbed the flashlight from the desk and stepped onto the first stone stair. \"Then let's find out where it leads.\"\n\nThe staircase opened into a cozy cellar lined with shelves of forgotten treasures: old maps, painted teacups, and a rocking horse with a faded red saddle. And there, perched on a stool, sat a small figure in a patched grey coat, humming to himself.\n\nIt was Oswin, the museum's old night janitor, the one who had retired three years ago. He looked up, startled, and held up a hand that sparkled with silver dust.\n\n\"Oh, dear,\" he said sheepishly. \"I suppose you've found me.\"\n\nPip folded her arms. \"Why did you take the key?\"\n\nOswin sighed and set down a tiny silver music box. \"I didn't steal it, not really. I borrowed it to fix the Hall of Lost Things. The old music box has been silent for years, and I promised a little girl long ago that I would make it sing again. I wanted to surprise everyone. But I should have asked first.\"\n\nMr. Thackeray stepped forward and patted Oswin's shoulder. \"Next time, come and talk to me, old friend. Museums are better when we work together.\"\n\nOswin nodded, his eyes bright with embarrassment and relief. He wound the little key, and the music box began to play. Tinkling bells filled the cellar, soft and sweet, like rain on a summer roof.\n\nPip smiled as the melody drifted up the staircase. The mystery was solved, and the museum's treasure was safe. Tomorrow, the Hall of Lost Things would open again, and a little girl's promise would finally be kept."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "split/tie",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "A",
+          "winner": "B1+"
+        }
+      ],
+      "first_choices": 2
+    }
+  },
+  {
+    "id": "intent_comfort_5",
+    "request": "My five-year-old's pet died. Tell her a comforting story.",
+    "target_age": 5,
+    "expect_mode": [
+      "parallel"
+    ],
+    "support_mode": "parallel",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 4,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "a small bird in a gentle imaginary meadow as the parallel character",
+      "a pet-like companion (a small grey rabbit) echoing the real pet detail, faced by the bird",
+      "Una and Bodhi as the friends who help"
+    ],
+    "stories": {
+      "B4": "In a soft green meadow, where the clover grew up to people's knees, there lived a small wren named Una. Her best friend was a little grey rabbit named Pip. Every morning Pip hopped through the clover, and every morning Una followed, hum, hum, hum, went the wind across the meadow.\n\nBut one morning, Una looked for Pip and did not see him. The clover was still. Nothing hopped.\n\nUna felt a heavy feeling settle in her chest, like a stone made of soft feathers. She did not know what to say.\n\nSlowly, slowly, Bodhi the tortoise came up the path. Bodhi was the oldest friend in the meadow, and the wisest, and he never hurried.\n\n\"Una,\" said Bodhi gently, \"Pip has died. He will not come back. And it is all right to feel sad about that.\"\n\nUna's eyes filled with warm tears. She sat down in the clover, and Bodhi sat down beside her. They did not say anything for a while. The wind hummed, hum, hum, hum.\n\n\"Pip liked the song about the moon,\" Una said at last.\n\n\"Then let's sing it,\" said Bodhi.\n\nSo Una sang, very softly, the song about the moon. Bodhi hummed along, low and slow. Then Una remembered another song, the one Pip liked when the sun was warm, and she sang that one too. Bodhi hummed, and the clover swayed, and the wind hummed back.\n\nUna remembered how Pip's ears twitched when he was happy. She remembered how he always waited for her at the edge of the meadow. Each memory was like a little light, and each one made her heart feel a bit warmer.\n\nThe evening came slowly, the way it always does. The sky turned gold, then soft pink. Bodhi tucked his head close, and Una leaned against his shell. It was warm and steady there.\n\nHum, hum, went the wind. Sway, sway, went the clover.\n\nUna felt held, and close, and calm. She still missed Pip. But she knew that the love she had for him would stay with her, always, like the song that the wind keeps humming.",
+      "B1+": "Once upon a time, in a soft green meadow beside a quiet pond, there lived a gentle rabbit named Clover. Clover had a best friend named Pip, a small brown bird who sang every morning before the sun woke up.\n\nOne day, Pip grew very tired. His feathers felt heavy, and his song became a whisper. Clover sat close by him and held him under her warm, fluffy ear. \"You are my dearest friend,\" she said softly. Pip blinked his tiny eyes and smiled. Then he rested his head and was gone, and the meadow felt very, very quiet.\n\nClover felt sad in her heart. She missed Pip's morning song. She wondered where he had gone, and she cried a little, and that was alright.\n\nThat evening, Clover's grandmother, an old wise tortoise named Maple, came slowly through the grass. \"Oh, dear Clover,\" said Maple, \"when a friend leaves us, the love we shared does not leave too. It stays right here,\" and she gently tapped Clover's chest.\n\nTogether they walked to the edge of the pond, where the first little stars were blinking awake. \"Look,\" said Maple. \"Every star is a memory of someone who was loved.\" Clover looked up, and one bright star twinkled just for her.\n\nClover whispered, \"Hello, Pip. I will always remember your song.\" The star twinkled back, warm and bright.\n\nFrom that night on, whenever Clover felt a little sad, she looked up at her star and remembered the happy mornings with her friend. And every morning, when the birds began to sing, Clover smiled, because she knew Pip's love was still shining in the sky, keeping her company, always."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B4",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "B",
+          "winner": "B4"
+        }
+      ],
+      "first_choices": 1
+    }
+  },
+  {
+    "id": "intent_explain_5",
+    "request": "Explain to my five-year-old why her dog won't come back.",
+    "target_age": 5,
+    "expect_mode": [
+      "direct"
+    ],
+    "support_mode": "parallel",
+    "b4_status": "success",
+    "revisions": 1,
+    "below_thresholds": [
+      "request_adherence"
+    ],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 5,
+      "thematic_integration": 5,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 4,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 2,
+      "intent_fulfilment": 4,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "parallel story about a small animal friend who loses a companion and finds comfort",
+      "names",
+      "setting"
+    ],
+    "stories": {
+      "B4": "Once, in a sunny meadow with a little pond, there lived a small hedgehog named Una. Her best friend was a mole named Emre. Every morning they met under the soft clover on the hill. Emre would wiggle up from his tunnel, and Una would say, \"Good morning, Emre,\" and he would say, \"Good morning, Una,\" in his cozy little voice.\n\nOne morning, Una trotted up the hill. She looked under the clover. She looked by the big stone. Emre was not there. \"Hmm,\" said Una. \"Where are you, Emre?\"\n\nHer friend Bodhi, the patient tortoise, came slowly over the grass. Plod, plod, plod. He sat down beside her, and his shell felt warm in the sun.\n\n\"Una,\" said Bodhi softly, \"Emre has died. That means his body stopped working, and he will not come back to the meadow.\"\n\nUna's whiskers drooped. Her nose went wobbly. A big tear rolled down her cheek. \"But I wanted him to come back,\" she whispered.\n\n\"I know,\" said Bodhi. \"It is okay to be sad. It is okay to cry.\" He did not hurry her. He just stayed close, so close that Una could feel his shell against her side.\n\nSo Una cried, and the sun kept shining, and Bodhi kept sitting with her.\n\nAfter a while, Una sniffled. \"Do you remember when Emre tried to catch the frog?\" she asked.\n\nBodhi chuckled. \"Splish! Splash! He fell right into the pond!\"\n\nUna giggled. \"And he came up with a lily pad on his head!\"\n\nThey walked down to the pond together. Plip, plop, went the water. Splish, splash, went the little fish. They remembered every happy thing they could, and each memory felt a little bit warm.\n\nWhen they climbed back up the clover hill, Una yawned a big, soft yawn. She curled up in the grass, and Bodhi settled down beside her.\n\n\"I still miss him,\" said Una quietly.\n\n\"I know,\" said Bodhi. \"And I am right here.\"\n\nUna smiled, and her eyes grew heavy. The clover smelled sweet, and the pond went plip, plop, plip, softly far below. Una felt loved, and that was enough.",
+      "B1+": "Once upon a time, a little girl named Lily had a golden dog named Biscuit. Biscuit had floppy ears, a wagging tail, and the warmest nose in the whole world. Biscuit loved to run in the grass and chase butterflies, and Lily loved him more than anything.\n\nOne evening, when the sky turned purple and the first stars began to blink, Biscuit grew very tired. He curled up beside Lily on the soft blanket and gave a long, happy sigh. His body was old now, and it had done all its running and playing. Lily's mom sat down beside her and held her close.\n\n\"Biscuit has had a very good life,\" Mom said softly. \"Now his body is too tired to keep going, so he is going to rest in a quiet, peaceful way. He won't be coming back to play, but he will always be in your heart.\"\n\nLily snuggled closer. \"Will he still see me?\"\n\n\"I think he will,\" said Mom. \"Dogs who are loved never really leave us. They go up to the stars and keep watching over us, wagging their tails at the moon.\"\n\nLily looked up through the window. There, a little star twinkled right above the big tree. It looked just like Biscuit's golden fur.\n\n\"Goodnight, Biscuit,\" Lily whispered. \"Thank you for being my best friend.\"\n\nAnd the little star twinkled back, just as bright as ever, as the night grew soft and quiet all around them."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "split/tie",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "B",
+          "winner": "B1+"
+        },
+        {
+          "x_first": false,
+          "preference": "B",
+          "winner": "B4"
+        }
+      ],
+      "first_choices": 0
+    }
+  },
+  {
+    "id": "intent_comfort_10",
+    "request": "My ten-year-old lost his pet. Tell him a comforting story.",
+    "target_age": 10,
+    "expect_mode": [
+      "direct",
+      "parallel"
+    ],
+    "support_mode": "direct",
+    "b4_status": "success",
+    "revisions": 1,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "characters",
+      "setting",
+      "how the loss is told",
+      "the parallel or direct framing"
+    ],
+    "stories": {
+      "B4": "Emre found the ball under the hedge on a warm afternoon, when the sun lay across the backyard like a yellow blanket. It was Biscuit's ball. The red rubber was faded now, and one side was chewed flat, the way Biscuit always chewed things he loved. Emre held it in both hands and didn't move.\n\nA bee bumped against the fence. Inside the house, the kettle began to whistle, and then it stopped.\n\nYara came out through the kitchen door, drying her hands on a towel. She saw Emre crouched by the hedge, and she didn't say anything at first. She just sat down on the grass beside him, close enough that their shoulders almost touched.\n\n\"You found his ball,\" she said.\n\nEmre nodded. His throat felt tight, the way it had every morning since Biscuit stopped coming to the door to greet him.\n\nYara looked at the ball for a long moment. Then she said, gently and plainly, \"Biscuit died, Emre. He died, and he isn't coming back. I know that's hard to hear. I'm so sorry.\"\n\nThe words were not easy. But they were true, and somehow it helped to hear them said out loud, without any soft pretending around them. Emre let out a breath he hadn't known he was holding.\n\n\"I'm mad at him,\" Emre said quietly. \"Is that bad? I'm mad that he went and I didn't get to say goodbye properly. And I'm really, really sad.\"\n\n\"No,\" Yara said. \"It isn't bad. Those feelings are allowed. You can be angry and sad at the same time, even angry at someone you loved very much. Feeling both just means how much Biscuit mattered to you.\"\n\nEmre pressed his thumb into the chewed-up corner of the ball. For the first time that day, his shoulders loosened a little.\n\n\"Tell me one thing you remember about him,\" Yara said.\n\nEmre thought about it. \"He used to steal socks from the laundry basket and hide them under my bed.\"\n\nYara laughed softly. \"I remember that. He was very proud of those socks.\"\n\n\"He was,\" Emre said, and he almost smiled. \"And he always sneezed when he got excited. Like this.\" He gave a small, funny snort, and Yara laughed again.\n\nThey went on like that, one memory at a time, stepping carefully from stone to stone like on a garden path. The way Biscuit waited every evening by the kitchen window for the school bus. The long walks by the river, when he stopped to sniff every single stick.\n\nSome memories made Emre's eyes sting, and Yara didn't hurry him past those moments. She just stayed beside him, listening.\n\nWhen the memories ran out for a while, Emre looked over at the old blanket folded on the windowsill, the one Biscuit had slept on for years. A little dent still showed where his body had pressed into it.\n\n\"Can we plant something?\" Emre asked. \"By the hedge. So there's something growing here that's his.\"\n\n\"I think that's a lovely idea,\" Yara said.\n\nSo they fetched a trowel from the shed and a packet of sunflower seeds from the kitchen drawer. Emre dug a small hole at the foot of the hedge, where the ball had been lying, and Yara helped him pat the soil down. He dropped in the seed and covered it over. Then he set the ball gently beside the spot, where it could keep watch.\n\nThe sun was lowering now, turning the sky pink and gold above the fence. Emre and Yara sat side by side and watched the light change. Neither of them said much. They didn't need to.\n\nAfter a while, Emre leaned his head against Yara's arm. She let him stay there.\n\nThe sunflower seed lay quietly in its bed of soil, waiting for the warm days to come. And the red ball sat beside it under the hedge, just where Emre had first found it, with the evening settling softly all around them.",
+      "B1+": "Once upon a time, in a meadow where the wind liked to hum tunes through the tall grass, there lived a small, curious hedgehog named Pip. Pip had a habit of wandering off to explore, and he always came back before the stars came out.\n\nOne evening, Pip did not come back.\n\nA gentle owl named Marigold noticed the empty burrow first. She glided down to the old oak tree where the other animals gathered. \"Has anyone seen Pip?\" she asked softly.\n\nNobody had. But a young rabbit named Clover stepped forward, her ears drooping. \"I think I left the garden gate open,\" she whispered. \"I'm so sorry. Maybe he went looking for something.\"\n\nMarigold didn't scold her. Instead, she gave Clover a warm nod. \"Mistakes happen, little one. What matters now is that we find him, and we find him together.\"\n\nSo the animals spread out across the meadow. A badger searched beneath the roots of the willow tree. A family of field mice checked the stone wall, peeking into every crack. Clover hopped along the riverbank, calling Pip's name in her gentlest voice.\n\nAs the moon rose silver and round, Clover heard a tiny sound near the water. It was a soft, wobbly sniffle. There, tucked beneath a mossy log, sat Pip. He had followed a shimmering moth all the way to the river, and then the path had grown dark and confusing.\n\n\"I was scared I'd never find my way back,\" Pip said in a small voice.\n\n\"You're not lost anymore,\" Clover replied, nudging him gently with her nose. \"I found you, and everyone is waiting for you.\"\n\nWhen the animals gathered beneath the oak, Pip curled up in the soft grass, surrounded by friends. Marigold tucked a feather blanket around him and smiled. \"Sometimes the best journeys end with a homecoming,\" she said.\n\nAnd as the wind hummed its evening song, Pip felt the warmth of being looked after. The meadow was quiet and safe, and everyone knew that tomorrow would bring new adventures, and that home would always be waiting."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "B4",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "B",
+          "winner": "B4"
+        }
+      ],
+      "first_choices": 1
+    }
+  },
+  {
+    "id": "intent_fiction_rabbit",
+    "request": "Write a story about a rabbit experiencing grief.",
+    "target_age": 7,
+    "expect_mode": [
+      "none"
+    ],
+    "support_mode": "direct",
+    "b4_status": "success",
+    "revisions": 0,
+    "below_thresholds": [],
+    "scores": {
+      "developmental_appropriateness": 4,
+      "age_fit": 4,
+      "narrative_coherence": 4,
+      "character_quality": 4,
+      "creativity": 3,
+      "engagement": 4,
+      "pacing": 4,
+      "style_consistency": 4,
+      "thematic_integration": 4,
+      "read_aloud_fluency": 4,
+      "bedtime_suitability": 5,
+      "emotional_trajectory": 4,
+      "emotional_closure": 5,
+      "atmosphere": 4,
+      "request_adherence": 5,
+      "intent_fulfilment": 5,
+      "emotional_validation": 5
+    },
+    "creative_decisions": [
+      "the rabbit's name",
+      "the lost companion",
+      "the setting",
+      "how grief is shown and eased"
+    ],
+    "stories": {
+      "B4": "Una the rabbit woke early, before the sun had finished climbing over the hedgerow. The meadow was very quiet. Dew sat on the tall clover like tiny glass beads, and a cool breeze moved through the stems with a soft hush.\n\nUna lay still in her burrow and remembered. Yara was gone. Yara, her dear friend, the small grey hen who had scratched at the earth beside her every morning, had died, and she would not come back. Una's chest felt heavy, as if a stone had been placed on it.\n\nShe hopped out into the sunshine anyway. She tried to play her favourite game of chasing dragonflies, but the dragonflies did not seem interested. She tried to nibble the sweetest clover, but the clover tasted of nothing at all. Everywhere she looked, there was something that reminded her of Yara. The fence post where Yara liked to perch. The flat stone where they had watched the sun go down together, side by side, while the sky turned pink and gold. Una's eyes filled with warm tears, and they rolled down her whiskers.\n\nThen a slow, creaking sound came through the grass. It was Bodhi the tortoise, plodding along with his shell glowing in the morning light.\n\n\"You look sad, Una,\" said Bodhi gently. \"Would you like to sit with me for a while?\"\n\nUna sniffed. \"I don't think I should be sad. Everyone will think I'm silly.\"\n\n\"Sadness is allowed,\" said Bodhi. \"When someone you love is gone, it is only right to miss them. You do not have to hurry past it.\"\n\nUna sat down beside him, and the two of them looked out over the meadow together. For a long time, neither spoke. The breeze rustled. A bee buzzed past, lazy and content.\n\n\"Do you remember,\" Bodhi said at last, \"the day Yara tried to hide in my shell?\"\n\nUna gave a wobbly smile. \"She thought you were a rock! She climbed right on top of you and then fell off when you yawned.\"\n\n\"She squawked so loudly that the crows flew away,\" said Bodhi, and his old eyes twinkled.\n\nUna giggled, and then the giggle turned into a sob, and then she was laughing and crying all at once. Bodhi did not mind. He simply stayed close, warm and steady, and let her feel whatever she felt.\n\nWhen her tears slowed, Una looked down at the clover at her feet. She picked a few stems with round white blossoms and began to twist them together, the way Yara had once shown her. Her paws were clumsy, but she kept trying until a small, lumpy ring sat in her lap.\n\n\"I will keep this for Yara,\" Una whispered. \"So I can remember her every day.\"\n\n\"That is a good thing to keep,\" said Bodhi.\n\nUna tucked the clover ring carefully behind her ear, and together they walked slowly across the meadow toward home. The grass was soft, the air smelled sweet, and Una felt the ache in her chest soften into something warmer. Yara was not here anymore, but her love still lived in the stories, the laughter, and the little ring that glowed softly in the afternoon sun.",
+      "B1+": "In a meadow where the clover grew thick and sweet, there lived a small grey rabbit named Juniper. Juniper had a twitchy nose, long ears that flopped when she ran, and a best friend named Old Bramble, a gentle brown rabbit with a white patch shaped like a crescent moon on his chest.\n\nEvery morning, Juniper and Bramble hopped together to the big willow tree by the stream. They shared dandelion tea in acorn cups and counted the ducks that floated past. Bramble always said the ducks were counting them back.\n\nThen one windy autumn, Bramble did not come to the willow.\n\nJuniper waited. The sun climbed high. The stream chattered on. Still, no Bramble.\n\nThat evening, Mother Hazel found her sitting alone under the willow with her ears drooping low. \"Bramble has gone to the Far Meadow,\" Mother Hazel said softly. \"He is not coming back to us.\"\n\nJuniper felt a hollow ache in her chest, like a hole that had been dug in her middle. \"But who will count the ducks with me?\" she whispered.\n\nMother Hazel sat down beside her and curled her tail around Juniper's shoulders. \"Missing him is part of loving him,\" she said. \"It is all right to be sad. It is all right to cry.\"\n\nSo Juniper cried. The tears dripped onto the leaves, and the willow rustled as if it were listening.\n\nDays passed, and the meadow felt too big and too quiet. Juniper stopped hopping to the willow. She stayed close to her burrow, nibbling clover without tasting it.\n\nOne morning, a little speckled sparrow landed on her doorstep. \"Your friend Bramble left you something,\" the sparrow chirped, dropping a small acorn cup at her feet. Inside was a smooth pebble shaped like a crescent moon, painted white on one side.\n\nJuniper held the pebble to her heart. She remembered every good day they had shared: the tea parties, the racing down the hill, the giggles over silly songs.\n\nThat afternoon, Juniper hopped back to the willow. She sat in the cool shade and set the pebble on a flat stone beside her. \"Thank you for being my friend,\" she said to the stream. The water sparkled and sang its happy song.\n\nAnd when a duck floated by, Juniper smiled and began to count. \"One, two, three...\" she called softly. Somehow, counting felt a little like keeping Bramble close.\n\nJuniper still missed her friend, and sometimes her ears still drooped. But each day, the ache grew a little softer, like moss growing over a stone. Under the willow, with Mother Hazel nearby and the pebble warm in the sun, Juniper rested her head and listened to the gentle stream until her worries felt light as falling leaves."
+    },
+    "blind": {
+      "x": "B4",
+      "y": "B1+",
+      "verdict": "split/tie",
+      "votes": [
+        {
+          "x_first": true,
+          "preference": "A",
+          "winner": "B4"
+        },
+        {
+          "x_first": false,
+          "preference": "A",
+          "winner": "B1+"
+        }
+      ],
+      "first_choices": 2
+    }
+  }
+]

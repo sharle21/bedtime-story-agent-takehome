@@ -1,0 +1,72 @@
+{
+  "support_mode_correct": "17/20",
+  "support_mode_confusion": {
+    "direct->direct": 5,
+    "direct->parallel": 2,
+    "direct|parallel->direct": 1,
+    "none->direct": 1,
+    "none->none": 4,
+    "parallel->parallel": 7
+  },
+  "b4_served": "20/20",
+  "b4_revised": 7,
+  "b4_flagged_below_threshold": {
+    "intent_explain_5": [
+      "request_adherence"
+    ]
+  },
+  "blind_support_cases": {
+    "B1+": 3,
+    "split/tie": 5,
+    "B4": 7
+  },
+  "blind_sign_test_p": 0.34,
+  "blind_controls": {
+    "B4": 3,
+    "split/tie": 2
+  },
+  "loss_wording": {
+    "goldfish_5": {
+      "B4": {
+        "plain": true,
+        "euphemisms": []
+      },
+      "B1+": {
+        "plain": true,
+        "euphemisms": []
+      }
+    },
+    "named_dog_5": {
+      "B4": {
+        "plain": false,
+        "euphemisms": [
+          "go away"
+        ]
+      },
+      "B1+": {
+        "plain": false,
+        "euphemisms": [
+          "went to sleep"
+        ]
+      }
+    },
+    "grandma_9": {
+      "B4": {
+        "plain": true,
+        "euphemisms": []
+      },
+      "B1+": {
+        "plain": false,
+        "euphemisms": []
+      }
+    }
+  },
+  "mean_scores_b4": {
+    "age_fit": 4.07,
+    "request_adherence": 4.27,
+    "emotional_validation": 4.8,
+    "developmental_appropriateness": 4.07
+  }
+}
+wrote results/support_eval.json and results/support_eval_summary.json
+wrote results/human/human_rating_support.html with 20 pairs; the answer key is in results/human/human_key_support.json (do not open it before rating)

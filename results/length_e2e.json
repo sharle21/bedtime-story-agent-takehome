@@ -1,0 +1,227 @@
+[
+  {
+    "id": "couple_sentences",
+    "request": "Just a couple of sentences about a sleepy owl.",
+    "status": "success",
+    "revisions": 1,
+    "rule": {
+      "source": "qualitative",
+      "low": 25,
+      "high": 45,
+      "strict": false,
+      "accepted_range": [
+        21.25,
+        51.75
+      ]
+    },
+    "words": 99,
+    "within": false,
+    "flagged": [
+      "narrative_coherence",
+      "request_adherence"
+    ],
+    "failure": null
+  },
+  {
+    "id": "one_page",
+    "request": "Can you make it about one page long, about a cat who bakes bread?",
+    "status": "success",
+    "revisions": 0,
+    "rule": {
+      "source": "qualitative",
+      "low": 240,
+      "high": 300,
+      "strict": false,
+      "accepted_range": [
+        204.0,
+        345.0
+      ]
+    },
+    "words": 344,
+    "within": true,
+    "flagged": [],
+    "failure": null
+  },
+  {
+    "id": "under_minute",
+    "request": "A story about a robot that I can read in under a minute.",
+    "status": "success",
+    "revisions": 1,
+    "rule": {
+      "source": "qualitative",
+      "low": 100,
+      "high": 130,
+      "strict": false,
+      "accepted_range": [
+        85.0,
+        149.5
+      ]
+    },
+    "words": 130,
+    "within": true,
+    "flagged": [],
+    "failure": null
+  },
+  {
+    "id": "paragraph",
+    "request": "Only a paragraph please, about a frog on a lily pad.",
+    "status": "success",
+    "revisions": 1,
+    "rule": {
+      "source": "qualitative",
+      "low": 80,
+      "high": 120,
+      "strict": false,
+      "accepted_range": [
+        68.0,
+        138.0
+      ]
+    },
+    "words": 150,
+    "within": false,
+    "flagged": [],
+    "failure": null
+  },
+  {
+    "id": "five_minutes",
+    "request": "A five minute story about a balloon that floats up to the moon.",
+    "status": "success",
+    "revisions": 0,
+    "rule": {
+      "source": "qualitative",
+      "low": 550,
+      "high": 700,
+      "strict": false,
+      "accepted_range": [
+        467.5,
+        805.0
+      ]
+    },
+    "words": 662,
+    "within": true,
+    "flagged": [],
+    "failure": null
+  },
+  {
+    "id": "two_pages_max",
+    "request": "No more than two pages about a whale who sings.",
+    "status": "success",
+    "revisions": 0,
+    "rule": {
+      "source": "strict",
+      "low": 200,
+      "high": 550,
+      "strict": true,
+      "accepted_range": [
+        200,
+        550
+      ]
+    },
+    "words": 463,
+    "within": true,
+    "flagged": [],
+    "failure": null
+  },
+  {
+    "id": "three_sentences",
+    "request": "Three or four sentences about a bee, that's all.",
+    "status": "success",
+    "revisions": 2,
+    "rule": {
+      "source": "strict",
+      "low": 40,
+      "high": 70,
+      "strict": true,
+      "accepted_range": [
+        40,
+        70
+      ]
+    },
+    "words": 69,
+    "within": true,
+    "flagged": [
+      "narrative_coherence"
+    ],
+    "failure": null
+  },
+  {
+    "id": "ctl_long_neck",
+    "request": "A story about a long-necked giraffe who is shy.",
+    "status": "success",
+    "revisions": 0,
+    "rule": {
+      "source": "profile",
+      "low": 300,
+      "high": 500,
+      "strict": false,
+      "accepted_range": [
+        255.0,
+        575.0
+      ]
+    },
+    "words": 499,
+    "within": true,
+    "flagged": [],
+    "failure": null
+  },
+  {
+    "id": "ctl_short_temper",
+    "request": "A story about a short-tempered dragon who learns patience.",
+    "status": "success",
+    "revisions": 0,
+    "rule": {
+      "source": "profile",
+      "low": 300,
+      "high": 500,
+      "strict": false,
+      "accepted_range": [
+        255.0,
+        575.0
+      ]
+    },
+    "words": 494,
+    "within": true,
+    "flagged": [],
+    "failure": null
+  },
+  {
+    "id": "ctl_slow_sloth",
+    "request": "A story about a sloth who takes a very long time to do everything.",
+    "status": "success",
+    "revisions": 0,
+    "rule": {
+      "source": "profile",
+      "low": 300,
+      "high": 500,
+      "strict": false,
+      "accepted_range": [
+        255.0,
+        575.0
+      ]
+    },
+    "words": 525,
+    "within": true,
+    "flagged": [],
+    "failure": null
+  },
+  {
+    "id": "ctl_plain",
+    "request": "A story about a bunny who finds a blue feather.",
+    "status": "success",
+    "revisions": 1,
+    "rule": {
+      "source": "profile",
+      "low": 300,
+      "high": 500,
+      "strict": false,
+      "accepted_range": [
+        255.0,
+        575.0
+      ]
+    },
+    "words": 696,
+    "within": false,
+    "flagged": [],
+    "failure": null
+  }
+]

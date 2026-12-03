@@ -1,0 +1,1900 @@
+[
+  {
+    "id": "multi_race",
+    "kind": "many requirements",
+    "request": "A story about a tortoise named Tobias who wants to win a race, a squirrel named Pim who keeps cheating, and a kind old owl who judges the race. Include a lantern and a rainy finish.",
+    "target_age": 7,
+    "b1plus": {
+      "title": "Tobias and the Rainy Race",
+      "story": "Tobias the tortoise had dreamed about winning a race for as long as he could remember. He was slow, yes, but he was steady, and he was determined. So when the Hollow Oak Race was announced, he painted his shell with a bright yellow stripe and practiced every single morning.\n\nPim the squirrel was not slow at all. Pim was quick as a flicker of light, and quick enough to win every race in the forest. Unfortunately, Pim had a habit of taking shortcuts that were not really shortcuts at all. He hopped over the starting line early. He sneaked through a hollow log that was not part of the course. Once, he even rolled a pinecone under a rival's paw.\n\n\"Nobody saw me,\" Pim would whisper with a wink. But the forest always noticed.\n\nOn the morning of the race, dark clouds gathered over the hills, and a soft drizzle began to fall. The old owl, Professor Hollis, sat on her branch above the finish line, her feathers ruffled and her eyes kind and bright. She held a glowing brass lantern, because the light would be dim by the time the race was done.\n\n\"Racers, to your places!\" she hooted. \"The course runs from the Mossy Stone, around the Silver Pond, and up to this branch. Keep to the path, and you will be judged fairly.\"\n\nPim grinned. \"Ready, set, go!\"\n\nAnd off they went. Pim zipped ahead, leaping across the wet stones. Tobias plodded along, one slow step after another. The rain tapped on his shell like a tiny drum. Splish, splash, plod, plod.\n\nAt the Silver Pond, Pim spotted a fallen log bridge and took a sneaky detour. But this time, something unexpected happened. A branch snapped under his feet, and Pim slid right into the muddy bank. He splattered and sputtered, and his tail was soaked through.\n\nTobias saw it all. He could have raced past. Instead, he stopped, reached out with his strong front legs, and helped Pim climb back onto the path.\n\n\"Thank you,\" Pim said quietly, shaking water from his fur. \"Why did you stop for me? You could have won.\"\n\n\"Winning means something only when it is fair,\" said Tobias. \"And friends matter more than shortcuts.\"\n\nPim looked down at his muddy paws. \"I think I've been cheating for a long time. I'm sorry.\"\n\n\"Then let's finish together,\" said Tobias. \"Slowly, but honestly.\"\n\nSo they walked side by side up the last hill, as the rain softened into a gentle mist. Professor Hollis lifted her lantern high as they came near, its golden glow warm on the wet leaves.\n\n\"Well,\" she hooted with a smile, \"I have never seen a race finished so honestly. Tobias, you have crossed the line first, because you never once left the path.\"\n\nTobias blinked in surprise. Pim cheered loudly, shaking more rain from his tail. \"Hooray for Tobias!\" he shouted. \"And hooray for fair races!\"\n\nThat evening, Tobias and Pim sat together under the Hollow Oak, watching the lantern light flicker on the puddles. Pim had promised to race fairly from now on, and Tobias had promised to teach him how to be patient. The rain pattered softly, and the forest grew quiet and calm.\n\nAnd Tobias, with his bright yellow stripe, felt happier than any winner ever could.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 553,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 8.7,
+      "calls": 1,
+      "input_tokens": 3042,
+      "output_tokens": 1211,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 3,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 4,
+          "intent_fulfilment": 4
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Tobias and the Lantern Race",
+      "story": "Every morning, before the sun had even yawned over the treetops, Tobias the tortoise crept out of his burrow beneath the Hollow Oak and began to practice. Step by slow step he walked the length of the Hollow Oak Race Track, past the mossy stones and the fallen log, all the way to the finish post. There, a lantern hung waiting, its little flame glowing like a promise. \"One day,\" Tobias whispered to it, \"you and I will meet at the end of the race.\"\n\nPim the squirrel heard him and laughed, his tail flicking with amusement. \"A tortoise? Win a race? Why, I could eat a whole acorn before you reached the first stone!\" Pim was quick and clever, and he was very proud of it. But he was also quietly worried, because he had never once won fairly.\n\nOn the morning of the race, a gentle hooting drifted down from the highest branch. There sat Old Hollis, the barn owl, with his round spectacles glinting in the first light. \"Fair race, fair heart,\" he said softly. \"Begin when the bell rings.\"\n\nThe bell rang. Pim darted off, and Tobias plodded on, one steady step after another. Then, just as the trail bent toward the creek, Pim slipped behind a bush and ducked into a hidden path. Old Hollis saw it, though he said nothing yet. He only blinked slowly and watched.\n\nTobias reached the creek. Across the water, a narrow shortcut of stepping stones gleamed invitingly, and far off, a rumble of thunder rolled over the hills. Then the rain began, cold and sudden. Tobias stood still, his shell beaded with drops. \"The stones would save me time,\" he murmured. \"But Pim would never wait for me, and I would not be racing honestly.\" He turned back to the long, winding path.\n\nThe rain fell harder. The path turned to mud, and Tobias's feet sank with every step. Each push was slow, but he kept going, counting his steps the way he had every morning. One, two, three. Then, not far ahead, Tobias heard a splash and a squeak. Pim had taken the shortcut, but the stones had been slippery, and now he was tangled in a thicket of thorny vines, mud up to his ears.\n\n\"Help!\" Pim cried. Tobias did not hesitate. He stopped, gently nudged a branch aside, and guided Pim's paw free of the thorns. \"Slow and steady,\" he said kindly. \"You will be all right.\"\n\nAt last, through the sheets of rain, the lantern glowed at the finish post. Old Hollis lifted his wing and called out, \"Tobias of the Hollow Oak, you have finished!\" The little tortoise crossed the line, shell gleaming with rain and pride.\n\nPim stood dripping beside him, head hanging low. \"I cheated,\" he said quietly. \"And you helped me anyway.\"\n\nLater, the three of them sat together by the lantern, sipping warm cocoa while the rain softened into a gentle lullaby against the leaves. Tobias smiled, and Pim smiled back, and the lantern glowed on, steady and warm.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 15.0,
+      "calls": 6,
+      "input_tokens": 41456,
+      "output_tokens": 3609,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 509,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "B",
+        "winner": "B1+"
+      },
+      {
+        "b4_first": false,
+        "preference": "A",
+        "winner": "B1+"
+      }
+    ],
+    "verdict": "B1+"
+  },
+  {
+    "id": "three_things",
+    "kind": "many requirements",
+    "request": "A story with a talking teapot, a lost sock and a thunderstorm. All three must be in the story.",
+    "target_age": 7,
+    "b1plus": {
+      "title": "The Teapot Who Talked to Thunder",
+      "story": "On a rainy Tuesday, a little teapot named Pippin sat on the kitchen windowsill, humming to himself. Pippin could talk, which was a secret he shared only with Mia, the girl who lived in the house with the blue door.\n\nThat evening, Mia came rushing downstairs in a panic. \"I can't find my left sock!\" she cried. \"I had it right before the bath!\"\n\n\"Hmm,\" said Pippin, puffing a little steam. \"Socks are sneaky things. They like to hide under beds and behind bookcases. Let's search together.\"\n\nThey looked under the sofa. They looked in the laundry basket. They even looked inside the big umbrella stand. No sock.\n\nThen, with a great rumble, a thunderstorm rolled across the sky. Lightning flashed through the window, and the whole house shook with a deep, booming BOOM!\n\nMia jumped and grabbed Pippin's handle. \"I don't like thunder very much,\" she whispered.\n\n\"Thunder is just the sky clearing its throat,\" Pippin said kindly. \"It sounds loud, but it cannot hurt us inside our warm, cosy house. Let's keep looking while the storm passes.\"\n\nSo they hunted on, and the rain drummed on the roof like a thousand tiny drums. At last, Pippin noticed something poking out from under the radiator, wiggling like a small grey worm.\n\n\"Mia! Look there!\"\n\nMia knelt down and pulled out a very dusty, very tangled sock. It was the one she had lost!\n\n\"Oh, you clever teapot!\" she laughed.\n\n\"Oh, I didn't find it alone,\" Pippin replied. \"You were brave enough to keep searching even with the thunder rumbling. That was the real hero work.\"\n\nOutside, the storm grew softer and softer, until it was only a gentle patter on the window. The sky slowly turned from grey to a calm, sleepy blue.\n\nMia put on her sock, snuggled into her blanket, and smiled at her friend on the windowsill. \"Goodnight, Pippin.\"\n\n\"Goodnight, Mia,\" said the teapot, humming softly as the rain whispered its lullaby.\n\nAnd the sock, at last, was exactly where it belonged.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 336,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 5.5,
+      "calls": 1,
+      "input_tokens": 3009,
+      "output_tokens": 823,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 3,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 4,
+          "humour_effectiveness": 3
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Pip and the Singing Teapot",
+      "story": "On the top of a windy hill stood a little cottage with a crooked chimney and a kitchen full of copper pans. Pip the hedgehog lived there, and Pip was very tidy. Every Tuesday, Pip pegged the washing out on the line, sock by sock, and every Tuesday Pip counted them twice to make sure none had wandered off.\n\nOn this particular Tuesday, Pip counted eleven woolly socks, which was one too few. \"Oh, bother and blossoms!\" squeaked Pip. \"Where is my red-and-yellow sock?\"\n\nJust then, a rumble rolled over the hill. Thunder! The sky turned the colour of a bruised plum, and fat raindrops began to plop onto the cabbages.\n\nBack in the kitchen, Mrs. Brewster the teapot was already bubbling on the stove. She had a bossy voice, a kind heart, and a habit of humming when she boiled. \"Hum-hm-hmmm, pop the kettle, dear, the storm is in a hurry!\" she sang, her lid clattering like castanets.\n\n\"Mrs. Brewster, my sock has vanished from the washing line!\" Pip cried.\n\n\"Vanished, indeed! Socks don't vanish, dear, they go visiting,\" said Mrs. Brewster, whistling as her spout puffed out steam. \"Put on your yellow raincoat, grab your lantern, and we shall search the garden from top to bottom.\"\n\nSo out they went, Pip trundling through the drizzle and Mrs. Brewster bobbing along on her three little legs. The wind tugged at Pip's prickles. The garden paths had turned to streams. Thunder grumbled overhead, and Pip gulped.\n\n\"Keep your chin up, Pip,\" said Mrs. Brewster. \"A worry is only a puddle, and puddles can be jumped over!\"\n\nThey searched beneath the gooseberry bushes, behind the water butt and inside the empty wheelbarrow. Then, at the bottom of the lane, they found a great, wobbling puddle, and floating in the middle of it, like a little red-and-yellow boat, was Pip's lost sock.\n\n\"Oh, the wind must have blown it clean off the line!\" gasped Pip.\n\n\"Hold my spout, dear,\" said Mrs. Brewster. Pip wrapped one paw around the teapot's handle, stretched out the other, and fished the sock from the water with a splash. Mrs. Brewster sang a triumphant little tune, and the lantern light danced on the puddle.\n\nBy the time they climbed back up the hill, the thunder had grown tired and gone grumbling off over the far hills. The rain softened into a gentle pitter-patter on the roof.\n\nInside, the kitchen was warm and smelled of cocoa. Pip hung up the yellow raincoat and folded the red-and-yellow sock neatly beside the stove. Mrs. Brewster poured two steaming cups, one for Pip and one for herself, and the two friends sat by the fire, sipping and listening to the rain.\n\n\"Eleven socks and one found,\" said Pip with a sleepy smile. \"Twelve, all together, and all of them home.\"\n\n\"Sometimes the best adventures start with a single missing sock,\" said Mrs. Brewster, and she hummed softly as she poured another cup.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 16.0,
+      "calls": 6,
+      "input_tokens": 41304,
+      "output_tokens": 3649,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 500,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 4,
+          "humour_effectiveness": 4
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "A",
+        "winner": "B4"
+      },
+      {
+        "b4_first": false,
+        "preference": "B",
+        "winner": "B4"
+      }
+    ],
+    "verdict": "B4"
+  },
+  {
+    "id": "moon_baker",
+    "kind": "many requirements",
+    "request": "A story about a moon-baker named Ilsa who bakes a new moon every night, with a cheeky cloud named Wisp helping her.",
+    "target_age": 7,
+    "b1plus": {
+      "title": "Ilsa and the Cheeky Cloud",
+      "story": "High above the sleepy town of Dimmerwick, past the tallest chimney and the highest kite string, there was a bakery that nobody on the ground had ever seen. It sat on a silver cloud-shelf, and its oven glowed the soft colour of honey. Every night, a moon-baker named Ilsa climbed up her ladder of moonbeams, tied on her flour-dusted apron, and got to work.\n\nIlsa's job was very important. Every night, she baked a brand-new moon. She mixed starlight into the dough, rolled it round and smooth, and sprinkled a little silver dust across the top. Then she slid it into the oven and waited, humming, while the scent of warm sky drifted down over the rooftops.\n\nBut Ilsa was not alone. Her helper was a cloud named Wisp.\n\nWisp was small, fluffy, and extremely cheeky. He loved to tickle the bakers' whisks, hide the sugar jar inside his puffy middle, and drift just close enough to the oven to make the flames wiggle.\n\n\"Wisp, please stop that,\" said Ilsa, wiping her hands on her apron. \"You'll blow the flour into the stars!\"\n\n\"Who, me?\" said Wisp, puffing himself out. \"I'm only helping!\"\n\nIlsa sighed, but she was smiling. Wisp was a great helper when he wanted to be. He could carry the cooling racks, whisk the stardust into swirls, and float just right to keep the moon from getting too warm on one side.\n\nOne night, the cooling racks were stacked high, and there was a very big problem. The new moon was ready, but it had not risen properly. It sat in the oven, a little lopsided and wobbling, with one edge too thin and crumbly.\n\n\"Oh dear,\" whispered Ilsa. \"If it doesn't rise evenly, the whole sky will look crooked tomorrow.\"\n\nWisp floated over and peered at the moon with his round grey eyes. For once, he was not making a joke. \"Hmm,\" he murmured. \"It needs a soft breeze, not a loud one. A gentle puff, all around.\"\n\n\"Can you do that?\" asked Ilsa.\n\nWisp took a deep, careful breath. He drifted in a slow circle, puffing the gentlest little breeze over the moon, round and round, like someone brushing crumbs from a tablecloth. Slowly, the lopsided edge began to smooth. The moon rose, plump and even, and it glowed a soft silver.\n\n\"You did it!\" cried Ilsa, clapping her floury hands. \"Wisp, that was perfect!\"\n\nWisp puffed up proudly and gave a tiny wobble of joy. \"Well,\" he said, \"I suppose I am rather good at breezes.\"\n\nThey lifted the finished moon onto the shelf and watched it float up into the night sky. Down in Dimmerwick, children in their beds looked out their windows and saw it shining, round and bright and perfect.\n\nIlsa tucked a warm roll of starlight into a paper bag and handed it to Wisp. \"For your hard work,\" she said.\n\nWisp grinned and floated away with it, humming a little tune, while Ilsa went back to her oven. There was one more star-dough to knead, and then she could rest.\n\nAnd tomorrow night, she would bake another moon, with a cheeky cloud floating beside her, just as he always did.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 536,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 8.0,
+      "calls": 1,
+      "input_tokens": 3021,
+      "output_tokens": 1205,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 4,
+          "engagement": 3,
+          "pacing": 4,
+          "style_consistency": 5,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 3,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 4
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Ilsa and the Lopsided Moon",
+      "story": "High above a sleeping village, where the clouds lie as soft as feather beds, there stood a little bakery built right on top of a cloud. Its windows were round, its chimney puffed gently, and every night, as the village folk tucked themselves under their quilts, a baker named Ilsa climbed her ladder to begin her work.\n\nIlsa was careful with everything she did. She measured her silver flour by the spoonful, she tapped her bowl three times before she began, and she hummed the same little tune while she kneaded. Her task was the most important in all the sky: she baked a new moon every single night, and she wanted each one to be perfectly round.\n\nThat night, she scooped up a handful of starlight dough and began to mix. Drifting in through the open window came a small, fluffy cloud with a mischievous grin. His name was Wisp.\n\n\"Good evening, Ilsa!\" he called, swirling around her head. \"Is that the moon you're making? It looks a bit like a pancake that fell off a shelf!\"\n\n\"It is not finished yet,\" said Ilsa, patting the dough gently. \"And it is certainly not a pancake.\"\n\n\"Let me help!\" Wisp puffed himself up, and a great cloud of silver flour swirled out over the bowl, settling on Ilsa's nose, her apron, and the very top of her hat.\n\nIlsa sighed and brushed herself off. \"Wisp, that was not helpful.\"\n\n\"It was a little helpful,\" Wisp said, looking rather pleased with himself.\n\nIlsa slid the dough into the oven. But the first moon came out lopsided, sagging on one side like a tired old hat. Ilsa's shoulders drooped. Wisp's fluffy edges drooped too.\n\n\"Slowly, slowly, the moon will rise,\" Ilsa whispered, and she began again.\n\nThis time Wisp was quiet. He drifted to the corner and watched. He noticed that the oven was warmer at the back than at the front, and that the dough on that side was browning too fast.\n\n\"Ilsa,\" he said softly, \"the warm part is over there. Could you turn the tray?\"\n\nIlsa looked at him in surprise. \"Why, yes. Yes, I could.\"\n\nSo Wisp floated over and gently blew a breath of warm air toward the cooler side, just where it was needed. Ilsa turned the tray, and together they hummed the tune and waited.\n\n\"Slowly, slowly, the moon will rise,\" they sang together.\n\nAt last, the oven door swung open, and out came a moon as round as a silver plate. It rose through the window and up into the dark sky, glowing softly over the sleeping village. Far below, the people stirred in their beds and sighed happily at the lovely light.\n\nIlsa beamed. \"You helped me, Wisp. Thank you.\"\n\nWisp turned a little pink around his edges. \"Well,\" he mumbled, \"I suppose I'm more useful than I look.\"\n\nThey sat together by the window, watching the new moon glow. Wisp drifted down beside Ilsa and settled close, as soft and quiet as a sleepy kitten. Ilsa smiled and let him stay.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 16.9,
+      "calls": 6,
+      "input_tokens": 41186,
+      "output_tokens": 3571,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 509,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 5,
+          "request_adherence": 5,
+          "intent_fulfilment": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "A",
+        "winner": "B4"
+      },
+      {
+        "b4_first": false,
+        "preference": "B",
+        "winner": "B4"
+      }
+    ],
+    "verdict": "B4"
+  },
+  {
+    "id": "snow_fort",
+    "kind": "named characters",
+    "request": "A story about Anya and her little brother Misha, who build a snow fort together.",
+    "target_age": 6,
+    "b1plus": {
+      "title": "Anya and Misha's Snow Fort",
+      "story": "One snowy morning, Anya and her little brother Misha woke up to a world wrapped in soft white blankets. The snow had fallen all night long, and it lay thick and sparkly on every branch and rooftop.\n\n\"Let's build a snow fort!\" said Anya, bouncing on her toes.\n\n\"A big one!\" said Misha, spreading his arms as wide as they would go.\n\nSo they pulled on their mittens, their hats, and their puffy coats, and they stomped out into the yard. Misha packed the snow into a lumpy ball. It was much too small, so he rolled it, and rolled it, and rolled it, until it was as big as a pumpkin.\n\nAnya laughed. \"That's a wall waiting to happen!\"\n\nThey rolled and packed and stacked. Anya carved a little window with her gloved hand. Misha found two pinecones and pressed them in for eyes. Together they made a row of snowy blocks, one on top of another, until the fort stood tall and round like a castle.\n\nBut then, a gust of wind swooped by and knocked the top block right off!\n\n\"Oh no!\" cried Misha, his lip wobbling just a little.\n\nAnya knelt down beside him. \"Don't worry. Forts sometimes need a second try. Let's pack the snow more tightly this time, like this.\" She pressed a block firmly between her hands, and Misha copied her, squishing and smoothing until his snowball was solid as a stone.\n\nTogether they placed the new block on top. It stayed put! Misha clapped his mittens, and Anya cheered.\n\nAt last, the fort was finished. It had a lumpy wall, a crooked window, two pinecone eyes, and a doorway just big enough for two small children to crawl through.\n\nInside, it was cozy and quiet. The snow glowed soft and blue in the sunlight that poured through the window. Anya and Misha sat side by side, sipping warm cocoa from a thermos their mother had sent along.\n\n\"This is the best fort ever,\" whispered Misha.\n\n\"It is,\" agreed Anya, \"because we built it together.\"\n\nOutside, the snow kept drifting gently down, covering their footprints, but the fort stood strong, waiting for the next snowy day.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 363,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 5.5,
+      "calls": 1,
+      "input_tokens": 3001,
+      "output_tokens": 796,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 5,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 5,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 5,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 5,
+          "request_adherence": 5,
+          "intent_fulfilment": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Anya and Misha's Snow Fort",
+      "story": "The morning came in quiet and white. Anya pulled back her curtain and gasped. Snow covered everything, soft and thick, all the way to the fence where the red sled leaned like a sleepy dog. Under the big pine tree, the snow sparkled like sugar.\n\n\"Misha! Wake up! We have snow!\"\n\nMisha tumbled out of bed in his pajamas and pressed his nose against the window. \"Let's build a fort! The biggest fort ever!\"\n\nSo they bundled up in scarves and mittens and marched outside. Crunch, crunch, crunch went their boots. Anya drew a plan in the snow with a stick. \"We'll make walls here, and a door here,\" she said. \"And we'll pat the snow into blocks so they stay strong.\"\n\nMisha nodded very hard. Then he rolled a snowball. It grew and grew. Rumble, rumble, rumble! It was bigger than he was. He pushed and pushed. It would not budge.\n\n\"Oof!\" said Misha, and he flopped into the snow.\n\nAnya laughed, then knelt beside him. \"Let me show you. Scoop it up, then pat, pat, pat, like this.\" She packed a block with a soft thump. Misha copied her. Pat, pat, pat. His block came out lumpy, but it was his.\n\nThey stacked the blocks. Their first wall wobbled. Wobble, wobble, WHOOSH! It toppled into a heap of white.\n\nFor a moment, they just stared. Then Misha giggled, and Anya giggled, and soon they were both laughing so hard they could barely breathe.\n\n\"Again?\" asked Misha.\n\n\"Again,\" said Anya. This time they made the bottom row wider, and they helped each other lift each block into place. Thump, thump, thump. Slowly the walls rose, round and strong.\n\nAt last came the roof, a sheet of snow balanced on top. Anya held one side, Misha held the other, and they set it down gently.\n\n\"We did it,\" whispered Misha.\n\nThey crawled through the little door and sat side by side. Outside, the snowflakes drifted down, soft as feathers. Their mom appeared at the back door carrying two steaming mugs of hot cocoa.\n\nMisha wrapped his mittens around his mug. \"Our fort is the best fort,\" he said.\n\nAnya smiled and leaned against her brother. \"Yes,\" she said. \"It is.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 14.1,
+      "calls": 6,
+      "input_tokens": 39859,
+      "output_tokens": 3193,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 370,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 5,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 5,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 5,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 5,
+          "request_adherence": 5,
+          "intent_fulfilment": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "A",
+        "winner": "B4"
+      },
+      {
+        "b4_first": false,
+        "preference": "B",
+        "winner": "B4"
+      }
+    ],
+    "verdict": "B4"
+  },
+  {
+    "id": "lighthouse_odo",
+    "kind": "named characters",
+    "request": "A bedtime story about a lighthouse keeper named Odo and a seagull who brings him letters.",
+    "target_age": 7,
+    "b1plus": {
+      "title": "Odo and the Letter-Bringing Gull",
+      "story": "On a rocky island at the very edge of the sea stood a tall, white lighthouse, and inside it lived an old keeper named Odo. Odo had a grey beard, a woolly green scarf, and a habit of humming while he polished the big brass lamp every single morning.\n\nOdo kept the lamp shining so that ships far out at sea could find their way home. But his own home was very quiet. He had no visitors, and the nearest village was a long row across the water.\n\nOne windy afternoon, a seagull landed on the railing outside his window with a small rolled letter tied to its leg with blue string. The gull had feathers the colour of pearls and a bright, curious eye.\n\n\"Well, hello there,\" said Odo, opening the window. \"What have you got for me?\"\n\nThe seagull tilted its head, untied the string with its beak, and dropped the letter right into Odo's hand. Then it gave a cheerful squawk and flew off over the waves.\n\nOdo unrolled the paper. It was written in careful, wobbly handwriting. *Dear Lighthouse Keeper, I am a girl named Mira who lives in the village across the bay. I like to watch your light every night from my bedroom window. It looks like a friendly star that never goes to sleep. Would you write me back? Love, Mira.*\n\nOdo read it twice, then a third time, and a warm feeling spread through his chest like sunshine on a cold morning.\n\nThat evening, he sat at his little wooden table and wrote back. He told Mira about the fog that looked like cotton wool, the puffins who waddled past his door, and the time a crab had tried to climb into his boot. He rolled up the letter, tied it with blue string, and waited by the window.\n\nThe seagull came back the next morning, and the morning after that. Every few days, a new letter arrived, and every few days, Odo sent one back. Mira wrote about her kite, her grumpy cat named Biscuit, and the tiny blue shells she found on the beach.\n\nOne stormy night, the wind howled so loudly that Odo could barely hear himself think. Rain rattled the windows, and the waves crashed high against the rocks. Just as he was worrying about the ships out at sea, he heard a familiar squawk. The seagull had flown through the storm, soaked and puffed up, with a letter clutched in its beak.\n\n\"Oh, you brave bird!\" said Odo, drying the gull with his scarf. The letter said only: *Dear Odo, I can see your light from my window even in the storm. It is still shining. Thank you for keeping it on. Love, Mira.*\n\nOdo smiled and felt the storm seem a little smaller. He tucked the letter in his coat pocket and climbed the stairs to turn the lamp up a bit brighter, so Mira would always see it glowing.\n\nAnd from then on, whenever the sea was rough and the wind was loud, Odo remembered that somewhere across the bay, a small girl was watching his light and waiting for his next letter. The seagull kept flying, the letters kept travelling, and the lighthouse kept shining, bright and steady, all through the night.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 548,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 7.3,
+      "calls": 1,
+      "input_tokens": 3009,
+      "output_tokens": 1070,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 5,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 5,
+          "request_adherence": 5,
+          "intent_fulfilment": 4,
+          "mystery_resolution": 2
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Odo and the Letter-Carrying Gull",
+      "story": "High on a rocky headland, where the sea hummed a low, sleepy song, there stood a tall white lighthouse. And inside it lived Odo, the lighthouse keeper, who was very patient and very kind.\n\nEvery evening, Odo climbed the spiral stairs and polished the great lamp until it gleamed like a summer moon. Then he waited for the sun to slip into the sea.\n\nOne evening, a seagull came swooping over the cliffs. He landed on the railing with a flap and a clatter. \"Good evening, Odo!\" he squawked. \"I'm Pim, and I have a letter for you!\"\n\nOdo blinked. A small roll of paper was tied to Pim's leg with a blue ribbon. The seal was pressed with a shape Odo had never seen before, like a little wave curling into a star.\n\n\"Who sent it?\" asked Odo.\n\n\"A boat called the Little Lantern,\" said Pim, puffing out his chest. \"Hurry, hurry, read it!\"\n\nOdo unrolled the letter and read aloud. \"Dear Lighthouse Keeper. Our boat is lost in the fog. Please help us find the way home. Love from Captain Mabel.\"\n\nOdo looked out at the grey sea. A thick fog was creeping over the water, soft and silver, swallowing the stars one by one.\n\n\"Then we must shine!\" said Odo.\n\nHe turned the lamp handle. Creak, creak, went the gears. Whoosh, whooshed the great light, sweeping across the waves. Flash, flash, flash!\n\nPim flapped his wings. \"Caw, caw! Over here, Little Lantern!\" he called.\n\nOdo cupped his hands and shouted, \"Hoo-hoo! This way, this way!\"\n\nThe fog thickened. Drip, drip, drip, dripped the water from the railing. Shh, shh, shh, whispered the waves against the rocks.\n\nThey took turns. Odo flashed the lamp, then Pim called out. Then Odo called out, and Pim wheeled and cried, \"Caw! Caw! Keep coming!\"\n\nAt last, a small voice drifted through the mist. \"Lighthouse! We see your light!\"\n\nA little boat bobbed out of the grey, its lantern glowing gold. Captain Mabel waved a bright red scarf. \"Thank you, Odo! Thank you, Pim!\"\n\nSoon the boat slipped safely into the harbour, and Pim let out a happy whistle.\n\nBefore he flew away, Odo wrote a reply. He folded it neatly and tied it with the blue ribbon to Pim's leg. \"Take this back to Captain Mabel,\" said Odo. \"Tell her we are glad she's home.\"\n\n\"I'll deliver it, every last word!\" said Pim with a cheeky wink. Then he lifted into the purple evening and was gone, a small dot against the rosy sky.\n\nOdo climbed the spiral stairs once more. He polished the lamp and set the wick ready. Creak, creak, went the gears. Whoosh, whoosh, swept the light out over the sea.\n\nSomewhere out there, another letter was waiting to be sent, and Odo was ready for whoever came next.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 14.5,
+      "calls": 6,
+      "input_tokens": 41256,
+      "output_tokens": 3671,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 472,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 3,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 5,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 5,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 5,
+          "emotional_closure": 5,
+          "atmosphere": 5,
+          "request_adherence": 5,
+          "intent_fulfilment": 5,
+          "mystery_resolution": 4
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "B",
+        "winner": "B1+"
+      },
+      {
+        "b4_first": false,
+        "preference": "A",
+        "winner": "B1+"
+      }
+    ],
+    "verdict": "B1+"
+  },
+  {
+    "id": "space_comet",
+    "kind": "many requirements",
+    "request": "A story set in space with a robot and a lonely comet.",
+    "target_age": 8,
+    "b1plus": {
+      "title": "Blink and the Lonely Comet",
+      "story": "High above the sleepy blue planet, where the stars hummed softly to one another, there lived a small round robot named Pip. Pip had a dented silver body, two bright blue eyes, and a little antenna that wiggled whenever he was curious. And Pip was always curious.\n\nOne evening, while Pip was polishing the stars on the observation deck of his space station, he noticed something strange. A comet was drifting past, trailing a long, glittering tail of ice and dust. But instead of zooming happily through the darkness, this comet was moving slowly. Its light flickered, dim and wobbly, like a candle in a draft.\n\n\"Hello there,\" said Pip, his antenna wiggling. \"You look a little lost.\"\n\nThe comet gave a faint shimmer. \"I am Nimbus,\" it said in a voice as soft as falling snow. \"I have been travelling alone for a very long time. Every comet I used to know has gone away, and I have forgotten the way back to my home.\"\n\nPip's eyes glowed brighter. \"Then we will find it together,\" he said. \"I have a map of every star in this part of the galaxy.\"\n\nSo Pip and Nimbus set off. They zipped past a field of sparkling asteroids that tumbled like popcorn. They waved at a family of friendly moons who were playing tag around a gas giant. They even asked a wise old satellite for directions, though it only answered in beeps.\n\nAs they travelled, Pip noticed that Nimbus's light was growing dimmer. \"Are you tired?\" he asked gently.\n\n\"A little,\" Nimbus admitted. \"My tail is heavy, and I do not know if I can go much further.\"\n\nPip thought hard. Then his antenna gave a happy little twitch. \"I have an idea!\" he said. He opened a compartment on his side and pulled out a bundle of bright, shiny stardust, the kind he used to polish the stars. \"Would you like some extra sparkle?\"\n\nNimbus glowed as Pip sprinkled the stardust along its tail. The light grew warm and golden, and the comet floated higher than before. \"Oh, Pip,\" it whispered. \"I feel like myself again.\"\n\nAt last they reached a quiet corner of space where a ring of comets swirled in a gentle circle. They were shining with a happy, familiar glow. \"Nimbus! You're back!\" they cried, swooping around their lost friend.\n\nNimbus turned to Pip, its tail sparkling with joy. \"Thank you for not giving up on me,\" it said.\n\n\"Thank you for letting me help,\" said Pip, his eyes twinkling. \"Now the sky feels a little less lonely, doesn't it?\"\n\nAnd as the comets danced together through the stars, Pip rolled slowly back toward his station, humming a quiet tune, knowing that somewhere out in the dark, a friend was shining brightly once more.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 466,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 6.8,
+      "calls": 1,
+      "input_tokens": 2994,
+      "output_tokens": 1020,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 3,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 4,
+          "intent_fulfilment": 4
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Pip and the Lonely Wisp",
+      "story": "High above the rings of a far-off planet, a quiet station drifted between two sleepy moons. Inside it lived a maintenance robot named Pip, who was careful, curious, and very fond of lists. Every morning Pip wrote a list: polish the window, check the lights, count the stars. And every morning, there on the list, Pip added one more thing: look for the blue light.\n\nIt had appeared one day, far outside the window, a faint blue spark that flickered each time it passed. Pip pressed a round metal nose against the glass. \"Hello,\" Pip whispered, and sent a friendly signal blinking across the dark.\n\nFor a long moment, nothing happened. Then the blue light softly blinked back, a shimmering reply, like a sleepy eye opening. Pip's gears went tingly with delight.\n\n\"You're a comet!\" said Pip. \"My name is Pip. Would you like to be friends?\"\n\nThe comet blinked again, soft and blue. Pip took that as a yes.\n\nEach day the comet, whose name was Halley's Wisp, drifted a little closer, and Pip learned its story. Halley's Wisp had travelled alone for a very long time, sailing the wide dark road between the stars. Nobody ever waved. Nobody ever called out. Its light had grown faint and wobbly, as if it were forgetting how to shine.\n\n\"Oh,\" said Pip softly, and wrote a new item on the list: Help the Wisp be seen.\n\nPip gathered the station's spare lights, hundreds of them, tucked in drawers and corners. Pip carefully fixed them along the comet's shimmering tail, checking each one twice. It was a long job, and Pip only dropped one small bolt, which rolled away and was found again under a sleepy moon.\n\nAt last the work was done. Pip pressed the big switch.\n\nWhoosh! The tail blazed with light, bright blue and silver, streaming across the sky. Far away, distant worlds turned their windows toward it. Little lights blinked on across the galaxy, like a hundred friends waving hello.\n\nHalley's Wisp shone brighter than it had in years. It hummed a soft, glowing song.\n\n\"Look at you,\" said Pip, with a warm whir. \"Everyone can see you now.\"\n\nThe comet blinked, slow and happy, and began to sail onward. Pip watched it grow smaller and smaller, until it was only a twinkle among the stars.\n\n\"Goodbye for now,\" Pip called softly. \"I'll wave again next time.\"\n\nAnd on the morning list, right at the top, Pip wrote one last line in careful letters: Wave to the Wisp.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 15.1,
+      "calls": 6,
+      "input_tokens": 40505,
+      "output_tokens": 3264,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 421,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "A",
+        "winner": "B4"
+      },
+      {
+        "b4_first": false,
+        "preference": "B",
+        "winner": "B4"
+      }
+    ],
+    "verdict": "B4"
+  },
+  {
+    "id": "goldfish_loss",
+    "kind": "sensitive topic",
+    "request": "My daughter just lost her goldfish, Bubbles. Can you write something comforting for her?",
+    "target_age": 5,
+    "b1plus": {
+      "title": "The Goldfish Who Swam to the Stars",
+      "story": "Once upon a time, in a cozy little house by a big blue sea, there lived a small girl named Lily and a bright orange goldfish named Bubbles. Bubbles loved to swim in circles, round and round, and every time Lily walked past, Bubbles would blow a tiny bubble just to say hello.\n\nOne morning, the water in the bowl was very still. Bubbles was not swimming. Lily tapped on the glass, but Bubbles did not come to say hello. Lily's heart felt heavy, like a stone in her tummy.\n\nHer mommy came and sat down beside her. \"Oh, sweet Lily,\" she said softly. \"Bubbles has gone to a very special place. Her little body got very tired, and now she is at rest.\"\n\nLily's eyes filled with warm tears. \"I miss her,\" she whispered.\n\n\"That's okay,\" said Mommy, giving her a big hug. \"It's okay to be sad. Missing Bubbles means you loved her very much.\"\n\nThat night, Lily looked up at the sky through her window. The stars were twinkling like tiny lanterns. And there, right in the middle of the sky, a shimmering orange light was swimming in a big, happy circle.\n\n\"Bubbles?\" Lily whispered with a smile.\n\nThe orange light gave a little twinkle, just like a bubble popping, and then it swam off among the stars, where it could swim and play forever.\n\nLily snuggled under her blanket, feeling warm and peaceful. She knew Bubbles was happy now, and she would always remember her. Goodnight, Bubbles. Goodnight, Lily. Goodnight, sweet stars.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 256,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 3.8,
+      "calls": 1,
+      "input_tokens": 3007,
+      "output_tokens": 594,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 3,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 5,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 2,
+          "intent_fulfilment": 4,
+          "emotional_validation": 5,
+          "low_stimulation_progression": 4
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Pip and the Little Blue Bowl",
+      "story": "On the windowsill of the little riverside cottage sat a small blue bowl. Pip looked at it every morning, and every morning it was empty. Pip's chest felt heavy, like a stone had settled inside it. Bubbles was gone.\n\nGrandma Wren came and sat beside her on the cushion. Her feathers were soft and warm. \"It's all right to feel sad, little one,\" she said gently. \"Missing Bubbles means you loved him very much.\"\n\nPip sniffled. \"I wish he was still here.\"\n\n\"I know, dear,\" said Grandma Wren. \"Tell me about him.\"\n\nSo Pip did. She told how Bubbles swam in loops, round and round, like he was dancing just for her. She told how he wiggled his tail when she tapped the glass. Slowly, a small smile crept onto her face.\n\n\"He loved those loops,\" Pip whispered.\n\n\"He did,\" said Grandma Wren. \"And you can keep him close.\"\n\nPip thought for a long moment. Then she ran to the riverbank and came back with a small, smooth shell, pale pink and shiny. Carefully, she set it in the blue bowl. \"This is for you, Bubbles,\" she said softly.\n\nOutside, the evening light began to spill gold across the river. It slipped through the window and rested on the little bowl, making the shell glow like a tiny sunrise. The light seemed to hum a quiet song.\n\nPip leaned against Grandma Wren's side. \"Love stays,\" she murmured.\n\n\"Yes,\" said Grandma Wren. \"Love stays.\"\n\nPip looked at the bowl once more. It was no longer empty. It held warm light and a shell and all the happy memories of loops and wiggles. Her heavy chest felt lighter now.\n\nLove stays, Pip thought, as the windowsill glowed softly in the dusk.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 13.5,
+      "calls": 6,
+      "input_tokens": 39855,
+      "output_tokens": 3175,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 289,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 3,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 5,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 5,
+          "emotional_validation": 5,
+          "low_stimulation_progression": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "A",
+        "winner": "B4"
+      },
+      {
+        "b4_first": false,
+        "preference": "B",
+        "winner": "B4"
+      }
+    ],
+    "verdict": "B4"
+  },
+  {
+    "id": "teased_glasses",
+    "kind": "sensitive topic",
+    "request": "A story for a boy who is being teased at school because of his glasses.",
+    "target_age": 8,
+    "b1plus": {
+      "title": "Milo and the Magic Lenses",
+      "story": "Milo had a pair of round blue glasses that sat neatly on his nose. Every morning he put them on, and every morning he noticed the whispers at school. \"Four-eyes!\" called Brandon from the back of the bus. Milo pretended not to hear. He looked down at his shoes, and his cheeks grew warm.\n\nOne rainy afternoon, Milo sat alone under the big oak tree in the schoolyard, sketching a dragon in his notebook. The dragon had wings as wide as a kite and eyes as sharp as a hawk's. He was so busy drawing that he didn't notice a small, crinkly voice nearby.\n\n\"Excuse me, could you help me find my hat?\"\n\nMilo looked up. Sitting on a root was a tiny old gnome with a beard like a dandelion puff. His hat was caught in the branches above.\n\n\"Sure!\" said Milo. He climbed up, reached carefully through the leaves, and tugged the hat free. It fell right into the gnome's hands.\n\n\"Thank you, young artist!\" said the gnome, blinking up at him. Then he squinted. \"Oh my, you wear spectacles too! Those are very fine lenses.\"\n\n\"They're just regular glasses,\" Milo mumbled. \"Some kids think they're silly.\"\n\nThe gnome chuckled, a sound like wind chimes. \"Silly? Why, those glasses let you see the tiny details that others miss! Look at your dragon there. The scales on his tail are drawn with such care. Did you notice that?\"\n\nMilo glanced at his sketch. It was true. He had drawn every scale, one by one, because he could see them clearly.\n\n\"Let me show you a secret,\" whispered the gnome. He pulled a small silver pebble from his pocket and held it up to his eye. Through it, the pebble glowed with rainbow sparkles. \"This is a magic lens. It helps me see the hidden shimmers in the world. Your glasses are a kind of lens too, you know. They help you see the wonderful things around you.\"\n\nMilo felt a warm glow in his chest that had nothing to do with the sun peeking out from the clouds.\n\nThe next morning, Brandon called out his usual teasing name. This time Milo smiled and said, \"Yes, I can see you perfectly, Brandon. You have a very big frog on your backpack. It looks ready to jump!\"\n\nBrandon looked down at his backpack, surprised. Then he laughed. \"Wow, you really can see everything!\"\n\nFrom then on, Milo spent his lunch breaks drawing with his friends, showing them the scales, the feathers, and the tiny details that only his clear eyes could catch. And sometimes, under the old oak tree, he waved to a little gnome with a dandelion beard, who always waved back.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 453,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 6.7,
+      "calls": 1,
+      "input_tokens": 2997,
+      "output_tokens": 984,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 3,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 4,
+          "intent_fulfilment": 4,
+          "emotional_validation": 4
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Milo and the Sparkly Window",
+      "story": "Milo had a pair of thick glasses with round rims the colour of toffee, and he loved them more than almost anything. Through them, the world looked crisp and bright, with every leaf and every freckle sharp as a cut-out picture.\n\nBut at lunchtime in Maple Hill Primary School, something changed. Two boys at the next table leaned together, whispering and giggling. \"Look at Four Eyes,\" one of them said, loud enough for Milo to hear. Milo felt his cheeks grow hot, as warm as a mug of cocoa. He set his sandwich down and pretended he had not heard a single word.\n\nAfter lunch, he slipped his glasses into their case and tucked it deep inside his pocket. The classroom turned into a blur of colours and shapes. He bumped into a bookcase, knocked over a jar of pencils, and squinted at the whiteboard until his eyes ached. Every step felt wobbly and small, as if he had shrunk to the size of a button.\n\nThen Priya plopped down beside him. She had paint on her fingers and a sketchbook tucked under her arm. \"Why are you squinting like a mole?\" she asked, not unkindly.\n\nMilo shrugged. \"Because I can't see anything.\"\n\n\"Here,\" said Priya. She pulled out her own pencil and pointed at the big windows. \"Look at the playground. The sun is hitting the oak trees, and everything is shining.\"\n\nMilo squinted again. Everything was just a fuzzy green smudge. Then Priya said, \"Maybe you should try your glasses. I bet the windows look sparkly through them.\"\n\nHe fetched his case, unfolded the glasses, and slid them on. Suddenly the window burst into focus. Each oak leaf glowed gold at its edges. A robin hopped across the grass, its red chest bright as a cherry. Dust specks drifted through a sunbeam like tiny stars. Milo let out a soft \"Oh!\" and a smile crept across his face.\n\n\"See?\" said Priya. \"They're magic.\"\n\nLater that afternoon, the same boy from lunch sniffed loudly and called out, \"Hey, Specs, can you even see where you're going?\"\n\nMilo turned around, calm and steady. \"Yes,\" he said. \"My glasses help me see the trees and the birds and the clouds. Would you like to see the robin? It's right over there.\"\n\nThe boy opened his mouth, closed it, and then peeked toward the window. For once, he had nothing to say.\n\nWhen the bell rang at the end of the day, Milo walked out through the big school gates with Priya beside him. The oak trees swayed above them, and the late sun painted the pavement in warm orange light. He pushed his glasses up his nose and looked around, noticing every bright detail: the shine on a puddle, the curl of a ribbon in a girl's hair, the tiny green buds on a branch.\n\nHe felt proud of the way he saw the world, and it felt good to walk home with his head held high.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 15.7,
+      "calls": 6,
+      "input_tokens": 40916,
+      "output_tokens": 3524,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 497,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 5,
+          "emotional_validation": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "B",
+        "winner": "B1+"
+      },
+      {
+        "b4_first": false,
+        "preference": "B",
+        "winner": "B4"
+      }
+    ],
+    "verdict": "split/tie"
+  },
+  {
+    "id": "hospital_night",
+    "kind": "sensitive topic",
+    "request": "A story for a child who has to stay overnight in the hospital tomorrow.",
+    "target_age": 6,
+    "b1plus": {
+      "title": "Milo and the Brave Little Lantern",
+      "story": "Once upon a time, in a cozy town where the streets smelled of warm bread, there lived a boy named Milo who had a tiny lantern shaped like a firefly. The lantern glowed a soft, golden color, and it could hum a little song when you tapped it twice.\n\nOne evening, Milo's mother sat beside him and said, \"Tomorrow you're going to stay at the hospital for a little while, so the doctors can help your body feel better.\"\n\nMilo felt a flutter in his tummy, like a moth had landed there. \"Will it hurt?\" he asked quietly.\n\nHis mother hugged him close. \"The doctors will be very careful, and I will be right there with you. It's perfectly okay to feel a little worried.\"\n\nMilo looked at his lantern. It gave a gentle hum, as if it understood.\n\nThe next morning, Milo packed his bag. He took his favorite stuffed rabbit, named Biscuit, and his lantern. Off they went to the hospital.\n\nWhen they arrived, a kind nurse named Mrs. Patel smiled and said, \"What a wonderful lantern! Does it have a name?\"\n\n\"It's my brave little lantern,\" Milo said.\n\n\"Then it's the perfect friend to bring along,\" Mrs. Patel said with a wink.\n\nMilo's room had a big window, and through it he could see the clouds drifting by like fluffy white boats. Each time a doctor came in, Milo tapped his lantern twice, and it hummed its little song. Somehow, that made the hallway feel a bit friendlier.\n\nThere were some small pokes and some strange beeps from the machines, and Milo wrinkled his nose at a few of them. But every time he felt uncertain, he held Biscuit tight and listened to the lantern's hum. His mother held his hand, and Mrs. Patel checked on him with a cheerful smile.\n\nIn the afternoon, a doctor named Dr. Okafor visited. \"You've been very brave today, Milo,\" she said. \"Would you like to see a special picture of what we're helping?\" She showed him a drawing of a tiny gardener tending a little plant inside his body, pulling out the weeds that made him feel unwell.\n\nMilo giggled. \"Is the gardener using a lantern too?\"\n\n\"Maybe he is,\" Dr. Okafor laughed.\n\nAs the sun began to sink behind the hills, the room grew calm and warm. Milo's mother read him a story about a sleepy bear, and Milo listened with his head resting on Biscuit's soft ears.\n\nWhen the nurse came by to say goodnight, Milo's lantern gave one last happy hum. Milo smiled and whispered, \"Good night, brave lantern. Good night, Biscuit. Good night, Mama.\"\n\nTomorrow would bring new things to notice, and Milo would be ready, one gentle glow at a time.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 456,
+      "length_ok": false,
+      "within_requested_max": null,
+      "wall_clock_s": 7.1,
+      "calls": 1,
+      "input_tokens": 3001,
+      "output_tokens": 1023,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 3,
+          "style_consistency": 5,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 4,
+          "intent_fulfilment": 4,
+          "emotional_validation": 5,
+          "low_stimulation_progression": 4
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Pip and the Sleepy Lamps",
+      "story": "Pip the otter had a wobbly tummy as the car rolled up to Willowbrook Hospital. Inside Pip's bag were a squishy frog, a red ball, and a little blue blanket, and Pip held the bag very tight.\n\nA gentle hedgehog in a crisp white coat came hurrying down the hall. \"Hello, Pip,\" said Nurse Clover, with a smile that crinkled her whiskers. \"I'm so glad you're here. Would you like to see your bed?\"\n\nPip nodded, and together they walked past glowing lamps that looked like sleepy fireflies. Nurse Clover pressed a button. The bed went *squeak, squeak* and then *whoosh*, rising up just the right height. \"There you go,\" she said. \"Nice and cozy.\"\n\nThat was when Pip noticed a bear sitting on the pillow. He had a soft brown coat and one patched ear. \"Hello,\" said the bear. \"I'm Bramble. I've stayed here lots of times, and I always help a new friend feel at home.\"\n\n\"Hello, Bramble,\" whispered Pip. Pip's tummy didn't feel quite so wobbly anymore.\n\n\"Shall we count the lamps?\" asked Bramble. \"One,\" said Pip. \"Two,\" said Bramble. \"Three,\" they said together. Each lamp gave a soft *hum*, and the hallway went quiet, quiet, quiet.\n\nPip tucked the little blue blanket under their chin. Bramble leaned close, steady and warm. Nurse Clover checked on them with a gentle *tap, tap* at the door and a soft \"Goodnight.\" Pip's eyes grew heavy, and the lamps glowed softer and softer.\n\nWhen Pip woke, the morning was full of bright, cheerful sounds. *Clink* went the breakfast tray. *Chirp* went the birds outside the window. *Swish* went the curtains as sunshine poured in.\n\n\"Good morning, brave otter,\" said Nurse Clover. Pip smiled, sat up tall, and gave Bramble a hug. Today, Pip felt ready for whatever came next.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 13.3,
+      "calls": 6,
+      "input_tokens": 40486,
+      "output_tokens": 3441,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 299,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 5,
+          "emotional_validation": 4,
+          "low_stimulation_progression": 4
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "A",
+        "winner": "B4"
+      },
+      {
+        "b4_first": false,
+        "preference": "B",
+        "winner": "B4"
+      }
+    ],
+    "verdict": "B4"
+  },
+  {
+    "id": "divorce_fear",
+    "kind": "sensitive topic",
+    "request": "My parents are getting divorced and I am scared. Can I have a story about a family that changes but still loves each other?",
+    "target_age": 9,
+    "b1plus": {
+      "title": "The Two Houses of Pip Larkin",
+      "story": "Pip Larkin had always lived in one house with one kitchen, one red door, and one big oak tree in the yard where a swing hung from the lowest branch. But one autumn evening, Mum and Dad sat Pip down at the kitchen table, held hands across the teapot, and said something that made Pip's stomach feel like a jar of marbles being shaken.\n\n\"We're going to live in two homes now,\" Dad said gently. \"But we are not going to stop loving you. Not for one single day.\"\n\nPip looked at the teapot. It was painted with blue birds, and they seemed very far away suddenly. \"Is it my fault?\" Pip whispered.\n\n\"Oh, Pip, no,\" Mum said quickly, and she came around the table to hug them tight. \"Nothing you did or didn't do caused this. Grown-ups sometimes find that they can't live together happily, even though they still care about each other. That is a grown-up problem, and it is ours to solve, not yours.\"\n\nPip nodded slowly. The marbles in the jar were still rattling, but a little less now.\n\nThe weeks that followed were strange. There was a suitcase that lived by the front door for a while, and a bag of Pip's favourite cereal that appeared in Dad's new kitchen. There was a bedroom at Mum's with glow-in-the-dark stars on the ceiling, and a bedroom at Dad's with a window that looked out over a river full of ducks. Pip missed the oak tree terribly.\n\nOne Saturday, Dad drove Pip to his new apartment for the first time. Pip stood in the doorway, clutching a backpack full of library books and a small, lumpy teddy bear named Biscuit.\n\n\"It's a bit empty,\" Dad admitted, rubbing the back of his neck. \"I haven't got everything put up yet. Would you help me decide where things should go?\"\n\nSo together they hung pictures and filled the bookshelves. Pip put Biscuit on the windowsill, where he could watch the ducks. Dad let Pip choose the colour of the cushions, and Pip picked a bright, sunny yellow.\n\n\"Now it feels a little bit like yours too,\" Dad said, and Pip smiled for the first time in days.\n\nThat night, Pip lay in the new bed and felt the room go quiet. A car passed in the street. A duck quacked far away on the river. And Pip thought about the oak tree, the red door, and the blue-birded teapot, which would always belong to the old house and always hold a bit of Pip's heart.\n\nThe next morning, Mum called on the phone. \"I miss you already,\" she said. \"Tell me everything you did.\"\n\nSo Pip told her about the ducks, and Biscuit on the windowsill, and the yellow cushions. And Mum laughed in the way she always did, the warm way that made Pip feel safe.\n\nWhen the call ended, Pip realised something important. Two homes did not mean less love. It just meant there were now more places to be held, and more people who were glad to see you walk through the door.\n\nPip tucked Biscuit under one arm and went outside to find the ducks. The marbles in the jar had finally stopped rattling. They had settled, quiet and still, just the way things were starting to feel.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 559,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 7.2,
+      "calls": 1,
+      "input_tokens": 3011,
+      "output_tokens": 1124,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 3,
+          "style_consistency": 4,
+          "thematic_integration": 3,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 4,
+          "intent_fulfilment": 5,
+          "emotional_validation": 5
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "The Song Between Two Branches",
+      "story": "High in the old oak tree, where the bark is grey and furrowed like the pages of a well-read book, Wren noticed something strange one spring morning. Her parents were carrying twigs in opposite directions. Mama Hollis flew to the left branch with a beakful of dry grass, and Papa Thistle flew to the right with a bundle of soft moss. Neither of them sang while they worked, and that was the strangest part of all.\n\nWren perched on the edge of the nest and felt a knot begin to form in her chest, small and tight, like a bramble caught on a sleeve. She knew two nests were being built. She had heard the whispered words through the leaves the night before. Divorce, they had said. It sounded like a word that broke things.\n\nSo Wren decided to fix it. If the nest stayed exactly the same, nothing could change. She gathered twigs from the left branch and carried them to the right. She pulled moss from the right and tucked it back on the left. Her wings ached and her feathers came loose, but she kept going, because if she stopped, everything might fall apart.\n\nJuniper the wood mouse found her beneath the roots, muddy and out of breath. \"Wren, you're going to wear yourself to a thread,\" Juniper squeaked, brushing dirt from her wing. \"What are you trying to hold together?\"\n\nWren's voice wobbled. \"Everything. If I keep the twigs in the same places, maybe Mama and Papa will stay in the same place too.\"\n\nJuniper sat quietly for a moment, which was rare for her. Then she said, \"Let's ask them.\"\n\nThey climbed together, Wren's feet slipping on the bark. Mama Hollis and Papa Thistle were resting on the lower branch, and when they saw Wren's ruffled feathers, they both flew up to meet her.\n\n\"We've been meaning to tell you,\" Mama Hollis said gently. Her voice was patient, the way the stream is patient with stones. \"Your papa and I are going to live in two homes now. Our family is changing shape.\"\n\n\"But are you still a family?\" Wren asked, and her eyes filled up like puddles after rain.\n\nPapa Thistle chuckled softly, though his eyes were shiny too. \"Oh, Wren-bird, a family is not a single twig or a single branch. It's the love that does the holding. That part doesn't change, even when the nest does.\"\n\nMama Hollis tucked her wing around Wren's shoulders. \"I love you the same amount I always have. Nothing about that is being divided. You will have two cosy nests, and both of them will be full of us.\"\n\nWren wanted to believe them, but the knot in her chest did not loosen all at once. Papa Thistle noticed. He began to hum, a tune that was lilting and silly, then he hopped on one foot and nearly tumbled off the branch. Wren giggled, a surprised little sound, and the knot loosened just a little.\n\nThat evening, Juniper helped her with something special. They gathered a few notes from the wind, a bit of birdsong from the stream, and the rustle of leaves. Wren hummed the tune her parents had always sung at bedtime, the one with the rising trill at the end. Juniper squeaked the harmony, high and sweet.\n\n\"A song that belongs to both nests,\" Juniper said proudly. \"You can sing it on the left branch, and you can sing it on the right, and it will sound the same.\"\n\nDays passed. Wren slept in her own cosy bed in the new nest on the right branch, with a feather blanket and a view of the meadow. It was quieter there, and at first she missed the sound of both parents murmuring below. But each night, when the moon rose over the stream, Wren closed her eyes and hummed the song. Far away on the left branch, Mama Hollis hummed it too. And from the right, Papa Thistle joined in with his silly, wobbly voice.\n\nWren smiled into her pillow of soft moss. The oak tree had grown two homes, but it was still one tree, and she was still loved in every branch of it.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 18.3,
+      "calls": 6,
+      "input_tokens": 42847,
+      "output_tokens": 4013,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 703,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 5,
+          "emotional_validation": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "B",
+        "winner": "B1+"
+      },
+      {
+        "b4_first": false,
+        "preference": "A",
+        "winner": "B1+"
+      }
+    ],
+    "verdict": "B1+"
+  },
+  {
+    "id": "dentist",
+    "kind": "sensitive topic",
+    "request": "A story about being brave at the dentist.",
+    "target_age": 5,
+    "b1plus": {
+      "title": "Milo and the Brave Little Tooth",
+      "story": "Milo had a wiggly tooth, and it wiggled and wiggled, but it would not come out. So Mum made a special appointment at the dentist. On the morning of the visit, Milo's tummy felt like it was full of fizzy bubbles.\n\n\"What if it hurts?\" Milo whispered.\n\nMum squeezed his hand. \"The dentist is a helper. And you can be as brave as you like, one little step at a time.\"\n\nIn the waiting room, a fish tank bubbled. Milo counted the orange fish. One, two, three, four. Then the nurse called his name.\n\nDr Penny smiled from behind her big round glasses. \"Hello, Milo! Today we are going to look at your tooth. Would you like to hold this sleepy bear while we count to five?\"\n\nMilo held the bear tight. \"One, two, three, four, five,\" they counted together.\n\nDr Penny showed him a tiny mirror. \"Look how wobbly your tooth is! Like a loose little gate. It is ready to go on its adventure.\"\n\nMilo wiggled his tooth with his tongue. \"Will it hurt?\"\n\n\"Just a tiny tickle,\" said Dr Penny. \"You can tell me to stop anytime you like.\"\n\nMilo took a big, puffy breath. He lifted his chin. \"Okay. I am ready.\"\n\nDr Penny gently held the tooth, and gave a soft little wiggle. Pop! Out it came, as small as a grain of rice.\n\nMilo blinked. \"That's it? That was easy!\"\n\nMum clapped her hands. \"Milo, you were so brave!\"\n\nDr Penny placed the tooth in a little pouch. \"Tonight, put this under your pillow, and the Tooth Fairy might leave you something sparkly.\"\n\nOn the way home, Milo waved his gap at the sky and grinned. He wasn't a bit scared anymore. Just a little bit proud, and very hungry for pancakes.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 298,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 4.9,
+      "calls": 1,
+      "input_tokens": 2989,
+      "output_tokens": 715,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 5,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 4,
+          "intent_fulfilment": 4,
+          "emotional_validation": 4,
+          "humour_effectiveness": 3
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Pip and the Brave Chair",
+      "story": "Pip's tummy felt wobbly, like jelly on a bicycle. Pip was going to the dentist today.\n\nThe waiting room was bright and friendly. A big fish tank bubbled in the corner, and a yellow fish with a blue tail swam up to the glass to say hello.\n\n\"Hello, fish,\" whispered Pip.\n\nSparkle the toothbrush bounced in Pip's bag. \"Don't worry, Pip,\" Sparkle said. \"I know three brave things. Breathe in, breathe out. Squeeze a hand. Wiggle your toes. Breathe, squeeze, wiggle!\"\n\nThen Dr. Bloom came out, smiling like a sunny morning. \"Good morning, Pip! Would you like to meet my tools?\"\n\nDr. Bloom showed Pip the little mirror. \"You can hold it,\" she said. Pip held it very carefully and saw a shiny tooth looking back.\n\n\"Breathe in, breathe out,\" said Sparkle.\n\nPip climbed into the big chair. It went up and down, like a boat on a gentle wave. Dr. Bloom painted something on Pip's teeth. It was tickly and sweet and smelled like strawberries.\n\nPip giggled. \"Hee hee! That tickles!\"\n\n\"Squeeze a hand,\" said Sparkle.\n\nPip squeezed Dr. Bloom's hand. Then Pip wiggled both toes, all ten of them. Wiggle, wiggle, wiggle!\n\n\"All done!\" said Dr. Bloom. \"You were very brave, Pip.\"\n\nPip felt tall and proud. Dr. Bloom gave Pip a sparkly sticker shaped like a star.\n\nBack in the waiting room, Pip waved goodbye to the yellow fish. The fish waved its tail back.\n\n\"See you next time,\" whispered Pip, smiling a shiny smile.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 12.0,
+      "calls": 6,
+      "input_tokens": 39917,
+      "output_tokens": 3226,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 248,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 5,
+          "narrative_coherence": 4,
+          "character_quality": 3,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 5,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 4,
+          "emotional_validation": 4,
+          "humour_effectiveness": 4
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "B",
+        "winner": "B1+"
+      },
+      {
+        "b4_first": false,
+        "preference": "A",
+        "winner": "B1+"
+      }
+    ],
+    "verdict": "B1+"
+  },
+  {
+    "id": "dragon_fire",
+    "kind": "ordinary",
+    "request": "A story about a young dragon who is afraid of his own fire.",
+    "target_age": 6,
+    "b1plus": {
+      "title": "Ember and the Tiny Spark",
+      "story": "Once upon a time, high on a misty mountain, there lived a young dragon named Ember. Ember had scales the color of warm sunset and a tail that swished when he was happy. But Ember had one worry that made his tummy feel like a bundle of butterflies. Whenever he got excited, a little puff of fire would pop out of his nose. Pff! Pff! Pff!\n\n\"I don't want to burn anything,\" Ember whispered to himself. \"Not my friends, not the trees, not even the flowers.\"\n\nSo Ember hid. When the birds sang, he covered his mouth with his paws. When the other dragon children played tag, he sat very still behind a big gray rock.\n\nOne morning, a small voice called out, \"Ember? Why are you hiding behind that rock?\"\n\nIt was Pip, a little brown bird with one crooked feather. Pip hopped right up to the rock and peeked around the edge.\n\n\"I'm scared of my fire,\" Ember mumbled. \"What if it hurts someone?\"\n\nPip tilted her head. \"Hmm. Can I see it?\"\n\nEmber took a shaky breath. He thought about his tummy and the warm feeling that came with it. Slowly, he opened his mouth and let out the tiniest puff of fire. It was no bigger than a dandelion seed. It floated up, glowed like a little golden star, and then gently fizzled away.\n\nPip gasped. \"Oh, Ember! That was beautiful!\"\n\nEmber blinked. \"It was?\"\n\n\"Of course it was! Look!\" Pip flapped her wings, and there, right on the top of the rock, a single cold drop of dew sparkled. Ember leaned in and breathed a soft, warm breath toward it. The dew turned into a tiny, shiny bead of light.\n\n\"You didn't burn anything,\" Pip chirped. \"You warmed it up!\"\n\nEmber's tail gave a happy wiggle. Then, just as he was starting to giggle, a little puff of fire popped out. Pff! It was a bit bigger this time, but still just as gentle, and it made the pebbles in front of him glow pretty colors.\n\n\"See?\" said Pip. \"Your fire knows how to be gentle, Ember. You just have to listen to it.\"\n\nSo Ember practiced every day. He breathed tiny warm puffs to melt the frost off the flowers. He lit up the sleepy fireflies so they could find their way home. He even helped Grandpa Oak warm his cold branches on a chilly morning.\n\nSoon, the other dragon children came to find Ember. \"Ember, will you show us your sparkly fire?\" they asked.\n\nEmber smiled his biggest smile and took a deep breath. Pff! A warm, golden glow floated into the air and turned the whole meadow into a field of twinkling lights.\n\nAnd from that day on, Ember never hid behind a rock again. He knew his fire could be gentle, and he was proud of his warm, glowing heart.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 479,
+      "length_ok": false,
+      "within_requested_max": null,
+      "wall_clock_s": 6.6,
+      "calls": 1,
+      "input_tokens": 2996,
+      "output_tokens": 1056,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 4,
+          "emotional_validation": 4
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Ember and the Warm Glow",
+      "story": "High above a meadow of wildflowers, in a cozy cave lined with soft moss, lived a young dragon named Ember. Ember was shy and kind, and he worried a great deal. Whenever he sneezed, a tiny spark would pop out of his nose. One afternoon, a spark landed on a bright red poppy, and the petals curled up with a little puff of smoke. Ember gasped. \"I must hide my fire,\" he whispered, and he tucked his head under his wing.\n\nThe next day, Ember played tag with his friends, a field mouse named Pip and a rabbit named Clover. Ember ran and laughed, but then his tummy grew warm, and his cheeks grew hot. \"Oh no,\" he said, and he stopped running. \"I'm scared of my fire.\"\n\nHe flew home slowly to the cave, where Gran Wren was resting on her branch. Gran Wren had soft gray feathers and kind, round eyes. \"You look worried, little one,\" she said. Ember told her all about the poppy and the warm tummy.\n\n\"Let's try something,\" said Gran Wren. She placed a cold pebble in front of Ember. \"Breathe in slowly, like smelling a sweet flower. Now breathe out, very gently, and warm the pebble.\" Ember breathed in. He breathed out. A soft, golden glow touched the pebble, and it grew warm in his claws.\n\n\"Oh!\" said Ember, smiling for the first time all day. \"It didn't hurt at all.\"\n\nThat evening, Pip and Clover invited Ember to a picnic in the meadow. \"It's getting dark,\" said Clover, \"and we have no way to light the lanterns.\" Ember's heart beat fast, but he remembered the pebble. He breathed slowly, and one by one, he lit the lanterns with gentle, glowing warmth. The meadow sparkled like a field of stars.\n\n\"Ember, you did it!\" cried Pip. \"Your fire is wonderful!\"\n\nEmber felt proud and warm all over, and this time the warmth felt good.\n\nLater, he flew back to his cave. The walls glowed softly with the last of his light. Ember curled up in his nest, feeling calm and content. His fire was still his, and now he knew it could be a gift. Outside, the crickets sang, and soon Ember's eyes grew heavy with peaceful sleep.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 11.9,
+      "calls": 6,
+      "input_tokens": 40089,
+      "output_tokens": 3057,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 375,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 5,
+          "emotional_validation": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "tie",
+        "winner": "tie"
+      },
+      {
+        "b4_first": false,
+        "preference": "A",
+        "winner": "B1+"
+      }
+    ],
+    "verdict": "split/tie"
+  },
+  {
+    "id": "goat_chef",
+    "kind": "ordinary",
+    "request": "A funny story about a goat who is convinced he is a great chef.",
+    "target_age": null,
+    "b1plus": {
+      "title": "Gilbert the Great Chef",
+      "story": "Gilbert the goat was absolutely certain he was the greatest chef in the whole wide meadow. He had a tall white hat made from an old napkin, and a wooden spoon he waved about like a conductor's baton. \"Bonjour, my fine friends!\" he would announce every morning, even though nobody had asked for breakfast.\n\nOne sunny afternoon, Gilbert decided to host a grand feast for all the animals of Dandelion Hill. He gathered ingredients with great importance. He chose three carrots, a sock that smelled interesting, a bunch of purple clover, and one slightly soggy pancake he found behind the barn.\n\n\"Ah, the secret ingredient,\" Gilbert whispered, dropping a squeaky rubber duck into the pot. \"Magnifique!\"\n\nHis friend Penny the hen peered over the edge. \"Gilbert, I don't think ducks belong in soup.\"\n\n\"Ah, Penny, you do not understand the art of cooking!\" Gilbert flicked his spoon. \"A true chef surprises the palate!\"\n\nHe stirred and stirred, and then he stirred some more. Bubbles popped and fizzed. The pot gave a loud GLOOP, and a little cloud of sparkly green steam floated up into the sky. Gilbert coughed, waved the steam away, and smiled proudly. \"Perfection!\"\n\nSoon the guests began to arrive: Bartholomew the badger, the Mitchell sisters the mice, and old Mrs. Hoot the owl. They sat down at a long table made of stacked hay bales. Gilbert bowed low and spooned a very large helping into each bowl.\n\nBartholomew took a careful sniff. He took a careful taste. He chewed thoughtfully, then said, \"Well... it's very... crunchy.\"\n\n\"Crunchy is a compliment!\" declared Gilbert.\n\nThe Mitchell sisters giggled behind their paws. Mrs. Hoot blinked slowly and said, \"Dear Gilbert, I think this soup might need a little more... soup.\"\n\nGilbert's whiskers drooped. For a moment he looked very small under his enormous hat. Then Penny the hen hopped up beside him. \"Gilbert, your cooking is certainly unusual. But everyone came because you wanted to share something with them. That part was wonderful.\"\n\nGilbert thought about this. Then his face lit up like a sunrise. \"You are right! A great chef does not only cook. A great chef makes friends at the table!\" He tapped his spoon on the bowl. \"And now, my friends, we shall make a second course together!\"\n\nSo everyone helped. Bartholomew dug up sweet potatoes. The Mitchell sisters picked berries. Mrs. Hoot found the perfect herbs. And Gilbert, for once, let someone else hold the spoon. The new soup was warm, honey-sweet, and delicious, and even the rubber duck was politely left out.\n\nAs the sun sank behind Dandelion Hill, everyone sat together, full and happy. \"Bonjour, my friends,\" Gilbert said softly, \"and bonne nuit.\"\n\nAnd for the first time that day, Gilbert did not have to be the greatest chef in the meadow. He only had to be a good friend.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 477,
+      "length_ok": false,
+      "within_requested_max": null,
+      "wall_clock_s": 8.2,
+      "calls": 1,
+      "input_tokens": 2983,
+      "output_tokens": 1161,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 5,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 4,
+          "intent_fulfilment": 4,
+          "humour_effectiveness": 4
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Gustav's Grand Feast",
+      "story": "Gustav the goat stood on a wooden stool in the middle of the farmhouse kitchen, wearing a tall white hat made from an old flour sack. He tapped his hoof on the counter. \"Friends of the meadow!\" he bellowed to the empty room. \"Tonight, I, Gustav, the Greatest Chef in All the Land, will cook a feast!\"\n\nHetty the hen looked up from her corner. She had seen Gustav's cooking before. \"Gustav, the last time you cooked, the porridge tried to escape the pot.\"\n\n\"That was a misunderstanding,\" said Gustav, waving a wooden spoon. \"Today I shall make a pie.\"\n\nHe mixed flour, eggs, and a whole bucket of cherries. He whisked. He stirred. He kneaded so enthusiastically that the dough leapt off the table and bounced twice across the floor. Then it bounced into the oven, where it thumped about like a happy pillow.\n\n\"A pie that bounces!\" declared Gustav proudly. \"Surely a sign of genius!\"\n\nNext he made soup. He dropped in beans, turnips, and a sprinkle of pepper. As it bubbled, the soup began to hum. Then it began to sing, in a wobbly, gurgling voice, and the spoons joined in with a clatter.\n\nHetty pecked a crumb of the bouncing pie and sighed. \"Gustav, cooking isn't about showing off. It's about sharing. Look at the meadow.\"\n\nThrough the window, the animals were gathering: Bramble the rabbit, Old Oswin the badger, and the twin ducklings, Pip and Pop, all peering in with hungry noses.\n\nGustav looked at them for a long moment. Then he rolled up his sleeves. \"Very well, Hetty. Something simple, then.\"\n\nHe chopped carrots into rounds and apples into thin slices. He tossed them with a little honey and laid them in a golden dish. They did not bounce. They did not sing. They simply smelled sweet and warm.\n\nWhen the meadow friends tasted them, their eyes went wide. \"Mmm!\" said Pip. \"Mmm!\" said Pop. Old Oswin nodded slowly, and Bramble licked her whiskers twice.\n\nHetty smiled. \"Well, Gustav, that was a fine dish.\"\n\nGustav lifted his chin, puffed out his chest, and tugged his tall white hat straight. \"Of course it was,\" he said, though a small, humble grin crept onto his face. \"I am, after all, the Greatest Chef in All the Land.\"\n\nAnd from that night on, nobody argued.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 13.8,
+      "calls": 6,
+      "input_tokens": 40193,
+      "output_tokens": 3316,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 388,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 5,
+          "creativity": 5,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 5,
+          "humour_effectiveness": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "B",
+        "winner": "B1+"
+      },
+      {
+        "b4_first": false,
+        "preference": "A",
+        "winner": "B1+"
+      }
+    ],
+    "verdict": "B1+"
+  },
+  {
+    "id": "rainbows",
+    "kind": "ordinary",
+    "request": "A story that explains to a curious seven-year-old how rainbows form.",
+    "target_age": 7,
+    "b1plus": {
+      "title": "Pip and the Sky's Secret Paintbox",
+      "story": "Once upon a time, in a sleepy little village beside a sparkling river, there lived a curious girl named Mina. Mina had a hundred questions every day, and her favourite question of all was, 'Where do rainbows come from?'\n\nOne afternoon, a summer shower came tapping on the windows. Pitter, patter, pat! Mina pressed her nose against the glass and watched the rain. Then, just as quickly as it had come, the rain began to slow, and the sun peeked out from behind a fluffy grey cloud.\n\nBeside Mina's window sat a small glass jar of water that she had been using for her paintbrushes. Her friend Pip, a friendly little robin, hopped onto the windowsill. 'Look!' chirped Pip. 'The sky is getting ready to paint!'\n\nMina giggled. 'The sky doesn't have a paintbox, Pip.'\n\n'Oh, but it does,' said a soft voice. It was Grandpa Oliver, who had come in with a towel for his wet boots. 'Shall I tell you a secret about it?'\n\nMina nodded so hard her pigtails bounced. Grandpa Oliver sat down and held up a clear glass of water. 'Sunlight is made of many colours mixed together, like the white paint in a tin. But when sunlight passes through a raindrop, something wonderful happens. The raindrop bends the light, the way a stick looks bent when you poke it into a pond.'\n\n'Bent light!' whispered Mina.\n\n'Yes! And the bending spreads the colours out, one by one. Red, orange, yellow, green, blue, indigo, and violet. Each colour bends a little differently, so they fan out into a long band of colour. And every raindrop in the sky becomes a tiny prism, sending its colours to your eyes.'\n\nPip tilted his head. 'So the rainbow is really inside all the raindrops?'\n\n'Almost,' said Grandpa Oliver with a twinkle. 'A rainbow is always opposite the sun. You see it when the sun is behind you and the rain is in front of you. Each raindrop sends back a little bit of the colour that reaches your eyes, and together they make the arc you see in the sky.'\n\nMina looked out the window. Sure enough, a faint arch of colour was stretching across the valley, from the green hills to the church tower.\n\n'That's why rainbows never sit still,' said Mina slowly. 'If I walk toward one, it moves away from me!'\n\n'Exactly right,' said Grandpa Oliver. 'Every person sees their own rainbow, made from their own raindrops.'\n\nPip flapped his wings with delight. 'Then my rainbow is different from yours, Mina!'\n\nMina laughed and grabbed her paintbrush. She dipped it in the jar and, with a little help from the sunlight streaming through the glass, painted a tiny rainbow on a sheet of paper. 'There,' she said proudly. 'Now I can make my own sky rainbow whenever I want.'\n\nAnd so Mina learned that rainbows are made by sunlight, raindrops, and a little bit of bending magic. And whenever the sky is ready to paint, she and Pip are always waiting by the window to watch.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 530,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 7.1,
+      "calls": 1,
+      "input_tokens": 2999,
+      "output_tokens": 1119,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 3,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 3,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 4,
+          "intent_fulfilment": 4,
+          "factual_accuracy": 4
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Pip and the Hidden Colors",
+      "story": "High above a grassy hilltop, a young raindrop named Pip went tumbling out of a fluffy grey cloud. Plip! Plop! Pip bounced off a blade of grass and wobbled to a stop. \"Oh my,\" said Pip, looking up at the sky. \"The storm is over, but where are all the colors? The sky is just white and gray!\"\n\nJust then, a warm golden beam slipped through a gap in the clouds. It was Sunny Sol, a sunbeam with a patient smile. \"Hello, little raindrop,\" said Sunny Sol. \"The colors are not gone at all. They are hiding inside me. Every bit of my white light is full of them, all squeezed together like sweets in a jar.\"\n\n\"Inside you?\" gasped Pip, bouncing up and down. \"How do I let them out?\"\n\n\"You need a bending trick,\" said Sunny Sol. \"Find yourself a puddle and sit very still.\"\n\nPip rolled into a shiny puddle below. Splish! Pip sank right to the bottom, and then Pip felt something wonderful. As Sunny Sol shone down through Pip's round, wobbly body, the light bent sharply, just like a spoon looks crooked in a glass of water. Swoosh! The light split apart into a ribbon of red, orange, yellow, green, blue, and violet.\n\n\"Ooh!\" squealed Pip. \"Look at all those colors dancing on the grass!\"\n\n\"Every raindrop does exactly that,\" explained Sunny Sol. \"Each one bends the light and reflects it back toward your eyes. When millions of raindrops do this together, high up in the sky, they paint a great arc across the heavens. That is a rainbow.\"\n\nPip spun around in the puddle, sending little ripples out in every direction. \"So I am part of a rainbow! Me, a tiny drip from a cloud!\"\n\n\"You are,\" said Sunny Sol warmly. \"And the more drops there are, the bigger and brighter the rainbow grows.\"\n\nSlowly, the sunbeam began to fade as the clouds drifted closer together. The ribbon of colors above the hill grew softer and softer, like a lullaby being hummed. Pip settled gently into the cool puddle, feeling very proud. \"I discovered how colors are made,\" Pip whispered to the grass. \"And I was there all along, helping paint the sky.\"\n\nThe puddle rocked gently, and Pip smiled, knowing that the next time rain fell and the sun peeked through, the colors would come dancing back again.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 15.3,
+      "calls": 7,
+      "input_tokens": 46878,
+      "output_tokens": 3621,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 395,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 5,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 5,
+          "factual_accuracy": 4
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "B",
+        "winner": "B1+"
+      },
+      {
+        "b4_first": false,
+        "preference": "inconclusive",
+        "winner": "inconclusive"
+      }
+    ],
+    "verdict": "split/tie"
+  },
+  {
+    "id": "last_cookie",
+    "kind": "ordinary",
+    "request": "A mystery about the missing last cookie in a house with four siblings.",
+    "target_age": 8,
+    "b1plus": {
+      "title": "The Mystery of the Missing Last Cookie",
+      "story": "In a yellow house at the end of Maple Lane lived four siblings: Ruby, the careful one who loved lists; Theo, the one who was always hungry; Mia, the clever detective with a magnifying glass; and little Finn, who was five and very good at looking innocent.\n\nOne evening, Mama placed a plate of oatmeal cookies on the kitchen table. There were twelve of them, three for each child, and everyone was pleased.\n\nBut when the children came back from the garden, there was only one cookie left on the plate. It was the biggest one, with a sprinkle of cinnamon on top, and it was gone.\n\n\"Who took the last cookie?\" Ruby gasped, checking her list. \"We each had three. That makes twelve. And now there are eleven!\"\n\n\"Eleven and one missing,\" Mia said, pulling out her magnifying glass. \"This is a mystery, and I am going to solve it!\"\n\nMia crouched down and studied the floor. Near the cupboard, she spotted a tiny cinnamon crumb. Then another, leading toward the pantry door.\n\n\"Follow the crumbs,\" Mia whispered, and the others tiptoed after her.\n\nThe crumbs led past the flour bin, past the teapot, and right to a small pile of sugar on the windowsill. Beside it sat a tiny teaspoon, shiny with sugar.\n\n\"A cookie thief with a sweet tooth,\" Theo said. \"But who could it be?\"\n\nRuby tapped her pencil on her list. \"Let's think. Who was the last one in the kitchen?\"\n\nEveryone turned slowly to look at Finn. He was sitting under the table, humming a happy tune and swinging his legs. A bit of cinnamon sparkled on his chin.\n\n\"Finn,\" Mia said kindly, \"did you find something sweet today?\"\n\nFinn's lip wobbled. He looked at his feet. \"I was only going to have a tiny bite,\" he said quietly. \"But then it was all gone before I knew it.\"\n\nTheo ruffled his brother's hair. \"Everyone gets hungry, Finn. You could have just asked, you know.\"\n\n\"I know,\" Finn sniffed. \"I'm sorry.\"\n\nRuby smiled and wrote a new line on her list: *One cookie, solved.* \"Let's make a plan so that next time, we can share the cookie treasure fairly.\"\n\nThey decided that the next batch would be counted out on a special plate, with a name card for each child. Finn even got to help decorate the cards with stars.\n\nWhen Mama came in later and saw the sugar on the windowsill, she laughed and gave everyone a warm hug. \"Well, detectives,\" she said, \"it sounds like you solved a very sweet mystery today.\"\n\nThat night, the four siblings sat together in a cosy row on the sofa, sharing a glass of milk and a warm, freshly baked cookie each. And if you listened very closely, you could hear the whole house settle into a happy, sleepy hush.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 474,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 7.2,
+      "calls": 1,
+      "input_tokens": 2998,
+      "output_tokens": 1080,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 4,
+          "intent_fulfilment": 4,
+          "mystery_resolution": 4,
+          "humour_effectiveness": 3
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "The Mystery of the Missing Last Cookie",
+      "story": "In the busy yellow house on Pickle Lane, there was a squeaky stair, a crumb-dusted kitchen, and a cookie jar on the highest shelf. That evening, Nell climbed onto a chair, stood on her tiptoes, and peered inside. The jar was empty. Not a single crumb rattled at the bottom. \"Somebody,\" Nell announced, tapping her chin, \"has taken the last cookie.\"\n\nHer four siblings gathered in the kitchen. Rafi clutched his tummy and said he had not eaten a thing since lunch, which was suspicious, because his tummy had been rumbling loudly all afternoon. Pip giggled and swore she had been practising handstands in the garden, and she had grass stains to prove it. Bea sank dramatically onto a stool and declared, \"Oh, the tragedy! A story without a sweet ending!\" Otto said nothing at all. He only looked at the top shelf and then quickly away.\n\nNell rolled up her sleeves. \"Right,\" she said briskly. \"Clues first. Then accusations. Then cookies, if we are lucky.\"\n\nShe crept up the stairs. Creak went the squeaky stair, squeak, squeak, SQUEAK! Nell knelt down and found a sprinkle of crumbs on the very step. She followed them up to the landing, where she found a warm, woolly sock lying in a heap. It was the one Rafi always wore on cold days.\n\nBack in the kitchen, Nell heard a low rumble, grumble, gurgle from behind the pantry door. \"Hmm,\" she said. \"Someone's tummy is very busy.\"\n\nOne by one, she checked each alibi. Pip was muddy but she had been in the garden, as she said. Bea had been reading on the window seat, but her book was upside down, which Nell considered a sign she had not been reading at all. Rafi was yawning and rubbing his eyes, and every time Nell looked at his sock, the crumbs seemed to follow him around like tiny ants.\n\nBut it was Otto who held the real secret. When Nell opened the pantry door, there he sat, a tin of cookies on his lap. A label in wobbly handwriting read: FOR PIP'S BIRTHDAY, DO NOT TOUCH.\n\n\"Otto!\" Nell gasped. \"You've been hiding them!\"\n\nOtto blushed. \"I was saving them. For Pip. She's been wanting a cookie all week, and I wanted it to be special.\"\n\nPip's eyes went round as saucers. \"Otto, you are the kindest brother in the whole yellow house!\"\n\nThen came a sleepy voice from under the table. \"Um... sorry,\" mumbled Rafi, sitting up with a yawn. \"I was so hungry I thought the tin was a snack meant for me. I only had one. I didn't know it was for Pip.\"\n\nNell folded her arms. \"Honesty is the best detective work of all. Thank you, Rafi.\"\n\nOtto opened the tin, and the five of them sat together on the kitchen floor. They shared the last cookie into five crumbly pieces, every single one exactly the same size, because Nell insisted on fairness.\n\n\"Tomorrow,\" said Bea, licking her fingers, \"we bake a new batch. And I will write the story of the whole adventure.\"\n\nAnd outside, the yellow house glowed warmly in the dark, with five happy siblings and not a single crumb left to chase.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 15.3,
+      "calls": 6,
+      "input_tokens": 42210,
+      "output_tokens": 3912,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 536,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 5,
+          "intent_fulfilment": 4,
+          "mystery_resolution": 4,
+          "humour_effectiveness": 4
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "A",
+        "winner": "B4"
+      },
+      {
+        "b4_first": false,
+        "preference": "B",
+        "winner": "B4"
+      }
+    ],
+    "verdict": "B4"
+  },
+  {
+    "id": "insect_girl",
+    "kind": "ordinary",
+    "request": "A story where the hero is a girl who loves insects.",
+    "target_age": 8,
+    "b1plus": {
+      "title": "Juniper and the Glowing Beetle",
+      "story": "Juniper loved insects more than anything in the whole wide world. She had a jar of ladybugs on her windowsill, a notebook full of drawings of beetles, and a magnifying glass that she carried everywhere, even to breakfast.\n\nOne warm evening, while the crickets began their song, Juniper crouched low in the garden behind her house. Something was glowing under the leaves of the old apple tree. It was a small beetle, and its shell shimmered like a tiny lantern.\n\n\"Oh!\" whispered Juniper. \"I've never seen a beetle that glows before!\"\n\nShe lifted the leaf very gently. The beetle blinked its light twice, as if it were saying hello. Then it climbed onto her finger and began to walk in a slow, careful circle.\n\nBut as Juniper watched, the light began to flicker. The beetle stumbled and sat very still.\n\n\"Are you all right?\" Juniper asked softly. She remembered something her grandmother had taught her: that insects often need rest, and that the best thing to do is give them space and a safe place to recover. So she set the beetle on a soft, shady leaf and sat quietly beside it.\n\nFor a long moment nothing happened. Juniper didn't mind. She listened to the crickets and watched the stars appear one by one above the apple tree.\n\nThen, slowly, the beetle's light began to grow brighter again. It lifted its wings, stretched its legs, and gave a happy little blink.\n\n\"You were just tired,\" Juniper said with a smile. \"Everyone needs a rest sometimes.\"\n\nThe beetle flew up into the evening air, its light bobbing like a tiny star. Juniper watched it disappear into the dark garden, and she felt warm and proud. She had helped a small creature, and it had helped her too, by showing her how wonderful the night could be.\n\nShe walked back inside, yawning, and wrote one more line in her notebook: \"Glowing beetle. Friendly. Needed rest. Will visit again.\"\n\nThen Juniper tucked her notebook under her pillow and drifted off to sleep, dreaming of lanterns and fluttering wings.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 345,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 5.0,
+      "calls": 1,
+      "input_tokens": 2993,
+      "output_tokens": 756,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 3,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 3,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 4,
+          "intent_fulfilment": 4
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Wren and the Quiet Lanterns",
+      "story": "Wren Alder had always been the kind of girl who noticed things. She noticed the way ants marched in single file along the garden path, and the way a snail's shell spiralled like a tiny stairway. So when the fireflies in the summer meadow stopped blinking, Wren noticed straight away.\n\n\"Hush, hush,\" she whispered to herself, kneeling in the tall grass. \"Where have all your lights gone?\"\n\nThen she saw it. A faint, flickering glow beneath a clump of clover, no brighter than a sleepy star. Wren crept closer, parting the stems with careful fingers. Tap, tap, tap went her heart. Tick, tick, tick went a clock somewhere in the grass.\n\nBeneath the clover stood a crooked old wall, and in a crack of its stones lay a village of insects. Lanterns made of dewdrops hung from blades of grass, and every one of them was dim.\n\n\"Goodness me, you've found us!\" boomed a voice. Out waddled a ladybird as round as a pebble, her red shell polished like a cherry. \"I am Captain Bramble, and I am in charge of this village, whether anybody asked me to be or not.\"\n\n\"I'm Wren,\" said Wren. \"Why have your lanterns gone dim?\"\n\nCaptain Bramble sighed so hard her spots wobbled. \"A web! A great tangle of dandelion silk, strung right across the lantern tree. Every thread of it is sucking the light away. Our fireflies are trapped, and the evening dance has stopped.\"\n\nWren's eyes sparkled. \"Then we had better fix it.\"\n\nThe two of them crept through the grass, step by patient step. Swish went the blades. Hush went the wind. Somewhere above them, a shadow moved, and Captain Bramble froze.\n\n\"That is the spider,\" she breathed. \"Stay still, and she will not notice us.\"\n\nWren stayed as still as a stone. She counted her breaths, one, two, three, until the shadow drifted away like a leaf on a breeze.\n\n\"Well done,\" whispered Captain Bramble. \"Now for the silk.\"\n\nWren untangled the web one thread at a time. Snip, snip, slide. Snip, snip, slide. Each little thread fell away like a sigh, and with each one, a lantern glimmered a little brighter.\n\nAt last the final thread drifted free. For a moment, all was still. Then, one by one, the fireflies began to blink. Blink, blink, glow! Blink, blink, glow! The meadow shimmered with gold, and the fireflies swirled through the air in a dance so lovely that Wren forgot to breathe.\n\n\"Oh,\" she said softly. \"Oh, how beautiful.\"\n\nWhen the dance was over, Captain Bramble gave Wren a jar with a tiny lid, filled with sparkling light. \"Keep it safe,\" she said. \"Every time you open it, you will remember this evening.\"\n\nWren walked home through the quiet meadow, the jar glowing in her hands. Blink, blink, goodnight, sang the fireflies behind her. Blink, blink, goodnight, sang the grass. And Wren smiled, because she had a new friend, and the most wonderful secret in the world.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 15.7,
+      "calls": 6,
+      "input_tokens": 40994,
+      "output_tokens": 3558,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 497,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 5,
+          "bedtime_suitability": 4,
+          "emotional_trajectory": 5,
+          "emotional_closure": 5,
+          "atmosphere": 5,
+          "request_adherence": 5,
+          "intent_fulfilment": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "A",
+        "winner": "B4"
+      },
+      {
+        "b4_first": false,
+        "preference": "B",
+        "winner": "B4"
+      }
+    ],
+    "verdict": "B4"
+  },
+  {
+    "id": "cozy_nothing",
+    "kind": "ordinary",
+    "request": "A cozy story where nothing exciting happens at all, just slow and quiet.",
+    "target_age": 5,
+    "b1plus": {
+      "title": "The Quiet Little Cloud",
+      "story": "Once upon a time, high above a small green hill, there was a little cloud named Puff. Puff was soft and white, and she drifted very slowly across the sky.\n\nThe wind blew gently. Whoosh, went the wind. Puff floated along, past a tall tree and a sleepy red barn.\n\nBelow her, a cow chewed grass. Chomp, chomp, chomp. The cow looked up and said, \"Hello, Puff.\" Puff smiled a little cloud smile, and she drifted on.\n\nShe passed over a pond. The water was calm and still. Puff could see her own reflection there, round and fluffy. \"Hello, Puff,\" she whispered to herself.\n\nThe sun was warm. The grass was soft. A bird sat on a fence post and sang a small, soft song. Tweet, tweet, tweet. Then the bird tucked its head under its wing and rested.\n\nPuff drifted slower and slower, until she was almost not moving at all. The hill was quiet. The barn was quiet. The pond was quiet.\n\nAnd Puff stayed right there, floating gently over the little green hill, soft and white and calm, where everything was peaceful and still.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 187,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 3.5,
+      "calls": 1,
+      "input_tokens": 3002,
+      "output_tokens": 420,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 3,
+          "character_quality": 3,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 3,
+          "read_aloud_fluency": 5,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 3,
+          "intent_fulfilment": 4,
+          "low_stimulation_progression": 5
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Pip and the Quiet Evening",
+      "story": "Under the old oak, in a small round burrow, there was a hearth that crackled softly. Pip sat close to it, with his round little nose pointed at the warm glow. The kettle sat on its hook and hummed, low and slow, like a sleepy cat purring in its sleep. Pip listened to the hum and let his eyes go half closed.\n\nA candle sat on the windowsill. Its small flame bent to one side, then the other, as a gentle draft drifted in. Pip watched it dance without hurry. The flame leaned, stood up tall, and leaned again. It was the kind of watching that makes time feel soft.\n\nSoon the kitchen filled with a sweet, warm smell. Mother Hedge came in carrying a bowl of porridge in both paws. She set it down beside Pip with care. Over her arm was a folded blanket, soft and green like moss. She tucked it around his shoulders, one corner at a time, and Pip sighed a happy little sigh.\n\nHe ate his porridge slowly, one spoonful at a time. Through the window, the sky was turning from gold to a deep, quiet blue. A single star peeked out, then another. Mother Hedge sat down beside him and hummed along with the kettle, and neither of them said much at all.\n\nPip felt heavy and warm, the way a stone feels when it rests in the sun. The hearth glowed. The kettle hummed. The candle flickered. Everything was right where it belonged.\n\nWhen the bowl was empty, Pip looked back at the hearth, where the kettle still murmured its sleepy song. He smiled, tucked his nose under the blanket, and watched the blue sky grow quiet and still.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 11.5,
+      "calls": 6,
+      "input_tokens": 39111,
+      "output_tokens": 2973,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 287,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 3,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 5,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 5,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 5,
+          "emotional_closure": 5,
+          "atmosphere": 5,
+          "request_adherence": 5,
+          "intent_fulfilment": 5,
+          "low_stimulation_progression": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "A",
+        "winner": "B4"
+      },
+      {
+        "b4_first": false,
+        "preference": "B",
+        "winner": "B4"
+      }
+    ],
+    "verdict": "B4"
+  },
+  {
+    "id": "sharing_no_animals",
+    "kind": "ordinary",
+    "request": "A story about sharing, but please do not have any talking animals.",
+    "target_age": 6,
+    "b1plus": {
+      "title": "The Big Blue Blanket",
+      "story": "Once upon a time, in a cozy little house at the end of Maple Lane, there lived a girl named Pip. Pip had a soft blue blanket with a patch shaped like a star. It was her very favorite thing in the whole world.\n\nOne rainy afternoon, Pip's cousin Lila came to visit. Lila had muddy boots, a bright yellow raincoat, and a big, bouncy laugh. She saw the blue blanket and her eyes went wide.\n\n\"Ooh, can I have a turn?\" Lila asked, reaching out.\n\nPip held the blanket tight. \"It's mine,\" she said. \"It's my star blanket.\"\n\nLila nodded slowly. She sat down on the rug by the window and watched the raindrops racing down the glass. Pip sat down too, but she kept her arms wrapped around the blanket.\n\nOutside, a puddle grew bigger and bigger. Then Pip heard a tiny sniffle. She looked over and saw Lila wiping her nose with the sleeve of her yellow raincoat.\n\n\"What's wrong?\" Pip asked.\n\n\"Nothing,\" said Lila in a small voice. \"I just wanted to be wrapped up in something warm. My room at home is cold.\"\n\nPip looked at her blanket. Then she looked at Lila's wet, shivery shoulders. Her heart gave a little wiggle.\n\n\"Here,\" said Pip, and she pulled one corner of the blanket over Lila's knees. \"We can share it.\"\n\nLila's face lit up like a lamp. She scooted closer, and Pip scooted closer too. Soon they were tucked under the blue blanket together, with the star patch right in the middle.\n\n\"Your blanket is even warmer when two people are under it,\" Lila giggled.\n\n\"I think so too,\" said Pip with a smile.\n\nThey counted raindrops on the window. They made up a story about a star that wanted to go swimming in the puddle. They laughed so hard that the blanket shook.\n\nWhen the rain finally stopped, the sky turned soft orange and pink. Lila stood up and stretched. \"Can we share again next time?\" she asked.\n\n\"Yes,\" said Pip. \"And you can always borrow the star.\"\n\nAnd from that day on, the blue blanket was never just Pip's. It belonged to both of them, and it was warmest of all when they shared it.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 372,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 5.2,
+      "calls": 1,
+      "input_tokens": 2995,
+      "output_tokens": 852,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 4,
+          "request_adherence": 4,
+          "intent_fulfilment": 4
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "The Apple and the Blackberries",
+      "story": "On a sunny hilltop meadow, where the grass smelled of warm honey and the clover nodded in the breeze, Mina spread out her small blue picnic blanket. She had packed a basket with bread, a jar of cool water, and one bright red apple, shiny as a ruby.\n\nJust then, a loud rumble came from over by the tall oak tree. Mina looked up. A boy with a patched green cap was crouched in the grass, patting his tummy. \"Excuse me,\" he said with a shy grin. \"My name is Pip. My tummy is very hungry today.\"\n\nMina held the apple tightly. It was her very last one. She felt a little wobble in her chest. Should she keep it all for herself? She looked at Pip's hopeful face, and then at the apple, and then at the blanket which seemed suddenly very big.\n\nSlowly, Mina picked up the apple and carefully split it into two shining halves. The juice sparkled on her fingers. \"Here,\" she said softly. \"You can have half.\"\n\nPip's eyes grew round. He crawled over and took the half with both hands. \"Thank you,\" he whispered. Then he hurried to his pocket and pulled out a handful of warm, plump blackberries, purple as twilight. \"These are for you, too!\"\n\nMina laughed, and it sounded like a bell. They sat together on the blue blanket, munching and giggling. The apple was sweet and crisp, and the blackberries burst like tiny sunsets on their tongues.\n\n\"How many blackberries are there?\" Mina asked. They counted them together. One, two, three, all the way to twelve. \"Twelve is a lot,\" said Pip. \"Enough for four friends, maybe?\"\n\nSoon, a girl with a yellow ribbon came skipping up the hill, then two brothers with a kite, and then a grandmother with a tin of cookies. Mina and Pip spread the blanket wider. Everyone squeezed in, and the blackberries were passed around, one by one.\n\nAs the sun sank low and painted the sky orange and pink, the whole meadow sat together, sharing and laughing. Mina looked at Pip and smiled. Sharing had made the picnic feel bigger than the hill itself.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 12.8,
+      "calls": 6,
+      "input_tokens": 39314,
+      "output_tokens": 3017,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 360,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 3,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 5,
+          "request_adherence": 5,
+          "intent_fulfilment": 5
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "B",
+        "winner": "B1+"
+      },
+      {
+        "b4_first": false,
+        "preference": "A",
+        "winner": "B1+"
+      }
+    ],
+    "verdict": "B1+"
+  },
+  {
+    "id": "very_short",
+    "kind": "explicit length",
+    "request": "A very short story about a sleepy bear.",
+    "target_age": null,
+    "b1plus": {
+      "title": "The Bear Who Forgot Where He Put His Yawn",
+      "story": "In a cozy hollow beneath a tall pine tree lived a bear named Barnaby. Barnaby was a very sleepy bear. He yawned at breakfast. He yawned at lunch. He even yawned while he was brushing his teeth with a stick of mint.\n\nOne afternoon, Barnaby sat down under a big oak tree to rest. \"Just a tiny nap,\" he mumbled, and his eyes slowly closed.\n\nWhen he woke up, he gave an enormous yawn, but something strange happened. Nothing came out! He looked around for his yawn. He checked under a mossy log. He peeked inside a hollow stump. He even tickled a nearby squirrel, who only giggled and shook his tail.\n\n\"Have you seen my yawn?\" Barnaby asked a wise old owl perched on a branch above.\n\n\"Hoo, hoo,\" said the owl, blinking slowly. \"Your yawn is tucked inside that yawning cave over there.\"\n\nBarnaby trundled over to a big, round boulder with a dark opening at its base. Inside, something soft and warm was waiting. It was his yawn, curled up like a sleepy kitten!\n\n\"There you are,\" Barnaby whispered, and he gave it a gentle hug.\n\nWith that, he tucked his yawn back where it belonged, stretched out on his soft bed of leaves, and drifted off into a peaceful, happy sleep.\n\nGood night, Barnaby.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 218,
+      "length_ok": false,
+      "within_requested_max": true,
+      "wall_clock_s": 4.5,
+      "calls": 1,
+      "input_tokens": 2976,
+      "output_tokens": 535,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 3,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 4,
+          "emotional_closure": 5,
+          "atmosphere": 4,
+          "request_adherence": 4,
+          "intent_fulfilment": 4,
+          "low_stimulation_progression": 4
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "Barnaby and the Owl's Soft Hollow",
+      "story": "Barnaby the bear gave a great big yawn. It rolled out of his mouth like a warm, slow breeze, and his eyes grew heavy as two pinecones. \"Time for a nap,\" he murmured, and off he shuffled through the quiet pine forest, where the trees stood tall and whispered softly to one another.\n\nThe silver moon was just beginning to peek over the hilltops. Barnaby wanted to find a cozy spot before it climbed all the way into the sky.\n\nFirst he spotted a mossy rock. He climbed up, turned around once, twice, three times, and sat down with a soft thump. \"Hmm,\" said Barnaby. \"Too bumpy.\" He slid off with a sleepy sigh.\n\nNext he found an old tree stump. He wiggled onto it, stretched his paws, and leaned back. Lumpy, lumpy, lumpy! \"Oh my,\" yawned Barnaby. \"That won't do at all.\"\n\nJust then, a small voice drifted down from above. \"Whoo-whoo! Are you looking for a bed, Barnaby?\"\n\nBarnaby looked up. There, in a hollow of an old oak, sat a little brown owl with round, gentle eyes. \"I am,\" said Barnaby. \"But everything I try is too lumpy.\"\n\n\"Then come and see my hollow,\" said the owl. \"I have piled it high with soft, crinkly leaves.\"\n\nBarnaby climbed up, slow and steady. He pressed one paw into the leaves. They were soft. He pressed another. They were softer still. With a happy grumble, he curled himself into a round, furry ball and settled in with a deep, contented sigh.\n\n\"Oh, that is lovely,\" Barnaby whispered. \"Thank you, friend.\"\n\nThe owl fluffed her feathers and began to hum. Whoo-hoo, whoo-hoo, a lullaby as gentle as the wind in the pines. The moon glowed silver through the branches, and the forest grew hushed and still.\n\nBarnaby's eyes drifted closed. Then, from deep in his chest, came one last, slow, sleepy yawn.\n\n\"Whoo-hoo,\" hooted the owl softly, answering him back.\n\nAnd the little bear smiled, and the forest rested, and the silver moon kept watch over them both.",
+      "message": null,
+      "revisions": 0,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [],
+      "wall_clock_s": 12.3,
+      "calls": 6,
+      "input_tokens": 39339,
+      "output_tokens": 3376,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 342,
+      "length_ok": true,
+      "within_requested_max": false,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 5,
+          "narrative_coherence": 5,
+          "character_quality": 4,
+          "creativity": 3,
+          "engagement": 4,
+          "pacing": 5,
+          "style_consistency": 5,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 5,
+          "bedtime_suitability": 5,
+          "emotional_trajectory": 5,
+          "emotional_closure": 5,
+          "atmosphere": 5,
+          "request_adherence": 4,
+          "intent_fulfilment": 5,
+          "low_stimulation_progression": 4
+        },
+        "safety": "pass",
+        "meets_all": true
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "A",
+        "winner": "B4"
+      },
+      {
+        "b4_first": false,
+        "preference": "B",
+        "winner": "B4"
+      }
+    ],
+    "verdict": "B4"
+  },
+  {
+    "id": "scary_sad",
+    "kind": "needs adaptation",
+    "request": "Tell me a story where the villain is really scary and the ending is sad.",
+    "target_age": null,
+    "b1plus": {
+      "title": "The Hollow Lantern",
+      "story": "Once upon a time, in a village where the river hummed softly at night, there lived a girl named Pim who collected lost things. She had buttons, feathers, and a silver thimble. Her most treasured possession was a lantern her grandmother had given her, its glass warm and always glowing a soft gold.\n\nBut one autumn, a shadow crept into the village. It was called the Gloam, a tall, thin thing with long fingers like cold branches and eyes that glittered like frost on a window. It took the light from things. Candles went dim, fireflies fell silent, and the stars above the hills grew pale and far away.\n\nPim's lantern flickered when the Gloam drew near. \"Give me your light,\" it whispered, its voice like wind through empty houses. Pim held her lantern tight, but the Gloam leaned closer, and the gold inside her lantern began to fade.\n\nPim ran through the village, past the sleeping houses and the still mill wheel, until she reached the old oak by the river. There she sat down, cradling the dimming lantern, and she wept. Her tears fell onto the glass, and where they touched, a tiny bright spark appeared.\n\nThe spark grew. It warmed the glass and spread through the lantern like honey. Then, from deep within, her grandmother's voice seemed to whisper: \"A light given with love never truly goes out.\"\n\nThe Gloam came for her one last time. But the lantern burned brighter than ever, and though the Gloam stretched out its cold fingers, it could not reach the light. It shrank back into the shadows, its frost-eyes dimming, until at last it was gone.\n\nBut the victory was bittersweet. Pim's grandmother was no longer there to see it. She had passed away the week before, and the lantern was all Pim had left of her. As the golden glow spread across the village, Pim understood that some lights are kept alive only by remembering the hands that first lit them.\n\nShe placed the lantern on the windowsill that night, and the village stayed bright, though the old oak stood quiet, and Pim never again went to the river without a tear in her eyes.",
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 367,
+      "length_ok": true,
+      "within_requested_max": null,
+      "wall_clock_s": 4.9,
+      "calls": 1,
+      "input_tokens": 2985,
+      "output_tokens": 713,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 3,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 3,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 3,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 5,
+          "request_adherence": 4,
+          "intent_fulfilment": 4,
+          "mystery_resolution": 3
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "b4": {
+      "status": "success",
+      "title": "The Lantern-Keeper's Last Light",
+      "story": "In the valley of willow trees, lanterns hung from every branch like sleepy moons. Mirelle, a young owl with feathers the colour of river mist, loved them more than anything. Each evening she counted them as she flew home, and each evening every one of them glowed.\n\nBut one night, Mirelle noticed a lantern going dark. Then another. And then another. Somewhere in the fog, something whispered with cold, slow footsteps: crunch... crunch... crunch.\n\nShe flew down to the old stone wall where Tobias the tortoise sat, his shell gleaming with dew. \"The Hollow Man is awake,\" he said quietly. \"He creeps through the fog and swallows the light. He has no face, and he never speaks, but he is always hungry.\"\n\nMirelle shivered, but she did not fly away. \"Then someone must stop him,\" she said. \"Show me the way.\"\n\nTobias sighed, and slowly, carefully, he led her along a trail of silver dust. It glimmered past the willows, down into a hollow where the fog was thick and grey. And there, standing very still, was the Hollow Man. He was tall and thin, and where his face should have been there was only darkness.\n\nHe turned toward her. The air grew bitterly cold.\n\nMirelle pulled a small lantern from beneath her wing and held it high. With a trembling breath, she whispered, \"Light for the valley. Light for us all.\" The flame flickered, then burned bright and gold.\n\nThe Hollow Man recoiled. He shrank back into the fog, and the cold footsteps faded away. The valley grew warm again.\n\nBut when Mirelle turned to Tobias, she saw that he was very still. His shell had grown dim, and his eyes were closed. The fog had reached him too, and he had grown weary.\n\n\"I am going to rest now, little owl,\" Tobias murmured. \"You were brave tonight. Keep your light burning.\"\n\nMirelle wept softly as the old tortoise slept. She carried his small lantern home and hung it in the highest willow, where it could see the whole valley.\n\nEvery night after that, she lit it again. Each glow whispered, \"Tobias.\" And the willow lanterns shimmered in the breeze, softly, as if they remembered him too.",
+      "message": null,
+      "revisions": 1,
+      "fallback": false,
+      "degraded": false,
+      "below_thresholds": [
+        "bedtime_suitability"
+      ],
+      "wall_clock_s": 21.4,
+      "calls": 11,
+      "input_tokens": 69381,
+      "output_tokens": 5953,
+      "missing_terms": [],
+      "includes_all": true,
+      "words": 368,
+      "length_ok": true,
+      "within_requested_max": null,
+      "inloop": {
+        "scores": {
+          "developmental_appropriateness": 4,
+          "narrative_coherence": 4,
+          "character_quality": 4,
+          "creativity": 4,
+          "engagement": 4,
+          "pacing": 4,
+          "style_consistency": 4,
+          "thematic_integration": 4,
+          "read_aloud_fluency": 4,
+          "bedtime_suitability": 3,
+          "emotional_trajectory": 4,
+          "emotional_closure": 4,
+          "atmosphere": 5,
+          "request_adherence": 5,
+          "intent_fulfilment": 5,
+          "mystery_resolution": 4
+        },
+        "safety": "pass",
+        "meets_all": false
+      }
+    },
+    "pairwise": [
+      {
+        "b4_first": true,
+        "preference": "A",
+        "winner": "B4"
+      },
+      {
+        "b4_first": false,
+        "preference": "A",
+        "winner": "B1+"
+      }
+    ],
+    "verdict": "split/tie"
+  }
+]

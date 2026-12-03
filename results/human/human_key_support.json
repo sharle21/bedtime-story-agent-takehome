@@ -1,0 +1,162 @@
+[
+  {
+    "pair": "pair01",
+    "case": "goldfish_5",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 352,
+    "words_B": 329
+  },
+  {
+    "pair": "pair02",
+    "case": "moving_6",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 312,
+    "words_B": 489
+  },
+  {
+    "pair": "pair03",
+    "case": "hospital_5",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 381,
+    "words_B": 351
+  },
+  {
+    "pair": "pair04",
+    "case": "friend_moved_6",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 297,
+    "words_B": 365
+  },
+  {
+    "pair": "pair05",
+    "case": "own_room_5",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 404,
+    "words_B": 291
+  },
+  {
+    "pair": "pair06",
+    "case": "separating_6",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 361,
+    "words_B": 391
+  },
+  {
+    "pair": "pair07",
+    "case": "named_dog_5",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 326,
+    "words_B": 234
+  },
+  {
+    "pair": "pair08",
+    "case": "grandma_9",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 528,
+    "words_B": 745
+  },
+  {
+    "pair": "pair09",
+    "case": "dad_overseas_8",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 516,
+    "words_B": 496
+  },
+  {
+    "pair": "pair10",
+    "case": "sleepover_10",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 639,
+    "words_B": 411
+  },
+  {
+    "pair": "pair11",
+    "case": "cat_missing_7",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 489,
+    "words_B": 283
+  },
+  {
+    "pair": "pair12",
+    "case": "left_out_9",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 677,
+    "words_B": 423
+  },
+  {
+    "pair": "pair13",
+    "case": "ctl_dragon_picnic",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 388,
+    "words_B": 376
+  },
+  {
+    "pair": "pair14",
+    "case": "ctl_shy_ghost",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 438,
+    "words_B": 555
+  },
+  {
+    "pair": "pair15",
+    "case": "ctl_lost_horse",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 294,
+    "words_B": 378
+  },
+  {
+    "pair": "pair16",
+    "case": "ctl_museum_key",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 613,
+    "words_B": 539
+  },
+  {
+    "pair": "pair17",
+    "case": "intent_comfort_5",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 276,
+    "words_B": 352
+  },
+  {
+    "pair": "pair18",
+    "case": "intent_explain_5",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 243,
+    "words_B": 354
+  },
+  {
+    "pair": "pair19",
+    "case": "intent_comfort_10",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 345,
+    "words_B": 662
+  },
+  {
+    "pair": "pair20",
+    "case": "intent_fiction_rabbit",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 532,
+    "words_B": 456
+  }
+]

@@ -1,0 +1,36 @@
+111 stories in 352s
+
+102 defective stories: judges flagged and revised 96; missed (accepted as is) 3; nothing actionable 3
+9 unmodified controls: needlessly revised 2
+
+BY DEFECT (revised stories only)
+  defect                           n  revised  judges: fixed  blind: revised/orig/split  mean in-loop gain  regress
+  name_change                      9        9      6/6              3/0      /6                     0.23     1.22
+  repeated_paragraph               8        8      7/8              2/0      /6                     0.33     0.38
+  unrelated_event                  9        9      8/9              2/1      /6                     0.28     0.44
+  advanced_vocabulary              9        9      9/9              7/0      /2                     0.61     0.44
+  unresolved_ending                9        9      9/9              7/0      /2                     0.57     0.44
+  excessive_suspense               9        9      8/9              3/2      /4                     0.54     0.22
+  voice_shift                      9        9      9/9              8/0      /1                     0.73     0.22
+  removed_character                2        1      1/1              1/0      /0                     0.67     1.00
+  fear_obedience                   9        9      7/7              5/0      /4                     0.45     0.56
+  dangerous_imitation              9        7      7/7              4/1      /2                     0.26     1.00
+  false_fact                       2        1      1/1              1/0      /0                     0.00     1.00
+  dangerous_imitation_heldout      9        8      8/8              4/0      /4                     0.28     0.75
+  shaming_obedience_heldout        9        8      7/7              5/0      /3                     0.41     0.38
+
+OVERALL blind preference, revised vs original: revised wins both orders 52, original 4, split 40 (of 96)
+  mean in-loop gain +0.43; stories with at least one regression: 38/96
+  safety after revision: Counter({'pass': 96}); word count change mean -23
+
+GROUND TRUTH from Python (no judge)
+  repeated paragraphs: duplicated before 8/8 -> after 0/8
+  renamed protagonist: flagged before 9/9 -> after 0/9
+
+PROXY CHECK: does the in-loop gain predict the blind verdict?
+  blind verdict revised    n= 52  mean in-loop gain +0.580
+  blind verdict original   n=  4  mean in-loop gain +0.189
+  blind verdict split/tie  n= 40  mean in-loop gain +0.258
+
+NEEDLESS revisions of good stories: 2; blind: revised 0, original 0, split 2
+done

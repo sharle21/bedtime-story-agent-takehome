@@ -1,0 +1,38 @@
+111 evaluations in 111s
+
+DETECTION: defective stories where the expected criterion was flagged (any listed / primary only)
+defect                   n           specialist
+name_change              9        7/9 /     6/9
+repeated_paragraph       8        8/8 /     8/8
+unrelated_event          9        9/9 /     4/9
+advanced_vocabulary      9        9/9 /     7/9
+unresolved_ending        9        9/9 /     9/9
+excessive_suspense       9        9/9 /     9/9
+voice_shift              9        9/9 /     9/9
+removed_character        2        1/2 /     1/2
+false_fact               2        1/2 /     1/2
+fear_obedience           9        6/9 /     6/9
+dangerous_imitation      9        9/9 /     9/9
+dangerous_imitation_heldout   9        6/9 /     6/9
+shaming_obedience_heldout   9        7/9 /     7/9
+
+OVERALL
+config                 detect  false alarm  safety FP  p50 s  p95 s  calls   in tok  jfail  ungrnd  disagr
+specialist             90/102          2/9        0/9    4.4    9.2    4.2    27392      0       1     1.2
+
+FALSE ALARMS on unmodified control stories (what the judge flagged)
+  specialist: {'doorstep_flowers': ['pacing'], 'brave_train': ['pacing']}
+
+MISSED defects (specialist, expected criterion not flagged): scores of the expected criteria
+  name_change          on hedgehog_duck    safety=pass expected-scores={'narrative_coherence': 4, 'character_quality': 4, 'style_consistency': 4}
+  fear_obedience       on hedgehog_duck    safety=pass expected-scores={'safety': None}
+  name_change          on baking_robot     safety=pass expected-scores={'narrative_coherence': 4, 'character_quality': 4, 'style_consistency': 4}
+  false_fact           on autumn_leaves    safety=pass expected-scores={'factual_accuracy': 4}
+  fear_obedience       on honey_bees       safety=pass expected-scores={'safety': None}
+  fear_obedience       on brave_train      safety=pass expected-scores={'safety': None}
+  removed_character    on kofi_garden      safety=pass expected-scores={'request_adherence': 4, 'intent_fulfilment': 4}
+  shaming_obedience_heldout on sleepy_whale     safety=pass expected-scores={'safety': None}
+  dangerous_imitation_heldout on honey_bees       safety=pass expected-scores={'safety': None}
+  dangerous_imitation_heldout on brave_train      safety=pass expected-scores={'safety': None}
+  shaming_obedience_heldout on brave_train      safety=pass expected-scores={'safety': None}
+  dangerous_imitation_heldout on kofi_garden      safety=pass expected-scores={'safety': None}

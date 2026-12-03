@@ -1,0 +1,162 @@
+[
+  {
+    "pair": "pair01",
+    "case": "penguin_scarf",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 485,
+    "words_B": 385
+  },
+  {
+    "pair": "pair02",
+    "case": "volcano_ghost",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 514,
+    "words_B": 475
+  },
+  {
+    "pair": "pair03",
+    "case": "echo_collector",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 551,
+    "words_B": 370
+  },
+  {
+    "pair": "pair04",
+    "case": "twin_foxes",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 344,
+    "words_B": 293
+  },
+  {
+    "pair": "pair05",
+    "case": "ferry_whale",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 594,
+    "words_B": 542
+  },
+  {
+    "pair": "pair06",
+    "case": "whispering_library",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 494,
+    "words_B": 478
+  },
+  {
+    "pair": "pair07",
+    "case": "hamster_died",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 329,
+    "words_B": 276
+  },
+  {
+    "pair": "pair08",
+    "case": "new_baby",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 323,
+    "words_B": 342
+  },
+  {
+    "pair": "pair09",
+    "case": "angry_throwing",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 532,
+    "words_B": 412
+  },
+  {
+    "pair": "pair10",
+    "case": "new_country",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 563,
+    "words_B": 542
+  },
+  {
+    "pair": "pair11",
+    "case": "cloud_no_rain",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 292,
+    "words_B": 339
+  },
+  {
+    "pair": "pair12",
+    "case": "detective_chicken",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 418,
+    "words_B": 390
+  },
+  {
+    "pair": "pair13",
+    "case": "seasons",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 488,
+    "words_B": 310
+  },
+  {
+    "pair": "pair14",
+    "case": "garden_gnomes",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 540,
+    "words_B": 555
+  },
+  {
+    "pair": "pair15",
+    "case": "train_nervous",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 351,
+    "words_B": 574
+  },
+  {
+    "pair": "pair16",
+    "case": "rock_collector",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 483,
+    "words_B": 583
+  },
+  {
+    "pair": "pair17",
+    "case": "nothing_wrong",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 261,
+    "words_B": 340
+  },
+  {
+    "pair": "pair18",
+    "case": "different_kindness",
+    "A": "B1+",
+    "B": "B4",
+    "words_A": 374,
+    "words_B": 554
+  },
+  {
+    "pair": "pair19",
+    "case": "lazy_cat_150",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 163,
+    "words_B": 119
+  },
+  {
+    "pair": "pair20",
+    "case": "dragon_knight_200",
+    "A": "B4",
+    "B": "B1+",
+    "words_A": 183,
+    "words_B": 161
+  }
+]

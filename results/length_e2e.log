@@ -1,0 +1,14 @@
+couple_sentences   success   rule qualitative [21.25, 51.75] words 99 within False revisions 1
+one_page           success   rule qualitative [204.0, 345.0] words 344 within True revisions 0
+under_minute       success   rule qualitative [85.0, 149.5] words 130 within True revisions 1
+paragraph          success   rule qualitative [68.0, 138.0] words 150 within False revisions 1
+five_minutes       success   rule qualitative [467.5, 805.0] words 662 within True revisions 0
+two_pages_max      success   rule strict      [200, 550] words 463 within True revisions 0
+three_sentences    success   rule strict      [40, 70] words 69 within True revisions 2
+ctl_long_neck      success   rule profile     [255.0, 575.0] words 499 within True revisions 0
+ctl_short_temper   success   rule profile     [255.0, 575.0] words 494 within True revisions 0
+ctl_slow_sloth     success   rule profile     [255.0, 575.0] words 525 within True revisions 0
+ctl_plain          success   rule profile     [255.0, 575.0] words 696 within False revisions 1
+
+length requests met: 5/7; controls within the age range: 3/4
+wrote results/length_e2e.json

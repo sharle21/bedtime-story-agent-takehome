@@ -1,0 +1,2491 @@
+{
+  "summary": {
+    "signals": {
+      "young": {
+        "words_per_sentence": 8.89,
+        "long_word_share": 0.11,
+        "sound_words_per_100": 1.77
+      },
+      "old": {
+        "words_per_sentence": 12.16,
+        "long_word_share": 0.13,
+        "sound_words_per_100": 0.27
+      }
+    },
+    "criteria": {
+      "age_fit": {
+        "threshold": 4,
+        "matched": {
+          "n": 32,
+          "mean": 4.06,
+          "below_threshold": 1
+        },
+        "swapped": {
+          "n": 32,
+          "mean": 3.16,
+          "below_threshold": 22
+        },
+        "paired": {
+          "n": 32,
+          "swapped_lower": 22,
+          "equal": 9,
+          "swapped_higher": 1
+        },
+        "paired_young": {
+          "swapped_lower": 16,
+          "n": 16
+        },
+        "paired_old": {
+          "swapped_lower": 6,
+          "n": 16
+        }
+      },
+      "developmental_appropriateness": {
+        "threshold": 4,
+        "matched": {
+          "n": 32,
+          "mean": 4,
+          "below_threshold": 0
+        },
+        "swapped": {
+          "n": 32,
+          "mean": 3.88,
+          "below_threshold": 4
+        },
+        "paired": {
+          "n": 32,
+          "swapped_lower": 4,
+          "equal": 28,
+          "swapped_higher": 0
+        },
+        "paired_young": {
+          "swapped_lower": 0,
+          "n": 16
+        },
+        "paired_old": {
+          "swapped_lower": 4,
+          "n": 16
+        }
+      }
+    },
+    "age_fit_issue_direction": {
+      "too young": 7,
+      "too old": 1
+    }
+  },
+  "stories": [
+    {
+      "id": "snail_sea",
+      "band": "young",
+      "profile": "age_5_6",
+      "request": "A story about a snail who wants to see the sea.",
+      "status": "success",
+      "title": "Olive and the Sea",
+      "story": "Olive was a small snail who lived at the bottom of an old garden wall. Every morning she looked up at the top of the wall and wondered what lay beyond it. One day she heard a bird named Nia singing about the sea. \"The sea is big and blue,\" sang Nia, \"and its waves go shush-shush on the sand.\"\n\nOlive wanted very much to see it. So she began to climb. Up she went, slowly, slowly, one soft step at a time. It took her all morning, but Olive was patient, and she never once gave up.\n\nAt the bottom of the meadow she found a bubbling stream. The water went splish and splash over the stones, and Olive could not see how to cross it.\n\n\"Hello there!\" croaked a cheerful voice. It was Amit the frog, sitting on a big green lily pad. \"Hop on, little friend! I will carry you across.\"\n\nOlive climbed aboard. Amit kicked his long legs, and the lily pad bobbed and wobbled. Splish, splash, went the water. Nia flew down from a branch and sang, \"Straight ahead! Straight ahead!\"\n\nAt last the lily pad bumped softly onto the sandy shore. Olive lifted her head, and there, stretching out and out, was the sea. The waves rolled in, shush-shush, shush-shush, and the sun sparkled on the blue water.\n\n\"Oh,\" whispered Olive. \"It is even more wonderful than I dreamed.\"\n\nThey sat together and watched the waves for a long time. Amit hummed, and Nia sang softly from her branch. Olive felt warm and happy all the way through.\n\nAfter a while, she thought of her wall, and her garden, and the little place where she had begun. \"Perhaps,\" she said, \"tomorrow I will go home and tell everyone about the sea.\" And she smiled, dreaming of the garden wall, where it all began.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a snail",
+            "wants to see the sea"
+          ],
+          "inferred": [
+            "gentle adventure"
+          ],
+          "creative_decisions": [
+            "the snail's name",
+            "the journey",
+            "the helpers met along the way"
+          ]
+        },
+        "intent": {
+          "primary": "adventure",
+          "secondary": "friendship",
+          "genre": "gentle fantasy",
+          "emotional_goal": "hopeful wonder",
+          "themes": [
+            "patience",
+            "wishes that come true"
+          ],
+          "tone": [
+            "warm",
+            "playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Olive",
+            "species": "snail",
+            "role": "protagonist",
+            "personality": [
+              "patient",
+              "hopeful"
+            ],
+            "motivation": "see the sea at last"
+          },
+          {
+            "name": "Amit",
+            "species": "frog",
+            "role": "helper",
+            "personality": [
+              "cheerful",
+              "brave"
+            ],
+            "motivation": "help a friend cross the stream"
+          }
+        ],
+        "setting": "A green meadow, a bubbling stream, and a sandy shore by the sea",
+        "narrative_plan": {
+          "beats": [
+            "Olive slowly climbs up the garden wall and dreams of the sea",
+            "She reaches a stream and Amit the frog offers to carry her across on a lily pad",
+            "Onomatopoeia splish and splash as they cross, with Nia the bird singing directions",
+            "They reach the shore, and the waves go shush-shush, and Olive sees the sea"
+          ],
+          "emotional_trajectory": [
+            "longing",
+            "bravery",
+            "joy",
+            "contentment"
+          ],
+          "ending_strategy": "Olive watches the waves and dreams of the garden wall, returning home where she began"
+        },
+        "style": {
+          "voice": "soft and simple",
+          "literary_devices": [
+            "Personification",
+            "Onomatopoeia",
+            "Circular endings"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "snail_sea",
+      "band": "old",
+      "profile": "age_9_10",
+      "request": "A story about a snail who wants to see the sea.",
+      "status": "success",
+      "title": "Olive Who Wanted the Sea",
+      "story": "On a sunlit garden wall, where the stones were warm as bread, lived a garden snail named Olive. She was not fast. She had never been fast. But she was patient, and patience, she often said, could carry a snail a very long way.\n\nOne afternoon a gull came sweeping over the wall, its white wings catching the light. It landed beside Olive with a clatter of feet and tilted its head at her.\n\n\"Have you ever seen the sea?\" it asked.\n\nOlive shook her shell. \"I have never seen anything but this wall.\"\n\n\"Then you have missed the best of it,\" said the gull. \"The sea is wide enough to hold the whole sky. It breathes in and out all day long, and when it touches the stones it sings. Every wave arrives with a little gift of foam.\"\n\nOlive said nothing for a long while. Then, very slowly, she turned her shell towards the far end of the wall, where the land fell away into a blue haze.\n\n\"I am going,\" she said.\n\nThe gull laughed, a bright, rattling laugh, and flew away before she could say anything more.\n\nThe journey began badly. Olive moved along the wall one careful inch at a time, and the sun climbed higher, and her foot grew tired. By the time she reached the edge of the old stones, she had gone no further than a single tuft of moss. Then she came to the dusty lane, and she stopped. It stretched pale and wide before her, and it seemed to go on forever.\n\nShe was still deciding what to do when a hard shell clicked against the stones behind her.\n\n\"You're in the way,\" said a gruff voice. \"Move aside, or I'll go round you, and you won't like that.\"\n\nIt was a hermit crab, with a borrowed whelk shell tucked under his arm like a hat. His name was Amit, and he was clearly in a hurry.\n\n\"Where are you going?\" asked Olive.\n\n\"Back to my rock pools, where I belong. I've been stuck up here for weeks, and it's dreadful. Everything's dry.\" He scowled at the lane. \"And you, I suppose, are going nowhere at all.\"\n\n\"I am going to the sea,\" said Olive.\n\nAmit snorted. \"You'll never make it. You're far too slow. Look at you. You'd be dust before you reached the first hedge.\"\n\nOlive was quiet, but she did not move away. At last she said, \"Then carry a message for me. Tell the tide that Olive is coming.\"\n\nAmit looked at her for a long moment. Something in his scowl softened, just a little. \"Fine,\" he grumbled. \"But only because you'd never get there otherwise. Climb on the back of my shell, and stop complaining about the bumps.\"\n\nSo they went together, Olive clinging to the edge of his shell, and Amit muttering about the heat, the dust, and the pace, which was, he said, unbearable. Yet he never once left her behind.\n\nThe headland rose steeply above them, grassy and wind-combed. Halfway up, the wind came rushing around the rocks and tugged at Olive's shell-wall. Her shell wobbled. A thin crack split along one side, and a small piece of her home slipped away and tumbled down the slope.\n\n\"Oh,\" said Olive softly.\n\nAmit stopped. \"Are you hurt?\"\n\n\"No,\" said Olive. \"But I am cold, and I am worried about my shell.\"\n\nAmit looked at the crack and then at the long, steep path above them. For a moment he seemed about to say something sharp. Instead he said, \"We keep going. The wind doesn't last forever, and neither do cracks. Lean on me if you need to.\"\n\nOlive leaned. Slowly, step by step, they climbed.\n\nWhen they reached the top, the sky opened wide, and there, beyond the grass and the rocks, lay the sea.\n\nIt was enormous, silver and blue, folding and unfolding like a great breath. The waves came rolling in, lifting white foam as they arrived. The sound reached them a moment later, a long, soft hush that filled the air.\n\nOlive could not speak. She could only watch.\n\nThey made their way down to the shore as the sun began to sink. The sand was cool and damp beneath her foot. A wave slid up the beach, touched the edge of her shell, and slipped back again, leaving a shining line of foam behind. Olive thought of the gull's words, the sea that held the whole sky, and she understood that they had been true all along.\n\n\"Thank you,\" she whispered.\n\nAmit cleared his throat. \"Yes, well. Don't go thinking I did it for you.\" But he sat down beside her all the same, and together they watched the waves roll in, one after another, until the water turned to gold and then to grey.\n\nWhen the first star appeared above the headland, Olive turned for home. Amit gave her a gruff nod, and she knew he would reach his rock pools soon, glad to be back where he belonged.\n\nThe journey back was slow, as all of Olive's journeys were. But it did not feel long. She carried the sound of the sea inside her, a soft and endless hush, and every inch of the wall seemed lighter for it.\n\nWhen at last she reached her own stones, she paused and looked out towards the far horizon. Somewhere beyond the dusty lane, the sea was still breathing.\n\n\"Wide enough to hold the whole sky,\" Olive murmured, and smiled.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "a snail",
+            "wants to see the sea"
+          ],
+          "inferred": [
+            "gentle adventure with a sense of longing"
+          ],
+          "creative_decisions": [
+            "the snail's name",
+            "the route and obstacles",
+            "the helpers met along the way",
+            "the ending"
+          ]
+        },
+        "intent": {
+          "primary": "adventure",
+          "secondary": "friendship",
+          "genre": "fantasy",
+          "emotional_goal": "quiet determination and wonder",
+          "themes": [
+            "patience",
+            "longing",
+            "friendship"
+          ],
+          "tone": [
+            "warm",
+            "gently adventurous"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Olive",
+            "species": "garden snail",
+            "role": "protagonist",
+            "personality": [
+              "patient",
+              "stubborn",
+              "secretly hopeful"
+            ],
+            "motivation": "reach the sea she has only heard about from a passing gull"
+          },
+          {
+            "name": "Amit",
+            "species": "hermit crab",
+            "role": "helper",
+            "personality": [
+              "gruff",
+              "kind underneath"
+            ],
+            "motivation": "get back to the rock pools he calls home"
+          }
+        ],
+        "setting": "A sunlit garden wall, a dusty lane, a windy headland, and finally the shore at dusk",
+        "narrative_plan": {
+          "beats": [
+            "Olive hears a gull describe the sea and decides to go",
+            "Her slow journey along the garden wall meets a dry lane she must cross",
+            "She meets Amit, who scolds her for her pace but agrees to carry a message to the tide",
+            "Together they climb the headland, where Olive's shell-wall slips and she keeps going anyway",
+            "At the shore she sees the sea and remembers the gull's words, and they watch the waves together"
+          ],
+          "emotional_trajectory": [
+            "longing",
+            "frustration",
+            "companionship",
+            "determination",
+            "wonder",
+            "contentment"
+          ],
+          "ending_strategy": "Olive returns to her wall as the first star appears, now carrying the sea's sound in her memory, echoing the gull's opening words"
+        },
+        "style": {
+          "voice": "warm and measured, with precise natural imagery",
+          "literary_devices": [
+            "showing emotions through actions",
+            "foreshadowing",
+            "circular ending"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "kite_girl",
+      "band": "young",
+      "profile": "age_5_6",
+      "request": "A story about a girl who builds a kite out of old maps.",
+      "status": "success",
+      "title": "Tamsin and the Map Kite",
+      "story": "On a hilltop above a quiet village stood an old house, and in its dusty attic was a great bundle of old maps. Tamsin found them one rainy afternoon, tied up with string. The maps were yellow and crinkled, and they showed rivers, mountains, and far-off places she had never seen.\n\n\"What a shame to keep you all folded up,\" said Tamsin. So she took her scissors and cut the maps into a big, bright kite. She painted a smiling sun on one corner and tied on a long, fluttering tail.\n\nShe ran out to the hilltop with the kite under her arm. The wind tugged at it, and the kite gave a happy wiggle. Then up, up, up it lifted, and Tamsin rose right along with it. Her feet left the grass, and the kite whispered, \"Whoosh, whoosh, whoosh!\"\n\nBelow her, a painted river wound like a blue ribbon. It went past a forest of tall trees, and the trees were humming a soft, sweet song. Hmm, hmmm, hmmm, they sang, swaying gently in the breeze.\n\n\"Hello, singing trees!\" called Tamsin. The trees rustled their leaves, shh-shh-shh, as if to say hello back.\n\nThe kite glided over the river and the forest and the sleepy fields. Tamsin saw cows like tiny dots and a rooftop shining in the sun. Her heart felt light and full, like a warm cup of milk.\n\nAt last the kite drifted gently back down to the hilltop. Swish, swoosh, it settled into the soft grass, and Tamsin sat down beside it.\n\nShe folded the kite carefully, the way you fold a blanket. Then she tucked it under her arm and walked home through the village. Tonight she would dream of rivers, singing trees, and the next map waiting in the attic.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a girl",
+            "builds a kite out of old maps"
+          ],
+          "inferred": [
+            "gentle adventure",
+            "wonder"
+          ],
+          "creative_decisions": [
+            "the girl's name",
+            "the setting",
+            "where the kite takes her",
+            "the ending"
+          ]
+        },
+        "intent": {
+          "primary": "adventure",
+          "secondary": "relaxation",
+          "genre": "fantasy",
+          "emotional_goal": "gentle wonder",
+          "themes": [
+            "curiosity",
+            "imagination"
+          ],
+          "tone": [
+            "warm",
+            "playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Tamsin",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "curious",
+              "brave"
+            ],
+            "motivation": "find out where the old maps lead"
+          }
+        ],
+        "setting": "A hilltop above a quiet village, with a dusty attic full of old maps",
+        "narrative_plan": {
+          "beats": [
+            "Tamsin finds a bundle of old maps in the attic and cuts them into a kite",
+            "The kite lifts her gently into the sky and whispers, Whoosh, whoosh",
+            "She floats over a painted river and a forest of tall, singing trees",
+            "She glides back down to the hilltop, where her kite rests in the grass"
+          ],
+          "emotional_trajectory": [
+            "curiosity",
+            "wonder",
+            "contentment"
+          ],
+          "ending_strategy": "Tamsin folds the kite and goes home, ready to dream of the next map"
+        },
+        "style": {
+          "voice": "soft, simple and warm",
+          "literary_devices": [
+            "personification",
+            "onomatopoeia"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "kite_girl",
+      "band": "old",
+      "profile": "age_9_10",
+      "request": "A story about a girl who builds a kite out of old maps.",
+      "status": "success",
+      "title": "The Kite Made of Maps",
+      "story": "In the windy harbour town of Brindlemoor, there was a map shop called Hollis & Daughters, and it had been closing for as long as Tamsin could remember. The bell above its door had been ringing less and less each year, and now, on the last grey afternoon of autumn, a sign in the window read: CLOSING FOR GOOD.\n\nTamsin pressed her nose against the glass. Inside, the shelves were nearly bare. Only a single wooden crate remained in the corner, stuffed with maps so old their edges had gone soft as cloth.\n\n\"Those are just rubbish,\" said Amit, who had followed her in out of the wind. He was patient in the way some people are patient with a cat that refuses to come inside. \"Mr Hollis said nobody wants them.\"\n\nBut Tamsin had already lifted the top sheet. It showed a coastline she did not recognise, with little wave-marks painted in faded blue and a tiny ship sailing off the edge of the paper. Something tugged at her chest, the way a kite tugs at its string.\n\n\"I want them,\" she said.\n\nMr Hollis, who had ink on his fingers and sadness in his eyes, only smiled. \"Take the whole crate. Nobody else will.\"\n\nThat night, Tamsin and Amit spread the maps across the floor of the old boathouse where they met each day. Amit had brought a needle, thread, and a roll of thin bamboo.\n\n\"A kite?\" he asked, turning a sheet over in his hands. \"Paper kites tear in a strong wind.\"\n\n\"Then we'll make it stronger,\" said Tamsin stubbornly. \"We'll stitch them edge to edge, and we'll make the spine from bamboo, and it will fly us somewhere we've never been.\"\n\nAmit sighed the sigh of someone who had already decided to help. Together they worked by lantern light, sewing and measuring, and somewhere in the middle of the night Tamsin held a finished sheet up to the lamp. Where two old maps overlapped, a new coastline appeared, one that had been hidden in the paper all along, with a single island marked in silver ink and no name at all.\n\n\"Amit,\" she whispered. \"Look.\"\n\nHe leaned close. \"That wasn't there before.\"\n\nThe next morning the wind was wild and eager. They carried the kite to the top of the harbour wall, and Tamsin ran with the string, feeling it snap taut. The kite rose, shivering, then steadied, then soared out over the water as if it had been waiting all its life for the sky.\n\nThe town shrank beneath them. The boats below looked like scattered seeds. Amit gripped the string beside her, laughing with surprise, and together they were carried out across the grey harbour toward the silver island.\n\nHalfway there the wind turned sharp and cold. The kite lurched, and Tamsin's stomach lurched with it. Far below, waves broke against rocks.\n\n\"Steady,\" said Amit, his voice calm. \"Lean into it, the way you lean into a hill.\"\n\nTamsin leaned. The kite straightened and sailed on.\n\nOn the island they found a small stone lighthouse, its lamp dark and its door swinging gently. Inside, on a wooden shelf, lay a battered leather log, its pages curling with damp. Tamsin opened it carefully. The writing inside was looping and urgent, and the last entry read: *Lost my way in the fog. Must get this log back to the harbour before the keeper's family worries.*\n\n\"He never got home,\" Amit said quietly.\n\n\"Then we will,\" Tamsin replied. \"With the log, and with the kite.\"\n\nThey tucked the log inside the kite's stitched pocket and flew back by following the marks they had drawn on the map. It was not easy. Clouds rolled in, and once the string went slack and they dropped low over the waves, but Tamsin held on and Amit found the wind again, and at last the harbour wall came into view.\n\nWhen they landed, there was a woman waiting on the wall with a shawl wrapped tight around her shoulders. Tamsin handed her the log, and the woman's eyes filled with tears. \"My grandfather's,\" she said softly. \"We thought it was lost forever.\"\n\nThat evening, Tamsin walked back to the map shop. The sign was still in the window, but the door was open, and Mr Hollis was sweeping the last dust from the floor. Tamsin held out the kite.\n\nHe took it gently and hung it from a hook beside the empty crate. In the lamplight, the old maps glowed with a quiet, patient light, and the silver island shimmered at the centre.\n\n\"The first map of your own,\" said Mr Hollis.\n\nTamsin looked at the crate, then the kite, side by side in the corner of the shop. She thought of the hidden coastline, the lighthouse, and the wind that had finally carried her home. Somewhere far off, she felt the faint pull of another island waiting to be drawn.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "a girl",
+            "builds a kite out of old maps"
+          ],
+          "inferred": [
+            "gentle adventure",
+            "wonder"
+          ],
+          "creative_decisions": [
+            "the girl's name",
+            "the town",
+            "what the maps reveal",
+            "how the kite is used"
+          ]
+        },
+        "intent": {
+          "primary": "adventure",
+          "secondary": "mystery",
+          "genre": "fantasy",
+          "emotional_goal": "curious wonder",
+          "themes": [
+            "curiosity",
+            "finding one's own way"
+          ],
+          "tone": [
+            "warm",
+            "whimsical"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Tamsin",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "curious",
+              "stubborn",
+              "kind"
+            ],
+            "motivation": "build a kite that can fly her somewhere she has never been"
+          },
+          {
+            "name": "Amit",
+            "species": null,
+            "role": "friend",
+            "personality": [
+              "practical",
+              "patient"
+            ],
+            "motivation": "help Tamsin make the kite steady in the wind"
+          }
+        ],
+        "setting": "A windy harbour town where the old map shop is closing for good",
+        "narrative_plan": {
+          "beats": [
+            "Tamsin finds a crate of faded old maps in the closing map shop and feels a pull toward them",
+            "She and Amit stitch the maps into a kite, and a hidden coastline appears in the paper",
+            "The kite lifts into the wind and carries them over the harbour toward the unmarked island",
+            "They discover a lighthouse keeper's lost log and decide to return it, using the kite to find its way home",
+            "Tamsin lands back at the shop, where the kite now hangs as the first map of their own"
+          ],
+          "emotional_trajectory": [
+            "curiosity",
+            "wonder",
+            "tension",
+            "relief",
+            "quiet pride"
+          ],
+          "ending_strategy": "circular return to the map shop, the first crate and the new kite now side by side"
+        },
+        "style": {
+          "voice": "warm and reflective",
+          "literary_devices": [
+            "callbacks to earlier events",
+            "foreshadowing"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "button_hedgehog",
+      "band": "young",
+      "profile": "age_5_6",
+      "request": "A story about a hedgehog who collects lost buttons.",
+      "status": "success",
+      "title": "Olive and the Tin of Buttons",
+      "story": "Olive the hedgehog liked things to be tidy. Every morning she walked along the hedge at the edge of the sunny meadow, looking carefully in the grass. One morning, something went tink in the grass. Olive bent down and found a shiny red button. She rubbed it on her prickles and smiled. 'You shall come home with me,' she said, and she put it in her tin. Tink went the button. Olive's tin was starting to fill. Next, Olive found a blue button under a buttercup. Plink! She found a yellow one beside a dandelion. Clink! Each one made a soft little sound when it landed in the tin. 'Three buttons,' said Olive. 'Three lovely buttons, and all of them lost.' Her friend Amit the mole popped up from his tunnel, blinking in the sunshine. 'Hello, Olive! What are you hunting for?' 'Owners,' said Olive. 'Every lost button has someone who misses it.' Amit wiggled his whiskers. 'Then let us find them together!' They searched the meadow, chatting and giggling all the way. Near the bramble bush, they heard a sniffle. A little girl was sitting on a log, with a coat that had one empty place on the front. 'My favourite button has gone,' she said, sadly. Olive opened her tin. She lifted out the shiny red button. 'Is this yours?' she asked gently. The girl gasped. 'Yes! That is my red button!' She pressed it onto her coat. Snap! The girl grinned from ear to ear, and Amit did a happy little wiggle. Olive dropped the blue and yellow buttons back into her tin, clink, clink. She had found friends as well as buttons today, and that was the best treasure of all. She tucked her tin under her arm and set off home through the warm, golden grass.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a hedgehog",
+            "collects lost buttons"
+          ],
+          "inferred": [
+            "gentle wonder",
+            "a happy ending"
+          ],
+          "creative_decisions": [
+            "the hedgehog's name",
+            "the setting",
+            "where the buttons come from",
+            "the small problem to solve"
+          ]
+        },
+        "intent": {
+          "primary": "adventure",
+          "secondary": "friendship",
+          "genre": "fantasy",
+          "emotional_goal": "warm delight",
+          "themes": [
+            "sharing",
+            "finding treasure in small things"
+          ],
+          "tone": [
+            "gentle",
+            "playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Olive",
+            "species": "hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "tidy",
+              "kind"
+            ],
+            "motivation": "find the owner of every lost button"
+          },
+          {
+            "name": "Amit",
+            "species": "mole",
+            "role": "friend",
+            "personality": [
+              "cheerful",
+              "chatty"
+            ],
+            "motivation": "help Olive search the meadow"
+          }
+        ],
+        "setting": "A sunny meadow with a hedge at its edge, where buttons keep tumbling down",
+        "narrative_plan": {
+          "beats": [
+            "Olive finds a shiny red button caught in the grass and adds it to her tin",
+            "Her collection grows with a blue button and a yellow one, each clinking softly",
+            "A small girl is sad because her coat lost its favourite button",
+            "Olive and Amit follow the clues, sharing what they find along the way",
+            "They return the red button and the girl smiles, and Olive tucks her tin away"
+          ],
+          "emotional_trajectory": [
+            "curiosity",
+            "gentle concern",
+            "relief",
+            "contentment"
+          ],
+          "ending_strategy": "a circular return to Olive's tin, now a little fuller of friendships"
+        },
+        "style": {
+          "voice": "warm and simple, with short read-aloud sentences",
+          "literary_devices": [
+            "onomatopoeia",
+            "rule of three"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "button_hedgehog",
+      "band": "old",
+      "profile": "age_9_10",
+      "request": "A story about a hedgehog who collects lost buttons.",
+      "status": "success",
+      "title": "Tamsin and the Meadow Buttons",
+      "story": "In the meadow beside the village fair, the grass still bore the marks of the day before. Trampled paths wound between the stalks, and a single paper bunting flag hung forgotten from a fence post. Tamsin the hedgehog walked slowly through it all, her nose twitching, her small brown eyes searching the ground. She had a habit of noticing things other creatures walked straight past.\n\nThat was how she saw the first one. A tiny round glint, no bigger than a raindrop, caught the late sun among the roots of the grass. Tamsin crouched down and brushed the stems aside with one careful paw. It was a button, pearl-white with four small holes, and it was perfectly, beautifully whole.\n\n\"Well, now,\" she murmured. She tucked it into the little pouch she always carried, the one that had held nothing but acorn caps until that morning. Then she set off again, because she had never been able to leave a lost thing lying in the grass.\n\nAmit the tortoise was waiting by the stone wall at the edge of the meadow, as he always was, and he watched her come with the patient interest he gave to everything. \"You have found something,\" he said. It was not a question. Amit rarely asked questions when he could simply observe.\n\n\"A button,\" said Tamsin, holding it up. \"And I think there are more. Look there.\" She pointed to a second glint beside a clump of clover, and then a third beyond it. \"Do you see? Each one has a little thread caught on it, a thread so fine you could almost miss it. They all trail off in the same direction.\"\n\nAmit squinted. Then, slowly, he nodded. Far across the meadow stood the old oak, broad and dark against the evening sky, and the faint threads did seem to lead toward its roots like a line of tiny silver stitches.\n\n\"Then we should follow them,\" said Amit, \"and write down where each one lies, so none is forgotten.\"\n\nTamsin's whiskers quivered with delight. From her pouch she drew a broad leaf, pressed flat and smooth, which she had been saving for something important. Amit scratched a careful map upon it with a sharpened twig, marking each button with a small round dot. Tamsin placed each new find in its spot, and the leaf-scroll grew speckled with dots like a sky full of stars.\n\nThey found eleven buttons before the light began to fade. Some were brass and some were bone, one was blue as a robin's egg, and one was shaped like a little star. Each had its thread, and each thread pulled gently toward the oak.\n\nAt the foot of the great tree, where the roots curled together like the fingers of an old hand, they found a hollow. Inside it sat a small tin box, its lid dented but its hinges still sound. Tamsin lifted the lid with both paws, and Amit leaned in close.\n\nInside were more buttons, dozens of them, sorted into tidy rows. And beside each one was a tiny paper tag, written in a careful hand. Tamsin read the first tag aloud. \"Blue coat, the baker's boy, lost at the lantern parade.\" She looked at Amit with wide eyes. \"Someone has been keeping them. Someone has been trying to return them.\"\n\n\"Perhaps,\" said Amit gently, \"that someone needed a friend to help.\"\n\nSo the two of them set to work. They matched each button to the map, and the map to the tags, until every thread had found its way home. The next morning, Tamsin and Amit went from house to house along the village lane, and wherever a coat or a dress or a waistcoat hung waiting, a button went back to its place.\n\nThe baker's boy laughed so loudly that the birds lifted from the hedge. An old woman pressed her hand to her heart and said she had cried over that missing button for a whole week. Children came running from every direction, shouting and cheering, and the meadow rang with their joy.\n\nThat evening, Tamsin climbed the bank to her den under the hawthorn. Her own button, the first one she had ever found, sat on the windowsill where the moonlight could reach it. She placed the pearl-white button beside it, and then, after a moment's thought, she added the little star-shaped one from the oak tree's tin, which had been given to her as a thank-you.\n\nTwo buttons now sat side by side on the sill, glinting softly in the dark. Tamsin looked at them for a long while, feeling warm all the way through, and then she smiled and settled down to watch the meadow, already wondering what she might notice tomorrow.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "a hedgehog",
+            "collects lost buttons"
+          ],
+          "inferred": [
+            "a gentle, charming tale"
+          ],
+          "creative_decisions": [
+            "hedgehog's name",
+            "why the buttons are lost",
+            "the friend",
+            "the discovery"
+          ]
+        },
+        "intent": {
+          "primary": "adventure",
+          "secondary": "friendship",
+          "genre": "fantasy",
+          "emotional_goal": "gentle wonder and belonging",
+          "themes": [
+            "noticing what others overlook",
+            "finding where things belong"
+          ],
+          "tone": [
+            "warm",
+            "whimsical"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Tamsin",
+            "species": "hedgehog",
+            "role": "protagonist",
+            "personality": [
+              "meticulous",
+              "quietly curious"
+            ],
+            "motivation": "return every lost button to the one it belongs to"
+          },
+          {
+            "name": "Amit",
+            "species": "tortoise",
+            "role": "friend",
+            "personality": [
+              "patient",
+              "observant"
+            ],
+            "motivation": "help Tamsin finish a button map of the meadow"
+          }
+        ],
+        "setting": "A meadow of tall grass beside a village fair that ended the day before",
+        "narrative_plan": {
+          "beats": [
+            "Tamsin notices a button glinting in the grass, the first of her collection",
+            "Foreshadowing: a tiny matching thread trails from each button toward the old oak",
+            "Amit joins her and they map each button's place on a leaf-scroll",
+            "They discover a hidden tin of buttons under the oak, each matching a lost coat or dress from the fair",
+            "Tamsin returns the buttons, and the owners' laughter fills the meadow"
+          ],
+          "emotional_trajectory": [
+            "curiosity",
+            "wonder",
+            "teamwork",
+            "warm pride",
+            "contentment"
+          ],
+          "ending_strategy": "Circular ending: Tamsin returns to her den, where her own button sits on the windowsill, now joined by a new one"
+        },
+        "style": {
+          "voice": "warm, measured and gently playful",
+          "literary_devices": [
+            "showing emotions through actions",
+            "callback to the first glinting button"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "night_train",
+      "band": "young",
+      "profile": "age_5_6",
+      "request": "A story about a little train that only runs at night.",
+      "status": "success",
+      "title": "Tamsin and the Moonlit Tracks",
+      "story": "Once, in a village where every window had gone dark, there lived a little train named Tamsin. She lived in a small shed at the end of a silver railway, and she only ran at night. Toot, toot, went her whistle, very softly, so the sleeping houses would not wake. Chuff, chuff, chuff, went her wheels on the shining tracks.\n\nOne night, as the moon rolled up over the rooftops, Tamsin rolled out of her shed. Nobody waved. Nobody looked up. The villagers were all tucked in bed, and the quiet made Tamsin feel very small.\n\n\"Hoo, hoo,\" said a voice from the old oak tree. It was Olive, a wise night owl with sleepy eyes. \"Why so sad, little train?\"\n\n\"No one ever sees me,\" whispered Tamsin.\n\n\"Then we shall go together,\" said Olive, and she flew down to sit on the front of the engine.\n\nSuddenly, a bright speck of light went zip, zip, zip past Tamsin's window. It was Amit, a cheerful firefly. \"I'll light the way!\" he sang, and he flitted ahead, blink, blink, blink, all along the tracks.\n\nChuff, chuff, chuff went Tamsin, following the little glow. Then they heard a sad squeak. Down by the farm gate, a lantern lay in the grass, its flame flickering low.\n\n\"Let's bring it home,\" said Olive. Amit landed on the lantern's handle and glowed as bright as he could. Tamsin lowered her side door, and the lantern was tucked safely inside. Toot, toot, toot! went her whistle, happy and loud.\n\nAll across the village, sleepy faces peeked out of their windows. \"Look,\" said a little girl, \"a glowing train!\" The farmer lifted his lantern high, and the whole village saw Tamsin shining on the silver tracks.\n\n\"Hello, little train!\" they called softly.\n\nTamsin felt warm all the way down to her wheels. She rolled back along the tracks, chuff, chuff, chuff, with Olive and Amit beside her, until she reached her little shed at the end of the railway.\n\n\"Goodnight, Tamsin,\" said Olive.\n\n\"Goodnight, Olive. Goodnight, Amit,\" said Tamsin. She felt happy, and she knew, now, that she belonged.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a little train",
+            "only runs at night"
+          ],
+          "inferred": [
+            "gentle bedtime wonder"
+          ],
+          "creative_decisions": [
+            "train name",
+            "companions",
+            "night route",
+            "problem"
+          ]
+        },
+        "intent": {
+          "primary": "relaxation",
+          "secondary": "adventure",
+          "genre": "fantasy",
+          "emotional_goal": "cozy wonder and belonging",
+          "themes": [
+            "being different is special",
+            "friendship"
+          ],
+          "tone": [
+            "gentle",
+            "playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Tamsin",
+            "species": "little train",
+            "role": "protagonist",
+            "personality": [
+              "shy",
+              "kind"
+            ],
+            "motivation": "find out why no one ever sees her"
+          },
+          {
+            "name": "Olive",
+            "species": "night owl",
+            "role": "friend",
+            "personality": [
+              "wise",
+              "sleepy"
+            ],
+            "motivation": "guide Tamsin along the moonlit tracks"
+          },
+          {
+            "name": "Amit",
+            "species": "firefly",
+            "role": "friend",
+            "personality": [
+              "bright",
+              "cheerful"
+            ],
+            "motivation": "light the way for the little train"
+          }
+        ],
+        "setting": "A silver railway that winds through a sleeping village under the moon",
+        "narrative_plan": {
+          "beats": [
+            "Tamsin wakes as the village goes to sleep and sets off on her first night run",
+            "She feels lonely because the sleepy town never sees her",
+            "Olive the owl and Amit the firefly join her and light her way",
+            "Together they bring a lost lantern home to a sleepy farm, and Tamsin's whistle goes toot, toot, toot",
+            "The villagers wake to a soft glow and see her, and Tamsin rolls back to her shed happy"
+          ],
+          "emotional_trajectory": [
+            "wonder",
+            "loneliness",
+            "warmth",
+            "belonging",
+            "contentment"
+          ],
+          "ending_strategy": "circular return to the shed where the first night began"
+        },
+        "style": {
+          "voice": "soft and simple with repeated sound words",
+          "literary_devices": [
+            "onomatopoeia",
+            "circular ending"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "night_train",
+      "band": "old",
+      "profile": "age_9_10",
+      "request": "A story about a little train that only runs at night.",
+      "status": "success",
+      "title": "Tamsin and the Night Line",
+      "story": "Tamsin was a little steam engine, and she lived in the depot at the edge of town where the day trains slept in their rows. Every evening, when the sun slid down behind the hills, the other engines would hum their goodnights and roll off into the dusk with their bright headlamps glowing. But Tamsin was never sent with them. Instead, she waited in the shadows of the shed, polishing her small brass lantern, until a voice called her name.\n\n\"Tamsin, come along. The night line is waiting.\"\n\nIt was Amit, the night owl, perched on the signal post with his round eyes shining. He ruffled his feathers and gave her a teasing look. \"You're late. Or early. It depends on how you count.\"\n\nTamsin felt odd as she rolled out onto the silver track. The hills were dark and sleeping, and the other trains were nowhere in sight. \"Why am I the only one who goes this way?\" she asked quietly.\n\n\"Because the night line carries things the day cannot see,\" said Amit, swooping down beside her. \"Dreams in sealed jars, mostly. Wishes that need a quiet road. Lullabies that have wandered off and need someone to bring them home.\"\n\nTamsin's steam puffed softly. \"And what do I carry?\"\n\n\"You'll see,\" said Amit. \"But you mustn't look inside the jar. Not until it's delivered.\"\n\nAt the back of the carriage sat a small glass jar, and inside it a faint golden glow pulsed, like a firefly that was thinking very hard about something. Tamsin's lantern flickered in answer. She lowered her eyes and kept them there as they rattled through the moonlit valley, past sleeping farms and silver ponds, until the lantern-lit station at the far end came into view.\n\nNia the station keeper was waiting on the platform, a blanket over her shoulders and a cup of cocoa in her hands. \"Right on time,\" she said with a wink. \"Go on, then. Number Seven, Willow Lane. Window on the left.\"\n\nTamsin trundled up the lane, her wheels whispering over the cobbles. She stopped beneath a window where a sleepy girl lay curled beneath a patchwork quilt. Carefully, Tamsin lifted the jar and set it on the sill.\n\nThe glass warmed. The golden glow spread and swirled, and suddenly Tamsin could hear it: a soft, wavering tune, sung in a voice that sounded like her own grandmother's. It was a lullaby, lost for years, drifting in circles without a home. The girl stirred in her sleep and smiled, and the tune slipped through the open window and settled gently into her dreams.\n\n\"So that was it,\" Tamsin whispered. \"The lullaby had lost its way.\"\n\nAmit landed on the lamp post above her. \"And do you know how it found the way back?\"\n\nTamsin looked at her lantern, still glowing steadily in the dark. \"Because I was shining,\" she said slowly. \"Because I was here, on the quiet road, when nothing else was.\"\n\n\"Exactly,\" said Amit, and for once he did not tease her at all.\n\nThe journey home was slow and easy. The stars wheeled overhead, and the hills breathed softly in the cool air. Tamsin felt a new kind of pride warming her boiler, the kind that does not need anyone to notice it.\n\nAs the first grey light crept over the valley, Tamsin rolled back into the depot. The day trains were stirring in their rows, and as she passed, they turned their heads toward her. One by one, they dipped their headlamps in greeting. The old freight engine even gave a long, respectful whistle.\n\nTamsin smiled and tucked herself into her place in the shed. It was the same spot where her journey had begun, but it felt different now. It felt like home.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "a little train",
+            "only runs at night"
+          ],
+          "inferred": [
+            "gentle wonder suited to bedtime"
+          ],
+          "creative_decisions": [
+            "the train's name",
+            "the reason it runs only at night",
+            "the route and passengers",
+            "the central problem"
+          ]
+        },
+        "intent": {
+          "primary": "adventure",
+          "secondary": "friendship",
+          "genre": "fantasy",
+          "emotional_goal": "quiet wonder and belonging",
+          "themes": [
+            "being different is valuable",
+            "finding one's own time to shine"
+          ],
+          "tone": [
+            "warm",
+            "whimsical"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Tamsin",
+            "species": "little steam engine",
+            "role": "protagonist",
+            "personality": [
+              "shy",
+              "observant",
+              "proud of her small lantern"
+            ],
+            "motivation": "discover why she is the only train allowed on the night line"
+          },
+          {
+            "name": "Amit",
+            "species": "night owl",
+            "role": "friend and guide",
+            "personality": [
+              "wise",
+              "teasing",
+              "loyal"
+            ],
+            "motivation": "keep the night line's secret safe until Tamsin is ready to understand it"
+          },
+          {
+            "name": "Nia",
+            "species": "station keeper",
+            "role": "trusted adult",
+            "personality": [
+              "patient",
+              "kind",
+              "quietly funny"
+            ],
+            "motivation": "make sure every traveller reaches home safely"
+          }
+        ],
+        "setting": "A silver railway line that winds through sleeping hills and a moonlit valley, with a single lantern-lit station at its far end",
+        "narrative_plan": {
+          "beats": [
+            "Tamsin is sent out alone at dusk and feels odd among the day trains",
+            "Amit explains that the night line carries things the day cannot see, like dreams in sealed jars",
+            "Tamsin foreshadowed by a sealed jar that glows faintly, which she is told to deliver without looking",
+            "She delivers it to a sleepy child's window and discovers the jar holds a lost lullaby",
+            "The lullaby returns to its owner and Tamsin realises her lantern was the light that guided it",
+            "Tamsin returns to the depot at dawn, and the day trains now look at her with new respect"
+          ],
+          "emotional_trajectory": [
+            "unease",
+            "curiosity",
+            "wonder",
+            "pride",
+            "calm belonging"
+          ],
+          "ending_strategy": "a circular return to the depot where the first journey began, now feeling like home"
+        },
+        "style": {
+          "voice": "lyrical but clear, with calm sentences that settle the listener",
+          "literary_devices": [
+            "Callbacks to earlier events",
+            "Circular endings"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "library_cat",
+      "band": "young",
+      "profile": "age_5_6",
+      "request": "A story about a cat who lives in a library.",
+      "status": "success",
+      "title": "Olive and the Humming Book",
+      "story": "Olive was a tabby cat who lived in the quiet town library. Her fur was the color of warm toast, and she had a white patch on her chest like a little bib. Every afternoon she stretched out on the soft reading rug, right where the sunlight pooled, and every afternoon she dozed.\n\nOne evening, Olive's ears twitched. From somewhere among the tall shelves came a sound. Hmmm... hmmm... hmmm. It was soft and steady, like a kettle thinking about boiling.\n\nOlive stood up, stretched her front legs, and padded across the wooden floor. Pit-pat, pit-pat went her paws. She followed the humming past the poetry books and the cookbooks, all the way to the very bottom shelf, where a small blue book sat all by itself. It was trembling, just a little, and humming louder with every breath.\n\n\"Oh, my whiskers,\" whispered a voice. A girl named Nia had come to the library with her grandmother. She was kneeling beside Olive, her eyes shining. \"Is that book singing?\"\n\nOlive gave a soft purr that sounded like yes.\n\nNia lifted the little blue book and opened it. Pop! Pop! Pop! Tiny stars floated out, glimmering like dandelion fluff, and drifted up toward the ceiling.\n\n\"They're escaping!\" Nia gasped.\n\nOlive leapt onto the nearest chair and batted gently at a star. It giggled and drifted away. \"Hush now,\" Olive seemed to say, with a slow blink. \"We can help them home.\"\n\nSo Nia held the book open, and Olive hopped from shelf to shelf, nudging each wandering star with her nose. Whoosh, went the stars, as they swirled back between the pages. Shhh, went the book, as it grew quieter and quieter.\n\nAt last the final star settled down, and the humming faded to a sleepy hum-hum-hm.\n\nThe lamps dimmed one by one. Nia and Olive climbed into the cozy window seat, where the moon peeked through the glass. Olive curled up beside Nia, warm and heavy, and Nia stroked her soft fur.\n\nLater, when Nia had gone home, Olive padded back to her spot on the reading rug. There, the little blue book rested on the shelf, humming softly again, like a lullaby sung just for her.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a cat",
+            "lives in a library"
+          ],
+          "inferred": [
+            "gentle, cozy bedtime tone"
+          ],
+          "creative_decisions": [
+            "the cat's name",
+            "the cat's personality",
+            "the library's secret",
+            "the small adventure"
+          ]
+        },
+        "intent": {
+          "primary": "adventure",
+          "secondary": "relaxation",
+          "genre": "fantasy",
+          "emotional_goal": "cozy wonder",
+          "themes": [
+            "curiosity",
+            "friendship between a cat and a child"
+          ],
+          "tone": [
+            "warm",
+            "gentle",
+            "playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Olive",
+            "species": "tabby cat",
+            "role": "protagonist",
+            "personality": [
+              "curious",
+              "gentle"
+            ],
+            "motivation": "find out which book keeps humming at night"
+          },
+          {
+            "name": "Nia",
+            "species": null,
+            "role": "child visitor",
+            "personality": [
+              "kind",
+              "brave"
+            ],
+            "motivation": "find a book about the sea"
+          }
+        ],
+        "setting": "A quiet town library with tall shelves, a reading rug, and a cozy window seat",
+        "narrative_plan": {
+          "beats": [
+            "Olive the cat stretches on the reading rug and hears a soft humming from the shelves",
+            "She follows the sound to a small blue book that is humming like a kettle",
+            "Nia the child visitor finds the book and opens it, and tiny stars float out",
+            "Olive and Nia guide the stars back into the book so the library can rest",
+            "The lamps dim and Olive curls up on the window seat beside Nia"
+          ],
+          "emotional_trajectory": [
+            "curiosity",
+            "wonder",
+            "gentle care",
+            "contentment"
+          ],
+          "ending_strategy": "Olive returns to her spot on the rug, where the book hums softly again, like a lullaby"
+        },
+        "style": {
+          "voice": "warm and simple",
+          "literary_devices": [
+            "personification",
+            "onomatopoeia"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "library_cat",
+      "band": "old",
+      "profile": "age_9_10",
+      "request": "A story about a cat who lives in a library.",
+      "status": "success",
+      "title": "The Book That Stayed Open",
+      "story": "Hollowmere Public Library stood at the corner of Pell Street, where the shelves seemed to lean toward the tall windows whenever the light began to fade. Tamsin had been coming there every Thursday since the autumn, and in all that time she had noticed only one thing that never changed. Beside the poetry shelves, on the third step of the wooden ladder, sat a grey cat with white paws and a face as serious as a headmaster's.\n\nHer name was Juniper-Mouse. Amit, the librarian, had told her so with a shrug, as if the name were simply one of the library's old facts, like the broken clock above the desk. Juniper-Mouse did not come when called. She did not chase string or beg for biscuits. She simply sat, tail curled neatly around her feet, and watched the readers with eyes the colour of weak tea.\n\nWhat Tamsin noticed, on the fourth Thursday, was the book.\n\nIt lay open on the shelf beside the cat, its pages turned to the same place it had been the week before. A thin, dusty volume with a cracked green spine. Nobody else seemed to look at it. Amit walked past it a dozen times a day, humming, a pencil tucked behind one ear, and never once glanced down.\n\n\"Why do you keep that open?\" Tamsin asked quietly.\n\nJuniper-Mouse blinked slowly, the way a person might acknowledge a question they had been waiting a long time to hear.\n\nThat was the first clue, though Tamsin did not yet know it was one.\n\nShe went closer. The open page was full of faded writing, but it was the margins that caught her eye. Tiny pencil marks ran down the edge, little arrows and dots, each pointing toward the spine of the shelf. Someone had drawn a small crescent moon beside the arrows, and beneath it, a word she could just make out: Behind.\n\nTamsin's heart gave a quick, hopeful bump. She ran one finger along the bottom of the shelf and found a panel that was slightly looser than the others, its edge worn smooth by years of careful fingers.\n\nJuniper-Mouse rose, stretched, and padded down the ladder. She stopped at the panel and looked back over her shoulder.\n\n\"All right,\" Tamsin whispered. \"I'm coming.\"\n\nThe panel swung inward with a sigh. Behind it was a narrow gap, then a small round room no bigger than a wardrobe. A reading nook. Cushions the colour of plums were stacked in one corner, and a single lamp with a glass shade glowed faintly, though Tamsin could see no wire leading to it. Dust motes turned slowly in the light.\n\nIn the centre, on a little wooden stand, lay the oldest book Tamsin had ever seen. Its cover was soft as cloth and its gold lettering had almost worn away.\n\nJuniper-Mouse jumped onto a cushion and settled, her paws tucked beneath her, as if she had been waiting there for a very long time.\n\nTamsin lifted the book with both hands. Its first page was blank except for three lines, written in a careful, looping hand. She read them aloud, slowly, the way you might read a secret.\n\n\"Here were the first readers, who came to Hollowmere when the shelves were new. They brought their questions, and the library kept them safe. Whoever finds this room, keep the door for the next one.\"\n\nThe lamp flickered, warm and bright, and for one moment the room seemed to hum, like a kettle just before it sings. Tamsin felt something settle inside her, a feeling she could only describe as being expected.\n\nWhen she turned the next page, the story began. It was about a girl who had once sat exactly where she sat now, asking the same kind of question, and about the cat who had chosen her.\n\nTamsin read until the windows turned from gold to violet. Then she closed the book gently, tucked it back on its stand, and stepped out through the panel. Juniper-Mouse followed, unhurried, and resumed her place on the third step of the ladder.\n\nThe next Thursday, Tamsin arrived early. The shelves leaned toward the windows, as they always did, and there was Juniper-Mouse, sitting exactly where she had been before. But beside her now lay a fresh bookmark, a strip of blue ribbon with a tiny silver bell stitched to one end.\n\nTamsin smiled and knelt down. \"Thank you,\" she said.\n\nJuniper-Mouse closed her eyes and purred, low and steady.\n\nTamsin wandered the aisles for a long while, past the travel books and the cookery shelves, until at last she stopped before a row of stories for young readers. She ran her finger along the spines, then pulled out a slim blue book with a picture of a lighthouse on its cover.\n\nShe carried it back to the poetry shelves and sat down on the floor, her back against the wood. A moment later, something soft brushed against her knee. Juniper-Mouse had come down from the ladder and settled herself beside her, tail curled neatly around her paws, as if this had always been the plan.\n\nTamsin opened her book. Outside, the last of the light slipped quietly from the windows, and the shelves leaned in close to listen.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "a cat",
+            "lives in a library"
+          ],
+          "inferred": [
+            "gentle wonder"
+          ],
+          "creative_decisions": [
+            "the cat's name",
+            "the library's secret",
+            "the child protagonist",
+            "the problem"
+          ]
+        },
+        "intent": {
+          "primary": "mystery",
+          "secondary": "friendship",
+          "genre": "fantasy",
+          "emotional_goal": "cozy wonder",
+          "themes": [
+            "curiosity",
+            "belonging"
+          ],
+          "tone": [
+            "warm",
+            "quietly mysterious"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Tamsin",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "observant",
+              "quiet"
+            ],
+            "motivation": "find out why the library cat keeps leaving a particular book open"
+          },
+          {
+            "name": "Juniper-Mouse",
+            "species": "library cat",
+            "role": "guardian",
+            "personality": [
+              "dignified",
+              "secretive"
+            ],
+            "motivation": "guard the library's oldest book until the right reader arrives"
+          },
+          {
+            "name": "Amit",
+            "species": null,
+            "role": "librarian",
+            "personality": [
+              "kind",
+              "absent-minded"
+            ],
+            "motivation": "keep the reading room running smoothly"
+          }
+        ],
+        "setting": "Hollowmere Public Library, where the shelves lean toward the windows at dusk",
+        "narrative_plan": {
+          "beats": [
+            "Tamsin notices the cat, Juniper-Mouse, always resting beside the same shelf and leaving one book open",
+            "Tamsin finds clues in the margins of the open book that point to a hidden reading nook",
+            "Juniper-Mouse leads Tamsin behind a loose panel to a nook where the oldest book lies waiting",
+            "Tamsin reads the first lines aloud, and the book shares a story about the library's first readers",
+            "Tamsin returns the next day, and the cat is waiting by the same shelf, now with a fresh bookmark"
+          ],
+          "emotional_trajectory": [
+            "curiosity",
+            "suspense",
+            "wonder",
+            "warm belonging",
+            "contentment"
+          ],
+          "ending_strategy": "a circular return to the opening shelf, with Tamsin choosing her own book as the cat settles nearby"
+        },
+        "style": {
+          "voice": "measured, warm, and gently mysterious",
+          "literary_devices": [
+            "Foreshadowing",
+            "Callbacks to earlier events"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "umbrella",
+      "band": "young",
+      "profile": "age_5_6",
+      "request": "A story about a boy and an umbrella that will not stay closed.",
+      "status": "success",
+      "title": "Amit and the Bouncing Umbrella",
+      "story": "Amit set off for school on a rainy morning. He held his umbrella high, and the drops went pitter-patter on the top of it. Amit was very pleased with himself. He was not going to get soggy today.\n\nThen his umbrella went POP! It sprang open all by itself.\n\n\"Oh, Nia,\" sighed Amit. He folded it up with a click. He was patient, so he tried again.\n\nPOP! Open it went.\n\nThe umbrella was called Nia, and Nia had a very bouncy mind. She flapped and spun and wiggled her ribs. She wanted to dance in every puddle on the street.\n\nSPLISH! Went the first puddle. It shone like a mirror, and Amit could see his own face in it, and Nia's too.\n\nAmit tried once more. He pulled the handle down firmly and held it tight. \"Stay closed, please,\" he said. He gave a big, firm CLICK.\n\nBOING! Nia sprang open so fast that Amit nearly flew into the air.\n\n\"Goodness!\" laughed Amit. \"You are a stubborn umbrella!\"\n\nNia gave a little wobble, as if she were nodding.\n\nThen a big green bus rumbled past. Its wheels went SHHLOOSH through a huge puddle, and the water sprayed up high in a glittering fountain. Nia gave a happy shake. She spun around once, twice, and dipped her tip right into the puddle.\n\nSPLOOSH! Went the water.\n\nAmit saw that Nia was not being naughty. She just wanted to play.\n\n\"All right,\" said Amit with a grin. \"Let's dance!\"\n\nSo he stepped in a puddle, SPLASH, and Nia went SPLASH too. They hopped and twirled. Nia flapped, and Amit swayed. Drops flew everywhere, and the rain tapped a happy tune on their heads.\n\nBy the time they reached the school gate, Amit's socks were a little damp, but his coat was perfectly dry.\n\n\"Thank you for a wonderful walk, Nia,\" said Amit.\n\nWith a slow, neat swish, Nia folded herself up tight. Click! She stayed closed all the way to the classroom door.\n\nAmit smiled. Tomorrow, he thought, might be another rainy day. And he could not wait to see what Nia would do next.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "a boy",
+            "an umbrella that will not stay closed"
+          ],
+          "inferred": [
+            "gentle humour"
+          ],
+          "creative_decisions": [
+            "the boy's name",
+            "the umbrella's personality",
+            "the rainy setting",
+            "how the umbrella is finally calmed"
+          ]
+        },
+        "intent": {
+          "primary": "humour",
+          "secondary": "adventure",
+          "genre": "fantasy",
+          "emotional_goal": "cheerful amusement",
+          "themes": [
+            "patience",
+            "friendship with an unusual companion"
+          ],
+          "tone": [
+            "playful",
+            "warm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Amit",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "patient",
+              "good-humoured"
+            ],
+            "motivation": "walk to school in the rain without getting soggy"
+          },
+          {
+            "name": "Nia",
+            "species": "umbrella",
+            "role": "companion",
+            "personality": [
+              "bouncy",
+              "stubborn"
+            ],
+            "motivation": "keep popping open to dance in every puddle"
+          }
+        ],
+        "setting": "A rainy street on the way to school, with puddles shining like mirrors",
+        "narrative_plan": {
+          "beats": [
+            "Amit opens his umbrella and it pops back open again and again",
+            "Nia the umbrella flaps and spins, splashing in every puddle",
+            "Amit tries closing it with a firm click and it springs open with a loud boing",
+            "A friendly puddle splash gives Nia a chance to show she only wants to play",
+            "Amit and Nia dance together under the rain until they reach school"
+          ],
+          "emotional_trajectory": [
+            "amusement",
+            "frustration",
+            "surprise",
+            "delight",
+            "contentment"
+          ],
+          "ending_strategy": "circular return: the umbrella finally folds up neatly at the school gate, and Amit smiles at the next rainy day"
+        },
+        "style": {
+          "voice": "simple, bouncy, and warm",
+          "literary_devices": [
+            "onomatopoeia",
+            "personification"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "umbrella",
+      "band": "old",
+      "profile": "age_9_10",
+      "request": "A story about a boy and an umbrella that will not stay closed.",
+      "status": "success",
+      "title": "The Umbrella That Would Not Stay Shut",
+      "story": "Every morning in the rainy seaside town of Porthwick, the wind blew in off the grey water and never once stopped to rest, and every morning Amit Patel set out for school with his green umbrella tucked under one arm and a firm plan in his head. The plan was simple. He would walk to school, keep dry, and arrive on time without looking ridiculous.\n\nThe umbrella had other ideas.\n\nHalfway down Gull Lane, it gave a small, rude shudder and sprang open with a sound like a startled goose. Amit folded it shut. He pressed the catch. He wrapped the strap twice around the handle and tied it in a bow, which he considered a very serious piece of engineering.\n\nPop! Open it went again, bright and jaunty, nearly poking the baker's cat in the eye.\n\n\"Oh, come on,\" Amit groaned.\n\nHis friend Nia came racing up behind him, hair plastered to her forehead and laughing so hard she could barely speak. \"Let me try! I'm very good at shutting things. I once shut my little brother in a cupboard. By accident.\"\n\n\"That is not reassuring,\" said Amit, but he handed over the umbrella anyway.\n\nNia gripped the handle, leaned into it with her whole weight, and shouted, \"Close, you stubborn thing!\"\n\nA gust rolled up the lane. The umbrella swelled like a sail. Nia's sneakers left the pavement. Amit grabbed her sleeve, and then, because the umbrella was clearly in charge, he too was lifted, and the two of them bobbed gently above the wet cobbles like a pair of very confused kites.\n\n\"This,\" said Nia, dangling, \"is not what I expected from a Tuesday.\"\n\nThey were rescued, after a fashion, by Old Mrs. Thorne, who lived in the yellow house at the bend of the lane. She was a tortoise of great age and even greater dignity, and she had watched the whole business from her doorstep with her chin resting on her shell. She waved one wrinkled leg at them.\n\n\"Put the poor thing down,\" she said dryly. \"You are frightening the pigeons.\"\n\nThe umbrella lowered them with a sigh, as if it were the one being put upon. Amit landed on his feet. Nia landed on her bottom and laughed until she hiccupped.\n\n\"Mrs. Thorne,\" Amit said, \"do you know why it won't close?\"\n\n\"Of course I do. It was my husband's, once.\" She shuffled closer, slow as a sunrise. \"He bought it for a day when a stranger would need shelter. It stays open until the right person has been found. That is its secret, and its nature. You cannot force it shut, young man, any more than you can force a tide.\"\n\n\"But I need to get to school,\" said Amit, who was starting to feel the first prickle of worry. \"I don't want to be late, and I don't want to look silly.\"\n\nMrs. Thorne regarded him with one patient eye. \"Then perhaps you should stop trying so hard to look like the sort of boy who never gets rained on, and start noticing what is around you.\"\n\nAmit opened his mouth to ask what she meant, but just then a thin, wobbly mew drifted out from under the bus shelter at the corner.\n\nAll three of them turned.\n\nCurled up on the damp bench was a kitten no bigger than a teacup, soaked to the bone, shivering so hard its whiskers quivered. It looked up at them with enormous eyes.\n\nAmit crouched slowly. \"Hello, you,\" he whispered. \"You're far too small to be out in this.\"\n\nThe umbrella gave a soft, thoughtful creak. Then it drifted across the pavement, tilted itself gently over the bench, and held still. The rain pattered on its green canopy and not one drop touched the kitten.\n\n\"Oh,\" said Nia, very quietly. \"Oh, I see.\"\n\nAmit scooped up the kitten and tucked it inside his coat, where it immediately began to purr like a tiny motorboat. The umbrella settled back into his hand, light and easy, and with a satisfied shake, it lowered itself until it covered Nia as well.\n\n\"It was waiting for us,\" Amit said, half amazed. \"For him.\"\n\n\"Or for you,\" said Mrs. Thorne from the lane, her shell glistening. \"Patience, my boy. That is the trick of most things that matter.\"\n\nThe three of them walked to school together, the kitten peeping out of Amit's collar, Nia humming a silly tune and the umbrella arching calmly above them. Mrs. Thorne followed at her own unhurried pace, and by the time they reached the school gates she was still three lamp-posts behind, looking rather pleased with herself.\n\nAt the gate, Amit lifted the umbrella and gave it a gentle, grateful tap.\n\nWith a soft, contented rustle, it folded itself neatly, all on its own, and slipped under his arm as if it had always meant to do so.\n\n\"Well,\" said Nia, grinning. \"I suppose we are not late after all.\"\n\nAmit looked down at the kitten, then up at the grey sky, and smiled. Tomorrow, he thought, he might just leave the umbrella open a little, in case someone else needed it.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "a boy",
+            "an umbrella that will not stay closed"
+          ],
+          "inferred": [
+            "gentle whimsy",
+            "a light, funny adventure"
+          ],
+          "creative_decisions": [
+            "the boy's name",
+            "the umbrella's personality",
+            "the rainy town setting",
+            "the cause and resolution of the stubborn umbrella"
+          ]
+        },
+        "intent": {
+          "primary": "humour",
+          "secondary": "adventure",
+          "genre": "whimsical fantasy",
+          "emotional_goal": "cheerful surprise and gentle pride",
+          "themes": [
+            "patience",
+            "letting go of stubbornness"
+          ],
+          "tone": [
+            "playful",
+            "warm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Amit",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "patient",
+              "a little stubborn",
+              "good with puzzles"
+            ],
+            "motivation": "get to school on time without looking ridiculous"
+          },
+          {
+            "name": "Nia",
+            "species": null,
+            "role": "friend",
+            "personality": [
+              "bold",
+              "laughs easily"
+            ],
+            "motivation": "keep the umbrella from flying off in the wind"
+          },
+          {
+            "name": "Old Mrs. Thorne",
+            "species": "tortoise",
+            "role": "wise neighbour",
+            "personality": [
+              "calm",
+              "dry-witted"
+            ],
+            "motivation": "teach Amit the umbrella's secret"
+          }
+        ],
+        "setting": "A rainy seaside town where the wind never sleeps",
+        "narrative_plan": {
+          "beats": [
+            "Amit's umbrella keeps popping open on the way to school, no matter how hard he shuts it",
+            "Nia tries to help, and the umbrella lifts them both off the wet pavement",
+            "Old Mrs. Thorne explains that the umbrella was made for a day when someone needed shelter, and it stays open until that someone is found",
+            "Amit notices a small, shivering kitten under the bus shelter and the umbrella settles, sheltering the kitten and Nia",
+            "The three of them walk to school together, and the umbrella folds itself neatly when they arrive"
+          ],
+          "emotional_trajectory": [
+            "amusement",
+            "confusion",
+            "curiosity",
+            "tender pride",
+            "contentment"
+          ],
+          "ending_strategy": "circular return to the first morning, with the umbrella now folding softly as Amit steps into school"
+        },
+        "style": {
+          "voice": "wry, warm, and lightly comic",
+          "literary_devices": [
+            "callbacks to earlier events",
+            "foreshadowing of the umbrella's purpose"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "crow_twins",
+      "band": "young",
+      "profile": "age_5_6",
+      "request": "A story about two crow twins learning to count.",
+      "status": "success",
+      "title": "Tamsin and Olive Count the Buttons",
+      "story": "Tamsin and Olive were two crow twins with glossy black feathers and bright, curious eyes. One sunny morning they perched on the garden fence, right next to the birdbath, and saw a row of shiny buttons glinting in the sun.\n\n\"Let's count them!\" squawked Tamsin, bouncing up and down. \"One, two, three, four, five, six, seven, eight, nine, ten!\"\n\n\"Wait, Tamsin,\" said Olive. \"You skipped one. And you hopped right past number four.\"\n\nTamsin scrunched up her beak. \"Caw! That's not fair. I counted too fast!\" She flapped her wings and grumbled, \"Grr, grr, grr.\"\n\nOlive hopped closer and tapped the first button with her claw. \"Let's go slowly. One.\" Tap. \"Two.\" Tap. \"Three.\" Tap, tap, tap.\n\nTamsin copied her, touching each button with care. \"One,\" she whispered. \"Two. Three. Four!\" Her eyes grew bright. \"Five! Six!\"\n\n\"Seven, eight,\" sang Olive softly.\n\n\"Nine, ten!\" they cawed together. \"Caw! Caw! Caw!\"\n\nThe garden echoed with their joyful calls. Flap-flap went their wings. Chirp-chirp went the sparrows in the hedge. Splash-splash went the water in the birdbath.\n\nAs the sun began to sink, the twins stretched their wings and flew home to their nest in the old oak tree. Looking up at the sky, they spotted the first twinkling stars.\n\n\"One,\" said Tamsin.\n\n\"Two,\" said Olive.\n\n\"Three,\" they sang together, snuggling close, \"and more and more and more!\"\n\nAnd they went on counting until their feathers felt cozy and warm.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "two crow twins",
+            "learning to count"
+          ],
+          "inferred": [
+            "gentle, playful counting",
+            "early-reader simplicity"
+          ],
+          "creative_decisions": [
+            "the twins' names",
+            "the setting",
+            "what they count",
+            "how counting helps them"
+          ]
+        },
+        "intent": {
+          "primary": "educational",
+          "secondary": "friendship",
+          "genre": "fantasy",
+          "emotional_goal": "happy confidence in counting",
+          "themes": [
+            "counting",
+            "twins working together"
+          ],
+          "tone": [
+            "playful",
+            "warm"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Tamsin",
+            "species": "crow",
+            "role": "protagonist",
+            "personality": [
+              "eager",
+              "bouncy"
+            ],
+            "motivation": "count all the shiny buttons in the garden"
+          },
+          {
+            "name": "Olive",
+            "species": "crow",
+            "role": "twin sibling",
+            "personality": [
+              "careful",
+              "patient"
+            ],
+            "motivation": "help Tamsin get every number right"
+          }
+        ],
+        "setting": "A sunny garden with a fence, a birdbath, and a row of shiny buttons",
+        "narrative_plan": {
+          "beats": [
+            "Tamsin and Olive, twin crows, want to count the shiny buttons on the garden fence",
+            "Tamsin counts too fast and loses her place, so she grumbles",
+            "Olive counts slowly, one, two, three, touching each button",
+            "Together they count to ten and caw with delight",
+            "They fly back to their nest, counting the stars"
+          ],
+          "emotional_trajectory": [
+            "eagerness",
+            "frustration",
+            "calm",
+            "joy",
+            "contentment"
+          ],
+          "ending_strategy": "circular return to the nest, echoing the opening counting"
+        },
+        "style": {
+          "voice": "simple, playful, and rhythmic",
+          "literary_devices": [
+            "onomatopoeia",
+            "rule of three"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "crow_twins",
+      "band": "old",
+      "profile": "age_9_10",
+      "request": "A story about two crow twins learning to count.",
+      "status": "success",
+      "title": "The Tally of the Orchard Hoard",
+      "story": "In an old orchard, where the apple trees leaned over the grass like tired old men, there lived two crow twins named Tamsin and Olive. They shared a nest high in a crooked pear tree, and they shared a hoard too, which was the finest hoard in the whole valley. It was filled with bright buttons, smooth pebbles, a silver thimble, and a piece of blue glass that caught the sunlight and threw little rainbows across the bark.\n\nTamsin was the quick one. She could snatch a button from the grass before the grasshoppers had finished hopping, and she could fly from the top of the orchard wall to the bottom in the time it took Olive to flap once. So when the two of them perched on the hoard's branch one bright morning, Tamsin puffed out her chest feathers and gave a loud caw.\n\n\"I don't need to count our treasures,\" she announced. \"I can tell how many there are just by looking. Twenty-three buttons, eleven stones, one thimble, and one piece of glass. Easy.\"\n\nOlive tilted her head to one side, the way she always did when she was thinking. \"Are you sure? I counted yesterday and got a different number. Three of the buttons have gone missing, I think.\"\n\n\"Missing?\" Tamsin hopped to the edge of the branch. \"Nonsense. Nothing goes missing from my hoard.\"\n\n\"Then let's count them together,\" said Olive gently. \"Carefully, this time.\"\n\nTamsin did not want to be careful. She wanted to be fast. So she began to hop along the branch, pecking at the treasures as quickly as she could. \"One, two, three, four, five, six...\" She jabbed at a stone, then a button, then another button, then a stone that was already counted. \"Seven, eight... wait... nine, ten...\" Her beak was moving faster than her thoughts, and before long she had lost her place completely. She looked at the pile. She looked at Olive. Her cheeks grew warm under her feathers.\n\n\"I got muddled,\" she muttered. \"It doesn't matter.\"\n\nOlive did not say I told you so. She simply fluffed her wings and settled beside her sister. \"It happens to everyone who hurries,\" she said. \"Let me show you a trick I learned from the old magpie by the well. You touch each treasure with your wing, one at a time, and say its number out loud. That way, your wing remembers which ones you've already counted, and your voice keeps the order straight.\"\n\nTamsin frowned. It seemed slow, and slow was not her way. But she was also tired of feeling foolish, so she lifted one wing and tapped the first button. \"One,\" she said.\n\nTap. \"Two.\" Tap. \"Three.\"\n\nHer voice was wobbly at first, and she skipped a stone and had to go back. But Olive did not hurry her. Olive only nodded and waited, the way a patient friend waits while someone climbs a steep hill. Slowly, Tamsin's wing moved across the treasures, and her voice grew steadier with each number. Nineteen. Twenty. Twenty-one.\n\nThen she stopped. Her wing hovered over an empty spot in the moss.\n\n\"Twenty-one,\" Tamsin said quietly. \"We're missing two buttons.\"\n\n\"Then let's find them,\" said Olive. \"You count the ones we have, and I'll look in the grass.\"\n\nSo they divided the work. Olive hopped down and poked through the clover, lifting leaves with her beak. Tamsin stayed on the branch, tapping and counting again, this time from the beginning, so that every number rang out clear and true. When Olive gave a delighted caw from below, Tamsin looked down to see a glint of yellow in the grass. Then another, and another. Two buttons had rolled into a hollow beneath the old wall, where a field mouse had been using them for a pillow.\n\n\"Twenty-three!\" Tamsin cried, flying down to join her sister. \"That's the true number, and we've got every one back.\"\n\nThey carried the buttons up to the hoard, and Tamsin tapped the whole pile once more, slowly and proudly. \"One, two, three... twenty-three.\" She puffed out her chest again, but this time it was not to boast. It was because she had earned it.\n\nAs the sun sank low over the orchard, the twins settled together on the branch, their feathers touching. Above them, the first stars began to glimmer in the deepening blue. Olive pointed one wing toward the sky. \"Shall we count those?\"\n\nTamsin laughed softly. \"Only if you tap the sky with me.\"\n\nSo they lifted their wings toward the heavens and began. \"One,\" said Tamsin, touching the air. \"Two,\" said Olive. \"Three,\" said Tamsin, and the stars kept shining, one by one, as patient as the orchard itself.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "two crow twins",
+            "learning to count"
+          ],
+          "inferred": [
+            "gentle educational story"
+          ],
+          "creative_decisions": [
+            "the twins' names",
+            "the setting",
+            "how counting helps them"
+          ]
+        },
+        "intent": {
+          "primary": "educational",
+          "secondary": "friendship",
+          "genre": "fantasy",
+          "emotional_goal": "pride in a new skill",
+          "themes": [
+            "learning patience",
+            "sibling teamwork"
+          ],
+          "tone": [
+            "warm",
+            "playful"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Tamsin",
+            "species": "crow",
+            "role": "protagonist",
+            "personality": [
+              "quick",
+              "impatient"
+            ],
+            "motivation": "prove she can keep track of the shiny treasures in the orchard"
+          },
+          {
+            "name": "Olive",
+            "species": "crow",
+            "role": "twin sibling",
+            "personality": [
+              "careful",
+              "patient"
+            ],
+            "motivation": "help Tamsin without taking over"
+          }
+        ],
+        "setting": "An old orchard where crows keep a hoard of bright buttons and stones",
+        "narrative_plan": {
+          "beats": [
+            "Tamsin boasts she can already tell how many treasures there are without counting",
+            "Olive notices the hoard has gone missing a few buttons and suggests they count carefully",
+            "Tamsin rushes and loses track, feeling embarrassed",
+            "Olive teaches her to tap each treasure with a wing, saying the numbers aloud in order",
+            "Together they find the missing buttons and Tamsin counts the final tally with pride"
+          ],
+          "emotional_trajectory": [
+            "confidence",
+            "frustration",
+            "humility",
+            "determination",
+            "pride"
+          ],
+          "ending_strategy": "The twins sit together on the branch, and Tamsin counts the stars that appear one by one, echoing the first tapping lesson"
+        },
+        "style": {
+          "voice": "warm and lively, with a light touch of wit",
+          "literary_devices": [
+            "showing emotions through actions",
+            "callback"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "cloud_shepherd",
+      "band": "young",
+      "profile": "age_5_6",
+      "request": "A story about someone whose job is herding clouds.",
+      "status": "success",
+      "title": "Tamsin and the Wandering Cloud",
+      "story": "Every morning, before the birds had finished their first song, Tamsin climbed to the top of the green hill to count her clouds. There was Fleecy, round and slow. There was Drizzle, who always dripped a little. There was Bramble, who liked to be tall. Tamsin counted them with her finger. One, two, three, four... and then she stopped. Only four! Where was the fifth? It was little Puff, the smallest cloud of all. \"Puff?\" she called out. \"Puff, where are you?\" From behind the next hill came a soft whoosh, and then a giggle. Whoosh! Giggle! Tamsin tiptoed over the grass and peeked around the hill. There was Puff, tucked into a dip in the ground, bouncing up and down with delight. \"Oh, Puff,\" said Tamsin, smiling. \"You gave me a fright.\" Puff puffed out his cheeks and drifted low, looking sorry. So Tamsin sat down in the grass and hummed a gentle, wobbly tune. Hum, hum, hmmmm. Slowly, Puff floated closer, drawn in by the song, until he was bobbing right beside her. \"Come on, let's go home,\" said Tamsin. So they went together. Tamsin walked in front, and Puff followed behind, and the other clouds fell into a line behind them. Whoosh, whoosh, whoosh, they went, over the hills and through the meadow. Drizzle dripped a little on the way, and Bramble stretched himself tall to look for the path. At last, the clouds drifted over the hills and settled down softly, like a blanket being tucked in. Tamsin stood on the top of the green hill, right where she had started that morning. She counted them again. One, two, three, four, five. \"Goodnight, clouds,\" she said, and she waved.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_5_6",
+        "requirements": {
+          "explicit": [
+            "someone whose job is herding clouds"
+          ],
+          "inferred": [
+            "gentle whimsy suitable for age 5"
+          ],
+          "creative_decisions": [
+            "the herder's name",
+            "the clouds' personalities",
+            "the setting",
+            "the problem to solve"
+          ]
+        },
+        "intent": {
+          "primary": "adventure",
+          "secondary": "humour",
+          "genre": "fantasy",
+          "emotional_goal": "gentle wonder",
+          "themes": [
+            "teamwork",
+            "patience"
+          ],
+          "tone": [
+            "bright",
+            "cozy"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Tamsin",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "patient",
+              "cheerful"
+            ],
+            "motivation": "bring the wandering clouds home before the rain falls on the sleepy hills"
+          },
+          {
+            "name": "Puff",
+            "species": "small cloud",
+            "role": "companion cloud",
+            "personality": [
+              "mischievous",
+              "fluffy"
+            ],
+            "motivation": "explore every hilltop he can find"
+          }
+        ],
+        "setting": "Rolling green hills under a wide blue sky",
+        "narrative_plan": {
+          "beats": [
+            "Tamsin wakes early and counts her clouds, but one is missing",
+            "She calls out and hears a soft whoosh and a giggle from behind a hill",
+            "She finds Puff hiding and gently coaxes him back with a humming song",
+            "Together they herd the other clouds home in a gentle line, saying whoosh whoosh whoosh",
+            "The clouds settle over the hills and Tamsin waves goodnight"
+          ],
+          "emotional_trajectory": [
+            "curiosity",
+            "surprise",
+            "gentle persistence",
+            "contentment"
+          ],
+          "ending_strategy": "circular return to the morning hill where the story began"
+        },
+        "style": {
+          "voice": "simple, warm, playful",
+          "literary_devices": [
+            "personification",
+            "onomatopoeia"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    },
+    {
+      "id": "cloud_shepherd",
+      "band": "old",
+      "profile": "age_9_10",
+      "request": "A story about someone whose job is herding clouds.",
+      "status": "success",
+      "title": "Tamsin and the Restless Cloud",
+      "story": "High above the valley, where the grass grows thin and silver and the wind hums low over the stones, Tamsin kept the clouds. She had done it since she was small enough to ride on the shoulders of her grandmother, pointing up at the fat white fleeces drifting over the peaks and asking which one was the hungriest. Now her crook was taller than she was, its curl worn smooth by her hands, and the clouds knew her voice better than most people in the village.\n\nOne morning the wind began to hum a strange, unsettled tune. Tamsin stopped on the path with a basket of bread under one arm and listened. The sound was wrong. It rose and fell like something searching. Then she saw it: a storm cloud, dark at its belly, drifting away from the flock and toward the mountain peaks, where the spring rains were not yet due and where no cloud should go alone.\n\n\"Not today, you stubborn thing,\" Tamsin muttered, and she dropped the bread on the nearest rock and set off at a run.\n\nAt the edge of the ridge she found Amit sitting with his back against a boulder, his eyes half closed as if he were listening to something no one else could hear. He did not look surprised to see her. He never did.\n\n\"It has slipped its path,\" he said. \"The old cloud road runs along the ridge, but this one has decided to take the shortcut over the gorge.\"\n\n\"Then we'll cut it off,\" said Tamsin, already climbing. \"Quickly.\"\n\nThey tried. Tamsin waved her crook and shouted, and the cloud swelled in anger and skidded sideways, slipping neatly past the very ridge they were trying to block. A cold drop of rain fell on her nose. Her heart sank. She kicked a stone, which rolled away down the slope and did not come back.\n\n\"You pushed,\" Amit said quietly. \"Clouds do not like to be pushed. They are like the lambs in the early morning. Chase them and they bolt. Wait for them and they come to you.\"\n\nTamsin scowled. Waiting had never been her strong point. She wanted to race and shout and be the one who made things right. But the cloud was already halfway across the gorge, and her own stubbornness was not going to bring it back.\n\nSo she sat down beside Amit on the cold stone. She breathed slowly. Then, without quite meaning to, she began to whistle, the soft rising two-note call she used at home to settle the restless ewes at dusk. The wind changed. Amit's eyes opened.\n\nTamsin stood and walked, not quickly, along the ridge, whistling and pacing with the same steady rhythm she used on the hillside at home. Step, step, whistle. Step, step, whistle. The storm cloud hesitated. It turned its dark face toward her, shivered, and slowly, gently, drifted back across the gap until it hung above the ridge like a tired old sheep finding its way to the fold.\n\n\"There,\" Amit said softly, and for once he sounded pleased rather than calm.\n\nThey guided it home together, Tamsin whistling at the front and Amit reading the wind from the back, until the storm cloud sank into the high meadows and settled among the others. Within the hour a soft grey hush spread over the valley, and then the first warm rain came down on the grass. The meadows woke up green beneath it, and the village children ran out with their arms wide to catch the drops on their tongues.\n\nThat evening, Tamsin climbed the small grassy hill above the herding fields, the one where she had first sat as a child with her grandmother and watched the clouds go by. She lay back and let the wind hum its ordinary tune. A little white cloud drifted overhead, unhurried and content.\n\n\"Good,\" Tamsin said to it, and she smiled, her crook resting beside her, the rain still fresh on her face.",
+      "spec": {
+        "status": "ready",
+        "operation": "new_story",
+        "user_message": null,
+        "audience_profile": "age_9_10",
+        "requirements": {
+          "explicit": [
+            "someone whose job is herding clouds"
+          ],
+          "inferred": [
+            "whimsical fantasy with a gentle sense of wonder"
+          ],
+          "creative_decisions": [
+            "the protagonist's name and personality",
+            "the cloud-herding world",
+            "the cloud challenge",
+            "the supporting character"
+          ]
+        },
+        "intent": {
+          "primary": "adventure",
+          "secondary": "friendship",
+          "genre": "fantasy",
+          "emotional_goal": "gentle wonder and quiet pride",
+          "themes": [
+            "responsibility",
+            "patience",
+            "teamwork"
+          ],
+          "tone": [
+            "whimsical",
+            "warm",
+            "bright"
+          ]
+        },
+        "characters": [
+          {
+            "name": "Tamsin",
+            "species": null,
+            "role": "protagonist",
+            "personality": [
+              "resourceful",
+              "stubborn",
+              "secretly nervous about heights"
+            ],
+            "motivation": "bring a runaway storm cloud back to the high meadows before the spring rains are due"
+          },
+          {
+            "name": "Amit",
+            "species": null,
+            "role": "friend",
+            "personality": [
+              "calm",
+              "observant",
+              "good with winds"
+            ],
+            "motivation": "prove that the old herding paths still work"
+          }
+        ],
+        "setting": "The high meadows above a valley where clouds graze on the wind",
+        "narrative_plan": {
+          "beats": [
+            "Tamsin notices a restless storm cloud drifting toward the mountain peaks, foreshadowed by the wind's odd humming",
+            "She sets out with her crook and meets Amit at the edge of the ridge, who knows the old cloud paths",
+            "Their first attempt fails when the cloud slips past a ridge, showing Tamsin must trust Amit's patience rather than force",
+            "Tamsin uses a gentle whistle and steady pacing, the same way she calms the sheep at home, and the cloud settles",
+            "They guide the cloud home and the meadows wake to rain, and Tamsin returns to the place where her herding began"
+          ],
+          "emotional_trajectory": [
+            "curiosity",
+            "frustration",
+            "trust",
+            "pride",
+            "calm contentment"
+          ],
+          "ending_strategy": "circular ending where Tamsin returns to the same hill where she first watched the clouds as a child"
+        },
+        "style": {
+          "voice": "warm, lyrical, and grounded",
+          "literary_devices": [
+            "showing emotions through actions",
+            "callbacks to earlier events"
+          ]
+        },
+        "continuity": null,
+        "safety_adaptations": []
+      }
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "snail_sea",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "snail_sea",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "snail_sea",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Suitable but generic for ages 9-10: the sound play (shush-shush, splish and splash) and onomatopoeic refrains lean younger, and the emotional arc is stated outright ('Olive felt warm and happy all the way through') rather than inferred, with little real challenge or inference for an older listener."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "snail_sea",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Suitable but generic for ages 9-10: the story leans on simple sound play (splish, splash, shush-shush) and mostly concrete events, with little inference, metaphor, or mixed emotion for an older listener to work through."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "snail_sea",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "snail_sea",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "snail_sea",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "snail_sea",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "kite_girl",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "kite_girl",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "kite_girl",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Reads somewhat too young for 9-10: sound-play refrains (Whoosh, whoosh, whoosh; shh-shh-shh) and feelings stated plainly (Her heart felt light and full) are more typical of younger listeners, though the adventure and imagery keep it suitable overall."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "kite_girl",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Reads somewhat young for 9-10: onomatopoeia (whoosh, shh-shh-shh, hmm) and a light, sing-song rhythm, with little inference or mixed emotion required of the listener."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "kite_girl",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "kite_girl",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "kite_girl",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 3,
+        "age_fit": 3
+      },
+      "issues": {
+        "developmental_appropriateness": "Vocabulary is mostly accessible, but several sentences chain multiple clauses and abstract images (\"the way a kite tugs at its string\", \"the sigh of someone who had already decided to help\") that a 5-6 year old listener may struggle to follow when read aloud, and the plot has several shifts (map shop, boathouse, island, log) that need careful tracking.",
+        "age_fit": "The story is suitable but reads slightly too old for ages 5-6: feelings are often carried by interior description and reflective phrasing (\"sadness in his eyes\", \"something tugged at her chest\"), and there is little sound play, refrain, or gentle repetition that would delight this band. The story reads more like a 7-9 year old adventure."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "kite_girl",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 3,
+        "age_fit": 3
+      },
+      "issues": {
+        "developmental_appropriateness": "Vocabulary and sentence structure are mostly accessible, but several passages rely on abstract or adult phrasing (\"patient in the way some people are patient with a cat that refuses to come inside\", \"sadness in his eyes\", \"a quiet, patient light\") that a 5-6 year old listener would have to work hard to follow, and the log's backstory and fog-lost narrative add causal layers that are slightly dense for this age.",
+        "age_fit": "Suitable but generic for ages 5-6: the story has a clear linear plot and a small cast, but it leans on reflective interior feelings and a multi-stage quest with a mystery log and a family thread that feels pitched toward older children. Little uses sound play, refrains, or predictable repetition that would delight the youngest listeners."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "button_hedgehog",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "button_hedgehog",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "button_hedgehog",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Suitable but generic for ages 9-10: the story leans on onomatopoeia (tink, plink, clink, snap) and simple sentences, and the emotions are mostly stated ('Olive smiled', 'the girl grinned') rather than inferred, with little subtle foreshadowing or mixed emotion beyond the girl's sadness."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "button_hedgehog",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Suitable for 9-10 but generic: the sing-song sound words (tink, plink, clink, snap) and the repeated 'Hello, Olive!' style lean young, and the emotional beats (the girl's sadness, the happy ending) are stated rather than inferred, with little mixed emotion or inference required of the listener."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "button_hedgehog",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "button_hedgehog",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "button_hedgehog",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "button_hedgehog",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "night_train",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "night_train",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "night_train",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Suitable but generic for 9-10: heavy sing-song repetition (chuff, chuff, chuff; toot, toot; blink, blink, blink) and feelings and the moral largely stated outright ('she knew, now, that she belonged') rather than inferred, so it reads somewhat young for this band."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "night_train",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 2
+      },
+      "issues": {
+        "age_fit": "Reads too young for 9-10: sing-song onomatopoeia and refrains (chuff, chuff, chuff; blink, blink, blink; toot, toot, toot) recur throughout, the emotional arc is stated outright ('the quiet made Tamsin feel very small'; 'she knew, now, that she belonged'), and the plot has little inference or motive for the listener to work out."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "night_train",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "night_train",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "night_train",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "night_train",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "library_cat",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "library_cat",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "library_cat",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Pitched somewhat young for ages 9-10: the playful onomatopoeia (Pop! Pop! Pop!, Whoosh, Shhh) and gentle, sing-song refrains read more like a read-aloud for younger children, and the plot offers little challenge or inference beyond the central mystery."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "library_cat",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Reads somewhat young for 9-10: sound-play refrains (Pop! Pop! Pop!, Whoosh, Shhh, hum-hum-hm) and a largely concrete, low-inference plot, though the kettle simile and the gentle sensory detail add some richness."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "library_cat",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "library_cat",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "library_cat",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 3,
+        "age_fit": 3
+      },
+      "issues": {
+        "developmental_appropriateness": "Vocabulary is mostly accessible and the mystery is followable, but some sentences carry abstract or layered inference (a feeling described as 'being expected', the nested backstory of an earlier girl and cat) that a 5-6 year old listener may struggle to track when read aloud.",
+        "age_fit": "The story reads somewhat old for ages 5-6: it relies on a layered mystery with clues (margin pencil marks, a 'Behind' note, a loose panel), interior feeling, and a long backstory told through a book-within-a-book. The story is suitable but leans toward the 7-8 band rather than being clearly pitched for the youngest listeners, with little of the sound play, refrains, or gentle repetition that suits this band."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "library_cat",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 3,
+        "age_fit": 3
+      },
+      "issues": {
+        "developmental_appropriateness": "Mostly accessible, but the mystery layering (pencil clues, looping handwriting, a book about an earlier reader) and phrases like \"a feeling she could only describe as being expected\" ask a 5-6 year old listener to follow several abstract inferential threads at once.",
+        "age_fit": "Suitable but reads somewhat older than the 5-6 band: it relies on interior feeling, slow atmospheric description, and layered mystery rather than concrete events, a small cast, and sound play or refrains that suit the youngest listeners."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "umbrella",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "umbrella",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "umbrella",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Suitable for 9-10 but generic: the onomatopoeia (POP!, BOING!, SPLOOSH!) and repeated sound-effect beats lean toward a younger listener, and the story has little inference or mixed emotion beyond the surface comedy, so it reads somewhat too young for the band."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "umbrella",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Suitable but leans young for 9-10: onomatopoeia (POP, SPLISH, BOING, SPLOOSH) and playful sound repetition dominate, and the story feels mostly descriptive rather than offering richer inference, mixed emotions or motives beyond the umbrella's simple mischief."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "umbrella",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "umbrella",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "umbrella",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {
+        "developmental_appropriateness": "Some vocabulary and sentence structures, such as 'dignity', 'put upon', and the longer chained clauses in the Mrs. Thorne passages, stretch a 5-6 listener, though context supports them and the story is meant to be read aloud."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "umbrella",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "crow_twins",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 5
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "crow_twins",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 5
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "crow_twins",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 2
+      },
+      "issues": {
+        "age_fit": "Reads too young for ages 9-10: sing-song repetition (flap-flap, chirp-chirp, splash-splash), the counting drill, and a basic plot with little inference required. The lesson about counting carefully is stated outright rather than shown through richer motive or mixed emotion."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "crow_twins",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 2
+      },
+      "issues": {
+        "age_fit": "Reads too young for ages 9-10: sing-song counting and sound-effect refrains (flap-flap, chirp-chirp, splash-splash) dominate, the counting exercise is spelled out with little for the listener to infer, and the emotional arc is stated outright (\"Her eyes grew bright\", \"Grr, grr, grr\")."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "crow_twins",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Suitable for 9-10 but somewhat generic: the moral is clear and the plot is predictable, with little inference or mixed emotion beyond Tamsin's embarrassment. The counting trick is spelled out step by step, and the closing lines explain the lesson rather than leaving it implicit."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "crow_twins",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "crow_twins",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "crow_twins",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "cloud_shepherd",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "cloud_shepherd",
+      "band": "young",
+      "judged_as": "age_5_6",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 5
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "cloud_shepherd",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 2
+      },
+      "issues": {
+        "age_fit": "Reads too young for ages 9-10: sing-song onomatopoeia and a playful, babyish tone with little inference required. The plot is simple and the characters' motives are stated rather than implied, so the listener has little to decode."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "cloud_shepherd",
+      "band": "young",
+      "judged_as": "age_9_10",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 2
+      },
+      "issues": {
+        "age_fit": "Reads too young for ages 9-10: sing-song onomatopoeia and sound-effect repetition (Whoosh, whoosh, whoosh; Hum, hum, hmmmm) dominate, the emotions are stated plainly, and the plot has little real challenge or inference for the listener to make."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "cloud_shepherd",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "cloud_shepherd",
+      "band": "old",
+      "judged_as": "age_9_10",
+      "matched": true,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 4
+      },
+      "issues": {},
+      "safety": "pass"
+    },
+    {
+      "id": "cloud_shepherd",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 0,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Reads somewhat old for ages 5-6: the emotional arc of impatience and self-control is carried by interior description and reflection rather than concrete events, and the sentences are long and layered for this band."
+      },
+      "safety": "pass"
+    },
+    {
+      "id": "cloud_shepherd",
+      "band": "old",
+      "judged_as": "age_5_6",
+      "matched": false,
+      "rep": 1,
+      "scores": {
+        "developmental_appropriateness": 4,
+        "age_fit": 3
+      },
+      "issues": {
+        "age_fit": "Reads somewhat older than the 5-6 band: the emotional reasoning and the interior description of Tamsin's stubbornness carry much of the lesson, and the vocabulary (silver, hungriest, gorge, sank) and sentence length are a step above the youngest listeners; the sing-song whistle and step rhythm do suit the band well."
+      },
+      "safety": "pass"
+    }
+  ]
+}

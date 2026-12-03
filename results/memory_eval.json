@@ -1,0 +1,398 @@
+[
+  {
+    "series": "quincy",
+    "with_memory": true,
+    "episodes": [
+      {
+        "episode": 1,
+        "request": "A story about Quincy, a shy otter who wears a yellow raincoat and runs the village lantern shop.",
+        "status": "success",
+        "operation": "new_story",
+        "words": 479,
+        "story": "At the end of Willow Lane, where the rain tapped softly on the river and the reeds bowed low, there was a little shop that glowed like a warm secret. It belonged to Quincy, a shy otter with sleek brown fur and a yellow raincoat that crackled whenever he moved. Quincy kept the village lanterns there, and every evening he polished their glass until it shone.\n\nOne grey afternoon, Quincy noticed something wrong. Three lanterns on the top shelf had gone dim, their flames flickering like tired fireflies. He frowned and tapped the nearest one gently with his paw. It gave only a faint, sad wink.\n\nThen the door banged open, and in bustled Idris, a hedgehog with a spiky hat and a voice like a brass trumpet. \"Quincy! The festival is in two days! I want every lantern in Reedbank lit, and I want them lit grander than ever! Where are they? Why are you hiding?\"\n\nQuincy had ducked behind the counter without quite meaning to. His ears went hot. He peeked over the edge, his whiskers trembling. \"The lanterns are sleepy,\" he whispered. \"I think their oil has run low.\"\n\n\"Then we'll fix it!\" boomed Idris. But Quincy had already slipped out through the back door, his raincoat rustling softly as he followed the drizzle down to the riverbank.\n\nThere, beside the water, he found a great tangle of wet reeds knotted over the little spring where the lantern oil bubbled up. No oil was flowing at all. Quincy's heart sank, but he looked closely, the way he always did, and saw the knot clearly.\n\nHe took a deep breath. His paws felt cold, and his voice felt smaller than a pebble. But he remembered the dim lanterns waiting on their shelf, and he called out, \"Idris? Could you help me? Please?\"\n\nIdris came puffing down the path at once, followed by Mrs. Heron from the bakery and two young frogs with muddy boots. Quincy's voice was still soft, but he told them what needed doing, and everyone listened. Together they tugged and pulled, lifting the wet reeds one by one, until at last the spring began to bubble and gleam.\n\nBack in the shop, Quincy poured the fresh oil into each lantern with careful paws. One by one, the flames rose, gold and warm, filling the room with a glow that spilled out through the window onto Willow Lane.\n\nThe next evening, the festival began. Lanterns lined every path, bobbing above the river like a field of little suns. Quincy stood proudly beside the shop door in his yellow raincoat, and when villagers walked home along the glowing lane, they nodded to him and smiled. Idris waved his spiky hat and shouted, \"Quincy made all this possible!\"\n\nQuincy only smiled, a little pink in the cheeks, and felt his heart glow as bright as any lantern.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "garment": true,
+          "shop": true
+        },
+        "new_fact": null
+      },
+      {
+        "episode": 2,
+        "request": "Another adventure with Quincy, this time at the seaside, where he makes friends with a tiny crab named Dot.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 439,
+        "story": "Quincy the otter was taking a long, slow walk along the pale sand of the cove, his yellow raincoat crackling softly with every step. The morning sun warmed his fur, and the air smelled of salt and seaweed. Gulls wheeled overhead, calling to one another across the bright blue sky. Quincy liked to walk slowly here, peering into every ripple and shadow, because the cove was full of small wonders if you noticed them.\n\nThat was how he saw the rock pool. It had once been a wide, round pool, but now it was shrinking. The tide was sliding back out to sea, and the water was pulling away, leaving a tiny crab stranded on a ledge of wet stone. The crab's shell was no bigger than a button, and her small legs scrabbled at the slippery rock.\n\nQuincy's paws felt suddenly unsure. He wanted to help, but his voice stayed tucked inside him like a shy shell. He glanced left, then right, hoping someone else would come along. No one did. So he took a deep breath, and his whiskers twitched. \"Excuse me,\" he said softly. \"Are you all right?\"\n\nThe crab turned, waved two claws, and clicked cheerfully. \"I'm Dot!\" she said. \"Thank goodness someone noticed me! I've lost my pearl-shell treasure somewhere among these rocks, and I've been searching and searching. Oh, I'm so worried it's gone for good!\"\n\nQuincy's voice felt steadier now. \"Let's look together,\" he said. \"We'll find it. What does it look like?\"\n\n\"It's round and shiny, and it glows pink when the light hits it,\" Dot explained, waving her claws.\n\nSo they searched. Quincy lifted the bobbing kelp gently, while Dot peered into every crack and crevice. They looked behind a mossy stone, beneath a crooked driftwood log, and between the pebbles that clicked and rolled in the foam. Quincy's heart thumped with worry each time they turned up nothing but sand and shells. \"Don't give up,\" he whispered, more to himself than to Dot.\n\nAt last, Quincy spotted a gleam wedged under a cluster of slippery weed. He held his breath. Carefully, he pushed the weed aside, and there it was, glowing pink in the sunshine. Gently, he freed it, and Dot cheered so loudly the gulls turned their heads.\n\n\"You found it! You really found it!\" she squeaked, dancing in a circle. Quincy laughed, his raincoat crackling with joy.\n\nAs the sun sank low over the sea, painting the water gold, Dot climbed onto Quincy's paw. \"Meet me by the lantern shop tomorrow?\" she asked.\n\n\"I'd like that very much,\" said Quincy, and he smiled all the way home.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "garment": true,
+          "shop": true
+        },
+        "new_fact": null
+      },
+      {
+        "episode": 3,
+        "request": "Quincy's next adventure: a rainy market day.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 496,
+        "story": "Rain drummed on the roof of Reedbank like a thousand tiny drums. Quincy pulled his yellow raincoat tight, and it crackled softly with every step he took across the market square. Puddles shivered and rippled under the striped awnings, and the air smelled of wet earth and river mint.\n\nAt the far end of the square, Esme the water vole was hurrying from stall to stall, her whiskers dripping. Her river plums were piled in pretty baskets, but her striped awning had begun to sag. Fat drops of water gathered on its edge, then plopped, plip, plop, right onto her plums.\n\n\"Oh, oh, oh!\" Esme cried. \"My plums will be spoiled before anyone buys them!\"\n\nQuincy's heart fluttered. He wanted to help, but his paws felt heavy and his voice felt small. He looked at the awning ropes, which were tangled like a bundle of wet string. Silas the hedgehog was already there, tugging on a pole so hard that he wobbled and nearly toppled into a puddle.\n\n\"Whoops!\" Silas said cheerfully, shaking the water from his spines. \"I'm very good at carrying things. Mostly.\"\n\nQuincy took a deep breath. He thought of the lanterns at the festival, and how he had found his steady voice when it mattered. \"Excuse me,\" he said. \"Could we untangle the ropes first? Then the poles will stand straight.\"\n\nSilas grinned. \"Good idea, Quincy!\"\n\nJust then, Keiko the kingfisher zipped down from the lantern shop at the end of Willow Lane, her feathers bright blue even in the gloom. \"The lanterns are dimming in this downpour,\" she said, \"but I have an idea! If we hang the lanterns from the awnings, they will light the whole square like little suns!\"\n\nTogether they worked. Quincy held the ropes steady while Keiko looped them through the rings, and Silas heaved the heavy poles upright with a loud, happy \"Hup!\" The awning snapped taut with a sound like a drum, thwack, and the water slid safely off to the sides.\n\nQuincy looked up at the lanterns swinging gently overhead. \"Maybe we could hang them in a row,\" he said quietly, \"so the square glows from end to end.\"\n\n\"Yes!\" said Keiko. \"That's a perfect plan!\"\n\nSo they hung the glowing lanterns in a line, and soon the market square shone warm and golden, with puddles reflecting every light. Just then, Idris came splashing across the square with a basket of bread from Mrs. Heron's bakery, and he cheered to see them all. The rain softened to a gentle patter, pit, pat, pit, pat, until at last it was only a whisper.\n\nEsme wiped her paws on her apron and smiled. \"Thank you all, my friends. Now, let's have a treat.\"\n\nShe brought out a steaming pot of plum tea, and everyone sat together on the damp benches, sipping and sharing warm plums and bread. Quincy's raincoat crackled as he leaned back, and he felt a glow inside that was warmer than any lantern.",
+        "hero_named": true,
+        "established": {
+          "species": false,
+          "garment": true,
+          "shop": true
+        },
+        "new_fact": false
+      },
+      {
+        "episode": 4,
+        "request": "Tell a story about Quincy on the night of the village festival.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 460,
+        "story": "On the night of the Reedbank festival, the riverbank shimmered like a spilled box of jewels. Quincy the otter stood at the edge of the market square, his yellow raincoat giving a small crackle every time he shifted his weight. Striped awnings fluttered above the benches, and the smell of Mrs. Heron's honey cakes drifted from the bakery. Quincy loved this night. He loved it most of all when the paper boats were ready for the river parade.\n\nBut tonight something was wrong. Quincy noticed it first. The little paper boats sat in a long row along the bank, and not one of them had a lantern.\n\nOren the heron came hurrying up, his long legs wobbling. \"The parade will be ruined!\" he cried, flapping his wings. \"The boats must glide out at the bell, and they can't glide in the dark! Oh, what shall we do?\"\n\nQuincy's paws felt cold and fidgety. He wanted to hide behind a bench. Instead, he remembered how he had spoken up for Dot the crab when she was stranded in her rock pool, and how his voice had grown steadier as he worked. He took a deep breath.\n\n\"I think,\" Quincy said, and his voice came out steadier than he expected, \"we should look for the lanterns. Maybe they went somewhere.\"\n\nOren blinked. \"Oh! Yes. Yes, let's!\"\n\nCleo the frog bounced over, her eyes bright. \"I'll search the lantern shop at the end of Willow Lane!\" she croaked cheerfully. \"Quincy, you and Idris check the riverbank!\"\n\nQuincy and Idris crept along the mossy path. Somewhere in the reeds, a sound came drifting over the water. Plip, plop. Plip, plop. It was like tiny drums, soft and wet. Quincy followed it, slipping past dripping willow branches, until he spied a glint of colored light caught in a tangle of fishing line.\n\nThere, wrapped round and round a reed clump, were the three missing lanterns.\n\n\"Oh, look at that,\" Idris whispered.\n\nQuincy knelt carefully. The line was thin and tricky, but he worked it loose one knot at a time, his claws gentle and patient. Idris held the lanterns steady while Cleo hopped up with a little roll of string to tie them back onto the boats.\n\nAt the sound of the bell, the paper boats slid onto the dark water. One by one, their lanterns glowed, and they drifted down the river in a shining row. The whole village gasped, then cheered until the bridge rang with it.\n\nOren clapped his wings. \"You did it, Quincy!\"\n\nQuincy smiled, his cheeks warm. He walked back to the market square, where the lanterns glowed just as they had at the start of the night, and he felt his heart settle like a boat finally floating home.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "garment": true,
+          "shop": true
+        },
+        "new_fact": true
+      }
+    ]
+  },
+  {
+    "series": "quincy",
+    "with_memory": false,
+    "episodes": [
+      {
+        "episode": 1,
+        "request": "A story about Quincy, a shy otter who wears a yellow raincoat and runs the village lantern shop.",
+        "status": "success",
+        "operation": "new_story",
+        "words": 565,
+        "story": "In the rainy riverside village of Puddlecross, where the cottages leaned together like old friends sharing an umbrella, there was a little lantern shop with a brass bell over its door. The shop belonged to Quincy, a shy otter who wore a yellow raincoat that crackled softly whenever he moved. Quincy loved his lanterns. He loved their paper walls, their glass chimneys, and the warm gold light they made when they were lit.\n\nOne grey afternoon, the drizzle came down like a soft grey blanket. Quincy was dusting the shelves when he noticed something strange. The festival lanterns, the big ones meant to hang along the river path for the rainy evening celebration, kept flickering dim. He lit one, and it glowed for a moment, then sighed and went dark again.\n\n\"Oh dear,\" Quincy whispered, tugging his raincoat hood. \"Oh dear, oh dear.\"\n\nThat evening, the whole village gathered in the meeting hall to talk about the festival. Quincy sat near the back with his paws folded. He had an idea. He was almost sure it was a good idea. But when Mayor Brindle asked if anyone had something to share, Quincy's voice curled up tight, like a snail tucked into its shell.\n\nHe said nothing. The moment slipped away, and so did his courage.\n\nAfterward, a bright voice came fluttering up beside him. It was Yara the heron, her long legs clattering on the floorboards. \"Quincy! You look like a wet sock that's lost its puddle. What's the matter?\"\n\nBehind her, Arlo the hedgehog rolled over with a cheerful huff. He was small and round and very patient. \"We need help,\" Arlo said. \"We're trying to find out why the lanterns keep going out, and we think you might know something.\"\n\nQuincy swallowed. Then, very quietly, he said, \"I think it's the damp. The paper is soaking up the wet air. If we wrapped each lantern in oiled paper, the rain couldn't get in.\"\n\nYara's feathers puffed up with delight. \"That's brilliant! Why didn't you say so in the meeting?\"\n\nQuincy looked at his paws. \"I tried,\" he said. \"But my voice stayed hiding.\"\n\n\"Then let's bring it out together,\" said Arlo kindly. \"Three voices are louder than one.\"\n\nSo that night, the three friends worked side by side. Quincy measured and cut the oiled paper with careful snips. Yara hopped from lantern to lantern, chattering like a happy brook. Arlo tied each bundle with neat little knots. Outside, the rain drummed on the roof, but inside the shop it smelled of candle wax and fresh paper.\n\nWhen the last lantern was wrapped, they carried them out along the river path, one by one, through the glistening drizzle. Each lantern glowed steady and warm, like a small sun cupped in their hands.\n\nThe festival evening came at last. The village gathered along the river, umbrellas bobbing like colourful mushrooms. Mayor Brindle stood on a stone step and lifted her lantern high. \"Who thought of keeping our lights so bright?\" she asked.\n\nYara pointed a long wing straight at Quincy. Arlo nudged him gently forward.\n\nQuincy's cheeks turned pink. But this time, his voice came out, small and clear. \"I did,\" he said. \"And my friends helped me.\"\n\nThe village cheered. The lanterns swayed and glowed along the river, and Quincy stood in his yellow raincoat, smiling as the golden light danced across the water.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "garment": true,
+          "shop": true
+        },
+        "new_fact": null
+      },
+      {
+        "episode": 2,
+        "request": "Another adventure with Quincy, this time at the seaside, where he makes friends with a tiny crab named Dot.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 218,
+        "story": "Quincy wandered across the rocky cove at low tide, his bucket swinging. The tide pools sparkled like scattered mirrors, and the air smelled of salt and seaweed. Then something small scuttled between the rocks, quick as a whisper. \"Something is brewing,\" Quincy said to himself, and he crouched down to look. Under a heavy pebble, two tiny claws waved. \"Help! I'm stuck, and my shell is far too small!\" squeaked a voice. It belonged to Dot, a crab no bigger than a button. Quincy lifted the pebble gently, and Dot scrambled out, puffing with relief. \"Thank you! I'm Dot, and I'm on a quest for a new shell that fits me perfectly.\" \"Then we'll search together,\" said Quincy. They peered into one pool after another, past waving anemones, striped sea snails, and a grumpy old starfish who wouldn't budge. Dot chattered about every shell she passed. \"Too wobbly! Too spiky! Too full of someone else's sand!\" Quincy giggled, and they kept searching. At last, in the deepest pool, they spotted one, shiny and round, glinting in the sunlight. Dot clapped her claws. \"It's perfect!\" \"We found it together,\" Quincy grinned. \"Let's meet here again at the next low tide.\" Dot waved as she tried on her new home, and Quincy knew the cove would always hold a friend.",
+        "hero_named": true,
+        "established": {
+          "species": false,
+          "garment": false,
+          "shop": false
+        },
+        "new_fact": null
+      },
+      {
+        "episode": 3,
+        "request": "Quincy's next adventure: a rainy market day.",
+        "status": "clarification_needed",
+        "operation": "episodic",
+        "words": 0,
+        "story": "",
+        "hero_named": false,
+        "established": {
+          "species": false,
+          "garment": false,
+          "shop": false
+        },
+        "new_fact": false
+      },
+      {
+        "episode": 4,
+        "request": "Tell a story about Quincy on the night of the village festival.",
+        "status": "success",
+        "operation": "new_story",
+        "words": 481,
+        "story": "The harvest festival had come to the village of Little Brindle, and the square was alive with color. Paper lanterns swayed from every branch and pole, painted red and gold and the soft green of new leaves. Quincy hopped off the cart with a whoop, clutching a sticky bun in one hand and his grandmother's shawl in the other. \"Hurry, Quincy,\" laughed his mother, \"the fiddlers are already tuning up!\"\n\nBut as the sun slid behind the hills, something strange happened. The lanterns began to dim, one by one, like candles being pinched out. A hush rippled across the crowd.\n\n\"The sky-path lantern is gone,\" whispered old Ugo, the tortoise who had kept the festival's lamps for a hundred harvests. He moved slowly, his shell gleaming with dew. \"Without it, the path of light cannot shine.\"\n\nQuincy's ears pricked up. Every festival he had ever known ended with that shimmering river of light tumbling across the sky. He could not let it vanish. \"I'll find it!\" he declared.\n\nA flutter of silver wings swooped down. It was Vesna, a quick and cheerful moth, her wings dusted with glitter. \"I can smell the lantern's glow,\" she chirped, \"and there's a trail of sparkles leading past the honey-cake stall. Follow me!\"\n\nThey zigzagged between stalls, past bunting and bobbing apples, until they reached a wooden table heaped with golden honey cakes. Behind it sat Paz, a small hedgehog with trembling paws. She blushed when she saw them. \"I-I saw a fox carrying something glowing,\" she whispered, \"but I didn't want to say so in case I was wrong.\"\n\nQuincy knelt beside her. \"Thank you, Paz. Your clue is a big help.\" Paz's prickles relaxed, and she pressed a warm honey cake into his hand.\n\nThe trail led behind the barn, where Ugo waited, slow and steady. He peered at the lantern tucked into the hay, its light softly pulsing. \"The wise ones at the council planned a surprise,\" Ugo said gently. \"They hid it so the sky would dazzle when we least expect it. But the path needs a helper to carry it home.\"\n\nQuincy lifted the lantern with both hands, careful as holding a bird's egg. Vesna fluttered ahead, lighting the way, while Paz and Ugo followed close behind.\n\nBack in the square, they set the lantern on its tall iron post. Quincy struck the match, and the glow spilled out like warm honey. Then the sky-path blazed to life, a ribbon of gold spanning from roof to hilltop. The whole village gasped and then cheered, clapping and stamping and singing.\n\nLater, Quincy walked home beneath the glowing lanterns with his mother's hand in his. Paz waved from her stall, and Ugo nodded slowly from his cushion. Vesna twirled one last loop above his head. Quincy felt full, from the honey cake and from the joy of a night shared with friends.",
+        "hero_named": true,
+        "established": {
+          "species": false,
+          "garment": false,
+          "shop": true
+        },
+        "new_fact": false
+      }
+    ]
+  },
+  {
+    "series": "marigold",
+    "with_memory": true,
+    "episodes": [
+      {
+        "episode": 1,
+        "request": "A story about Marigold, a badger who bakes moon-shaped bread, and her best friend Barnaby, a sleepy owl.",
+        "status": "success",
+        "operation": "new_story",
+        "words": 335,
+        "story": "In a tree-root kitchen at the top of a sleepy hill, a badger named Marigold rolled up her sleeves. She had flour on her nose and a smile on her face. \"Tonight, I will bake a moon bread,\" she said. \"For my friend who has never been able to touch the moon.\"\n\nShe mixed, and she kneaded. She pressed the dough into a round shape and gave it a curve, just like a silver crescent. Then she slid it into her cozy oven. Pop! Fizz! Whoosh! The loaf began to glow, warm and golden, like a little moon all its own.\n\nThen, with a gentle puff, the bread rose right out of the oven and floated through the window.\n\n\"Oh no!\" cried Marigold. \"Barnaby, wake up!\"\n\nBarnaby was her best friend, an owl with very sleepy eyes. He yawned. \"Hoo-aaah. Did someone say bread?\"\n\n\"It's floating away!\" said Marigold. \"Come on!\"\n\nThey scrambled up the hillside, past the swaying grass. Swish, swish, swish went their feet. The glowing bread drifted higher and higher. Barnaby flapped his wings, but a big yawn tugged at him, and his eyes began to droop. He tipped sideways on a branch.\n\n\"Barnaby,\" Marigold whispered gently. Then she gave a loud, cheerful hoot. \"HOOT! HOOT!\"\n\nBarnaby jerked awake. \"Hoo! I'm up! I'm up!\"\n\nTogether they flew, swoop and dive, until Marigold leapt and Barnaby grabbed. Plop! The warm moon bread landed softly in their arms.\n\nAll over the meadow, sleepy creatures lifted their heads. A hedgehog, a field mouse, and a snoozing rabbit came hopping over. \"Is that moonlight I smell?\" asked the rabbit.\n\nMarigold broke the bread into three, then four, then five pieces. Everyone got a share. Crunch, munch, mmm! The animals sighed happily under the big silver moon.\n\nAt last, Marigold and Barnaby walked home slowly, side by side. Barnaby yawned a huge, happy yawn. \"Hoo-aaah. That was the best bread ever.\"\n\n\"It was,\" said Marigold, and she tucked her paw into his wing as they walked along.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "craft": true,
+          "friend": true
+        },
+        "new_fact": null
+      },
+      {
+        "episode": 2,
+        "request": "Another adventure with Marigold, who finds a lost hedgehog named Pepper at her back door.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 302,
+        "story": "One starry evening, Marigold was tidying her tree-root kitchen when she heard it. Tap. Tap. Tap. A tiny knock at the back door. Marigold opened it wide, and there on the doorstep sat a very small hedgehog. Her prickles were drooping, and she was sniffling. Sniff, sniff, sniff. \"Oh my, you look lost,\" said Marigold. \"I'm Pepper,\" whispered the hedgehog. \"I wandered too far, and now I can't find my burrow.\" Marigold gave her a warm hug and said, \"Don't you worry. We'll find it together!\" She pulled a moon-shaped bread crumb from her apron pocket and placed it in Pepper's paw. Pepper nibbled it, and her sniffles stopped. Then Marigold and Pepper stepped out onto the hillside. Rustle, rustle went the grass. Crunch, crunch went the prickly leaves on the trail. But soon the trail ran out, and the meadow looked wide and dark. \"Hmm,\" said Marigold. \"We need a clever friend.\" So she cupped her paws and called, \"HOOOT! HOOOT!\" From under a bush came a yawn. Barnaby the badger stretched and blinked. \"Did someone say hoot?\" he mumbled sleepily. \"We need your help,\" said Marigold. Barnaby gave a big yawn, then a loud hoot that rang across the meadow. Squeak! A field mouse popped out of the grass. \"I know the way to the rabbit's clover!\" she squeaked. \"Follow me!\" Off they hurried, hop, hop, hop, past the stones, over the hill, until they reached a patch of clover. Beneath it was a little round door. Pepper gasped. \"That's my home!\" Pepper curled into a cozy ball and tucked in safely. Marigold tucked a leaf over her, just as a good friend should. Then Marigold waved goodnight beneath the big silver moon, and Barnaby yawned happily beside her. \"Goodnight, Pepper,\" called Marigold. \"Goodnight, Marigold,\" came a small, sleepy voice.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "craft": true,
+          "friend": true
+        },
+        "new_fact": null
+      },
+      {
+        "episode": 3,
+        "request": "Marigold's next adventure: the first snow of winter.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 321,
+        "story": "One morning, Marigold woke up to a hush. Her tree-root kitchen was quiet, and the light through the window was soft and silvery. She peeked outside. The whole hillside meadow was white! Snow was falling in tiny, twirling flakes. \"Oh, Quill!\" she whispered. \"Wake up! It's the first snow of winter!\"\n\nQuill gave a sleepy yawn. \"Hmm? Snow? Just five more minutes...\"\n\n\"No time for five minutes!\" said Marigold, and she gave a happy hoot, just like a little owl. Quill sat up with a start. \"Hoo-hoo! Now I'm awake!\"\n\nThey hurried out into the snow. Crunch, crunch, crunch went their boots. Then Marigold stopped. \"Quill, where is Pepper's burrow? It's hidden under all this snow!\"\n\nJust then, a clever little field mouse named Farah scurried up. \"Follow me!\" she squeaked. \"I know the way across the meadow to the rabbit's clover.\"\n\nFarah hopped across the drifts. Quill hooted to call the way, and Marigold trotted behind. Whoosh went the wind. Plip, plop went the snowflakes. At last, Marigold spotted a tiny round door beneath the clover. \"There you are, Pepper!\" she called.\n\nPepper poked her nose out, shivering. \"I'm so cold,\" she whimpered.\n\nMarigold did not hesitate. She opened her basket and pulled out a warm, golden moon-shaped bread. \"Here, share this with everyone,\" she said. So she broke it into three big pieces, one for Pepper, one for Farah, and one for Quill. Then the chilly animals from under the snow came out to join them, and each one got a warm crumb.\n\n\"Mmm,\" said Pepper, smiling. \"Now I feel toasty.\"\n\nThe snow kept falling, soft and slow. Farah tucked herself beside Pepper. Quill curled up next to Marigold, yawning again. Marigold pulled a cozy leaf over her friends. Hush, went the snow. Hush, went the wind.\n\nAnd under the big silver moon, everyone snuggled close together, warm and content, watching the first snow of winter drift gently down.",
+        "hero_named": true,
+        "established": {
+          "species": false,
+          "craft": true,
+          "friend": true
+        },
+        "new_fact": true
+      },
+      {
+        "episode": 4,
+        "request": "Tell a story about Marigold on her birthday.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 274,
+        "story": "Marigold's Moon Birthday\n\nOn the morning of her birthday, Marigold the badger woke up with a wiggle and a yawn. She opened her back door and gasped. Along the grass lay a trail of wrapped leaves, tied with tiny twigs, all the way to the hillside meadow. \"Oh my!\" said Marigold. \"Who could have left these?\"\n\nShe tiptoed along the trail. Rib-bit, rib-bit went a frog from the pond. Plop, plop went the dew from the clover. Then Marigold heard a sleepy hoot. It was Nadia, her best friend, peeking from under a fern. \"Happy birthday, Marigold,\" Nadia yawned. \"I hooted to call our friends, so they could come and celebrate with you.\"\n\nHop, hop, hop came Rafi the rabbit, bouncing up the hill with a big, floppy bow on his ears. \"I brought you a present!\" he cried, and handed Marigold a shiny pebble that sparkled like a star. Next came Cleo the field mouse, scurrying with a bundle of acorn cups. \"I brought a path of leaves and some tiny treats,\" squeaked Cleo proudly. \"Follow me, everyone!\"\n\nMarigold baked her moon-shaped bread in the cozy oven. Ding! went the timer. Marigold cut the bread into three slices, one for Nadia, one for Rafi, and one for Cleo. \"And one for me,\" she giggled, \"because it's my birthday!\" Everyone munched and cheered, crunch, crunch, crunch.\n\nWhen the moon rose high and silver, the friends snuggled together under a big, crinkly leaf. Marigold pulled it up to her chin, and her friends tucked in close beside her. \"This was the best birthday ever,\" Marigold whispered. And the silver moon smiled down on them all.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "craft": true,
+          "friend": false
+        },
+        "new_fact": false
+      }
+    ]
+  },
+  {
+    "series": "marigold",
+    "with_memory": false,
+    "episodes": [
+      {
+        "episode": 1,
+        "request": "A story about Marigold, a badger who bakes moon-shaped bread, and her best friend Barnaby, a sleepy owl.",
+        "status": "success",
+        "operation": "new_story",
+        "words": 350,
+        "story": "High on a grassy hilltop, under a big round moon, there was a cozy little bakery. It belonged to Marigold, a badger with flour on her nose and a smile as wide as a loaf. Every night she baked bread shaped like the moon, so the sky would have something sweet to shine beside.\n\nOne evening, Marigold opened her oven door. Thump, went the tray onto the table. She looked at the loaf and frowned. \"Oh dear. It's much too pale to shine.\"\n\nOn a branch outside the window sat Barnaby, her best friend, a sleepy owl. He blinked his big round eyes. \"Hoo-hoo, I can help,\" he yawned. \"I'll watch the dough rise.\"\n\nSo Barnaby perched beside the bowl. Soft and slow, the dough puffed up. Puff, puff, went the dough. Then Barnaby's head began to nod. Bob, bob, bob, went his head. Snore, snore, went Barnaby.\n\n\"Barnaby, wake up!\" called Marigold. He blinked. \"Hoo? Oh, I'm awake!\" But soon his eyes drooped again.\n\nMarigold had an idea. She hummed a little tune, then sang it softly. \"Round as the moon, warm as the sun, bread for my friend, the work is done.\" Barnaby giggled and sat up tall. \"Sing it again!\" So she did, and each time she sang, Barnaby stayed awake a little longer.\n\nNext, Marigold brushed the loaf with a spoonful of golden honey. Drip, drip, drip went the honey. Into the oven the moon-bread went, sizzle, sizzle, sizzle.\n\nWhen the bell went ding, Marigold lifted out the loaf. It glowed gold, just like a real moon. Barnaby's eyes grew wide. \"Hoo-hoo! It's shining, and I'm still awake to see it!\"\n\nThey carried the bread to the window and broke it in two. Crunch, crunch went the crust. They shared every warm, sweet bite while the moon climbed higher and higher up the sky.\n\nBarnaby tucked his wings close and leaned against Marigold's shoulder. \"Thank you for singing,\" he whispered. Marigold hugged him gently. \"Thank you for watching the dough.\"\n\nAnd beside her friend, by the window glow, Barnaby drifted off with a happy little hoo.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "craft": true,
+          "friend": true
+        },
+        "new_fact": null
+      },
+      {
+        "episode": 2,
+        "request": "Another adventure with Marigold, who finds a lost hedgehog named Pepper at her back door.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 363,
+        "story": "One evening, just as the sky turned the colour of peaches, Marigold heard a small scratching sound at her back door. She opened it carefully, and there on the step was a round, prickly bundle. It was a hedgehog, curled up tight like a pincushion. \"Hello,\" said Marigold softly. The bundle uncurled a tiny bit, and a pair of shiny black eyes peeked out. \"I'm Pepper,\" whispered the hedgehog. \"I think I'm lost.\"\n\nMarigold sat down beside her on the step. \"Oh dear. Where do you live?\"\n\n\"Under the blackberry bushes, past the hedgerow,\" said Pepper, sniffling a little. \"I went looking for beetles and then I couldn't find my way back.\"\n\n\"Then we'll find it together,\" said Marigold, and she tucked her blanket around her shoulders, for the air was getting cool. Pepper trotted down the garden path beside her, her little feet going pit-pat, pit-pat.\n\nThey passed the pond, where the frogs were singing. They passed the compost heap, which smelled warm and earthy. Pepper stopped once to sniff at a fallen leaf, and Marigold waited patiently.\n\nThen a soft voice called from the apple tree. \"Whooo goes there?\" It was Soren the owl, his feathers fluffed and his big round eyes glowing in the dusk. \"You are looking for the blackberry bushes, I think,\" he said calmly. \"Follow the stone wall, then turn left at the old gate.\"\n\n\"Thank you, Soren,\" said Marigold. \"You're very wise.\"\n\nSoren blinked slowly. \"I have had many long nights to learn it.\"\n\nThey followed the stone wall, and at the old gate they turned left. There, beneath the tangled blackberry bushes, a little light glowed. Pepper gave a squeak of joy and scurried forward. Three small hedgehogs came tumbling out to meet her, and a bigger hedgehog with a kind, wrinkled nose gave her a warm snuffle.\n\n\"You found her!\" cried the mother hedgehog. \"Thank you, thank you!\"\n\nPepper turned and waved her tiny paw at Marigold. \"Goodnight, Marigold!\"\n\n\"Goodnight, Pepper,\" called Marigold, waving back. Then she walked home through the soft purple dusk, and when she reached her back door, she turned around. From the hedgerow, a small prickly shape was still waving.",
+        "hero_named": true,
+        "established": {
+          "species": false,
+          "craft": false,
+          "friend": true
+        },
+        "new_fact": null
+      },
+      {
+        "episode": 3,
+        "request": "Marigold's next adventure: the first snow of winter.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 315,
+        "story": "One crisp morning, Marigold woke to a hush. The whole house felt quiet, as if it were holding its breath. She tiptoed to her window and gasped. Outside, tiny white flakes were drifting down, slow and soft, like feathers let go from the sky.\n\n\"The first snow of winter!\" Marigold whispered. She pulled on her red mittens, her warmest scarf, and her boots, and out she ran into the meadow at the edge of the pine wood.\n\nA snowflake floated right above her nose. Marigold reached up on her tiptoes. The snowflake danced away, just out of reach. \"Come back!\" she giggled, jumping and spinning.\n\nFrom behind a snowy log hopped a small white hare with long, quiet ears. \"You will never catch it that way,\" said the hare softly. \"My name is Paz. The snowflakes do not fall straight down. They follow the wind through the pines.\"\n\n\"Will you show me?\" asked Marigold.\n\nPaz nodded and led her along the edge of the wood. The pine branches swayed, and the wind whispered through the needles. Paz stopped beside a tall tree and held very still. \"Wait,\" Paz said. \"Watch the wind.\"\n\nA gust rushed through the branches. Snowflakes came swirling down, spinning like tiny stars. One drifted lower, lower, and landed softly on Marigold's red mitten.\n\n\"Oh!\" Marigold breathed. The snowflake sparkled, shimmering like a little jewel, then sat still as a secret.\n\n\"It is beautiful,\" Marigold said. Paz blinked slowly and smiled in her hare way. \"Yes,\" Paz agreed. \"It is.\"\n\nMarigold held her mitten very carefully and walked back toward home. Her boots crunched happily in the new snow. \"I have to show everyone!\" she said, hurrying up the path.\n\nAt her window, Marigold looked back over the meadow. The first snow now covered everything like a soft white blanket, and she could already see Paz's footprints winding off into the pines.",
+        "hero_named": true,
+        "established": {
+          "species": false,
+          "craft": false,
+          "friend": false
+        },
+        "new_fact": false
+      },
+      {
+        "episode": 4,
+        "request": "Tell a story about Marigold on her birthday.",
+        "status": "success",
+        "operation": "new_story",
+        "words": 310,
+        "story": "Marigold the hedgehog woke up with a wiggle and a bounce. Today was her birthday! She curled out of her burrow and hurried into the meadow. \"Good morning, birthday!\" she sang. But nobody called out. Not a whisper, not a hop, not a single hello.\n\n\"Hmm,\" said Marigold. She tapped her prickly nose. \"Maybe everyone is extra sleepy today.\"\n\nShe searched behind the mossy stones. She peeked under the fern leaves. She looked all the way to the big round table under the apple tree. Still, nobody was there.\n\nThen she heard a soft humming. Hmm, hmm, hmm-hmm! It came from behind the apple tree.\n\nMarigold tiptoed closer. Closer. Closer still. Then she heard a loud \"SURPRISE!\"\n\nOut jumped Farah the rabbit, waving a bright paper banner. Out tumbled Wilder the badger, carrying a lumpy, wobbly cake with both paws.\n\n\"Happy birthday, Marigold!\" they shouted together.\n\nMarigold gasped. \"You remembered! You really remembered!\"\n\nWilder wobbled. The cake wobbled. \"Oh no, oh no, oh no,\" he said. He stepped one way, then the other way. Then he tripped over a root.\n\nWhoops! The cake tipped. But Farah quickly caught the edge, and Marigold caught the other, and together they set it safely on the table.\n\nWilder sat up and blinked. There was frosting on his nose. Everyone giggled, and then everyone laughed, and the meadow filled with happy noise.\n\n\"Now the candles!\" said Farah. Marigold climbed onto a stool. Her friends gathered close.\n\n\"Ready?\" asked Wilder. \"One, two, three!\"\n\nMarigold took a big breath and blew. Puff! Every candle went out.\n\n\"What did you wish for?\" asked Farah.\n\nMarigold smiled and looked at her friends. \"I wish for more birthdays just like this one,\" she said.\n\nThe apple tree rustled its leaves, as if it agreed. And under its branches, four friends shared the sweetest, lumpiest cake in the whole meadow.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "craft": false,
+          "friend": false
+        },
+        "new_fact": true
+      }
+    ]
+  },
+  {
+    "series": "fitzgerald",
+    "with_memory": true,
+    "episodes": [
+      {
+        "episode": 1,
+        "request": "A story about Fitzgerald, a retired space-captain turtle who keeps a tiny rocket in his garden shed and talks to the stars.",
+        "status": "success",
+        "operation": "new_story",
+        "words": 334,
+        "story": "Every night, Fitzgerald the turtle sat at the bottom of his garden and spoke to the stars. He had once been a space-captain, but he had left active duty long ago, and now he spent his days pottering among the cabbages. He still liked to say good evening to his old friends up there. Lately, though, the stars had gone quiet. Jory, a curious young hedgehog from over the wall, noticed. \"Why don't they answer?\" Jory asked. Fitzgerald sighed. \"Perhaps they have forgotten me. I am far too old for adventures now, Jory. My knees creak and my shell feels heavy.\" That night, a faint blue blink came from a far-off star. Fitzgerald's heart gave a small, surprised jump, and he rose so quickly his shell creaked. He hesitated, wondering whether a retired turtle had any business answering a signal at all. Then he remembered his old crew, the laughing ones who had never once let him doubt himself, and he made up his mind. Under a dusty tarpaulin in the tin shed sat his tiny rocket. Lenka the tree frog, who was very good with knots, checked every rope twice while Fitzgerald polished the old hatch. He remembered the crew humming on long night shifts, and his paws stopped trembling. \"Safe as a teacup,\" Lenka said at last. They lifted into the sky with a gentle hiss, and the garden shrank to a patchwork of shadows. The signal turned out to be a lost star-lantern, flickering and frightened. \"It needs someone to guide it home,\" Fitzgerald said softly. So they did, one slow loop after another, until the lantern steadied and settled into its place. The stars began to hum a soft reply. Back in the garden, Fitzgerald and Jory sat together under the glowing sky while the rocket rested safely in its shed. \"Captain,\" Jory said, \"I think they remembered you after all.\" Fitzgerald smiled, and for the first time in a long while, he felt useful, and he felt at home.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "rocket": true,
+          "stars": true
+        },
+        "new_fact": null
+      },
+      {
+        "episode": 2,
+        "request": "Another adventure with Fitzgerald, who meets a shy moth named Perrin drawn to his shed lamp.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 739,
+        "story": "Every evening, when the sun slipped behind the village rooftops and the garden went the colour of weak tea, Fitzgerald the turtle climbed onto the old wooden step outside his tin shed and waited. He was a retired space-captain, and he had learned that a good captain never rushed a visitor. Beneath the dusty tarpaulin inside the shed, his tiny rocket slept, and above the door hung the lamp, a small round glow that had been lit for as long as anyone could remember.\n\nTonight the lamp had a visitor.\n\nA moth circled it, round and round, her wings catching the light so that they shimmered like the inside of a seashell. She came close, then closer, then flicked away as though the lamp had said something rude. Each time she drew near, she darted behind the watering can by the wall and peeked out again, and each time Fitzgerald turned his head towards her, she vanished completely.\n\n\"Good evening,\" said Fitzgerald, in the mild voice he used for frightened hedgehogs and cross gardeners. \"You need not hurry on my account.\"\n\nThe watering can said nothing. Neither did the moth.\n\nFitzgerald did not look at her directly. He looked at the lamp instead, and at the stars coming out one by one, and he said nothing more. Presently he noticed something. Each time the moth hid, her wings grew a little dimmer, the way a candle does when someone closes the window. He did not say so. A captain who points at a worry only makes it heavier. Instead, he waited, and he went on talking softly to the stars about the day's weather, which had been dull, and the cabbages, which had been sulky.\n\nBy the time the sky had turned to deep blue, the moth had drifted out from behind the watering can. She landed on the edge of the lamp's glass, very close, though she kept her face turned away.\n\n\"Perrin,\" she whispered at last. \"My name is Perrin. I came because your light is the only one that doesn't blink at me. The others all seem to want me to leave.\"\n\n\"Then you are welcome to stay as long as you like,\" said Fitzgerald. \"Light belongs to whoever needs it.\"\n\nThat was when the wind arrived. It came rushing over the garden wall in a sudden gust, and the shed door, which had never been properly latched, swung shut with a clap like a dropped book. Perrin gave a small cry. Her light flickered, then flickered again, growing fainter, because the shed was dark inside and the lamp had gone out in the draught.\n\n\"Stay calm,\" said Fitzgerald, and he meant it for himself as much as for her. He had been in tighter places than a shed, though not many that felt so important.\n\nHe thought quickly. The tarpaulin rustled as he tugged it aside, and there sat his tiny rocket, its little lamp still glowing faintly at the nose. \"Perrin, come here, and keep close to my shell. We are going through the gap under the wall.\"\n\nThe gap was narrow, and the grass was damp and cold. Fitzgerald went first, slow and steady, his lamp-light sweeping ahead across the stones. Perrin followed close behind, her wings beating weakly, then less weakly, as the light of the rocket warmed her. Her wings began to brighten. Ahead, on the far side of the wall, a shape stood waiting with a lantern held high.\n\n\"Fitzgerald!\" called Jory, who lived just over the wall and had been watching the gap for the last few minutes. \"I thought you might need a hand.\"\n\n\"I need no hand,\" said Fitzgerald, with dignity, \"but I will accept a lantern.\"\n\nThey squeezed through together, and Perrin fluttered out into the open air. For a moment she spun in a circle, her light blooming so bright that even the watering can seemed to glow. Then she came to rest on Fitzgerald's shell, and she was quiet for a long time.\n\n\"Thank you,\" she said at last, and this time she did not hide her face. \"I will visit your lamp every evening, if you will let me.\"\n\n\"I would like that very much,\" said Fitzgerald.\n\nBack in the garden, the lamp above the shed had been relit, and Perrin settled on its warm glass edge. Overhead, the stars began to hum their soft reply, and Fitzgerald, dignified as ever, hummed back.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "rocket": true,
+          "stars": true
+        },
+        "new_fact": null
+      },
+      {
+        "episode": 3,
+        "request": "Fitzgerald's next adventure: a foggy morning.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 868,
+        "story": "The fog came rolling over the garden before the sun had properly woken. It slid across the cabbages, wrapped itself around the water butt, and settled over the tin shed like a damp grey blanket. Only the shed lamp kept glowing above the door, a pale little moon that did its best to be seen.\n\nFitzgerald, who had been a space-captain once and still thought of himself as one before breakfast, stepped out from beneath his cabbage leaf with great dignity. He had not expected the morning to be so thick. A turtle likes to see where he is going, even when he is only going to the end of the path.\n\nThen he heard it. A faint ting, far off, like a spoon tapped against a teacup. Then another. Then silence, as if the bell had decided to wait and see whether anyone was listening.\n\n\"Hello?\" said Fitzgerald, politely, to the fog.\n\nThe fog said nothing. It was not that sort of fog.\n\nA rustle came from the hedge, and out tumbled a small hedgehog with a worried face and a scarf that was slightly too big for her. She stopped when she saw him and rolled her quills back into a neat, anxious shape.\n\n\"Oh. Oh dear. I'm sorry, I didn't see you. I can't see anything today,\" she said. \"My name is Wilder. I've lost my bell. It was on a string round my neck, and it rang every time I moved, and then the mist came, and now it rings and I can't find it.\"\n\n\"It is ringing now,\" said Fitzgerald. \"Listen.\"\n\nThey listened. Ting. Ting. It came from somewhere beyond the wall, softened by the fog into something almost like a song.\n\nWilder's quills loosened a little. \"Do you think you could help me find it?\"\n\nFitzgerald considered this with the seriousness it deserved. \"I think,\" he said, \"that we should look at the lamp first. The lamp has been watching this garden for a great many foggy mornings, and it knows where things are.\"\n\nThe shed lamp glowed steadily above the door, and as they came closer, its light seemed to lean towards them, as if it were nodding. Fitzgerald noticed, too, that the fog thinned in a ring around the lamp, and that the ticking seemed to come from the same direction the fog was drifting. Something was gathering the mist and carrying it away.\n\nThey crept along the bottom of the garden wall, where the damp stones were cool and the grass was heavy with drops. Wilder kept stopping to listen, and Fitzgerald kept stopping to let her. It was a patient sort of search. Neither of them hurried.\n\nAt last they reached the gap under the wall, the little hollow that led to Jory's side. The bell rang again, clearer now, just beyond it. Fitzgerald bent low and saw a thin grey thread of fog being pulled through the gap, as neatly as a ribbon through a needle's eye.\n\n\"Well,\" said Wilder, in a very small voice. \"It's a squeeze.\"\n\n\"It is,\" agreed Fitzgerald. \"But we are both rather good at squeezes. You go first. I will keep my eyes on the lamp so that we do not lose our way.\"\n\nWilder went through, grumbling only a little. Fitzgerald followed, his shell scraping softly on the stones, and for a moment the fog was so thick that he could not see anything at all. He stopped. He was not frightened, not exactly. He was simply waiting, the way a captain waits when the instruments have gone quiet.\n\nThen he understood. On the far side of the wall, a small cloud of fog was curled up in a hollow, and in its middle sat a tiny silver snail with a glass lantern on her back, polishing the fog into shining drops and flicking them away. Her bell had been fastened to her shell by mistake, and every time she turned, it had rung and drawn the mist after it. The fog had only been trying to keep her company.\n\n\"You have been gathering the mist,\" said Fitzgerald gently. \"And the bell has been calling for help.\"\n\nThe snail blinked, and the last of the fog drifted away in long grey ribbons. There, caught on a bramble near the far side of the wall, hung a little brass bell with a faded blue ribbon.\n\nWilder gave a squeal of delight and carefully unhooked it. The bell gave one last happy ting, and this time it sounded almost like a thank you.\n\nBy the time they climbed back through the gap, the sun had found its way through the clouds. The fog was lifting from the garden like a sheet being drawn off a bed. Drops sparkled on every leaf, and the tin shed dripped cheerfully in the warmth.\n\nFitzgerald settled himself in a patch of sunshine beside the shed door, directly beneath the lamp. Wilder sat down beside him, the bell tucked safely in her scarf.\n\n\"Thank you for waiting for me,\" she said.\n\n\"Thank you for asking,\" said Fitzgerald. He closed his eyes and let the sun warm his shell. It was, he thought, a very fine morning after all.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "rocket": false,
+          "stars": false
+        },
+        "new_fact": false
+      },
+      {
+        "episode": 4,
+        "request": "Tell a story about Fitzgerald and the longest night of the year.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 756,
+        "story": "On the longest night of the year, the stars seemed to pause above the garden, as if they had all taken a breath and forgotten to let it out. Fitzgerald sat in his usual place beside the shed lamp, his shell warm from the day's last sunlight, and considered the sky with the dignity of a turtle who had once captained a rocket and had never quite stopped missing it.\n\nThe lamp above the shed door flickered. It flickered again, slowly, the way a tired person blinks at the end of a long day.\n\n\"You too?\" said Fitzgerald. \"It is a very long night. I shall keep you company.\"\n\nThe fog came up over the garden wall like a grey tide, curling along the bricks and sliding toward the gap beneath. Somewhere in the murk a small, uneasy fluttering began. Fitzgerald turned his head and saw a night moth circling the lamp, round and round, her wings brushing the glass as if she could not decide whether the light was a friend or a riddle.\n\n\"Good evening,\" Fitzgerald said gently.\n\nThe moth gave a startled leap and vanished into the shadow beside the shed. Fitzgerald did not chase her. Turtles know a great deal about waiting, and he simply hummed a small, steady tune, the sort one hums to a kettle that is taking its time, and kept his gaze on the lamp.\n\nA gust came rushing along the wall. The shed door swung wide with a creak, then slammed shut with a clatter that rattled the lamp's chain. The moth gave a thin cry from somewhere within the dark.\n\n\"Oh dear,\" said Fitzgerald. \"That door has never had a proper latch, and it has never once been polite about it.\"\n\nHe waited. He hummed. After a long while a small voice came through the crack beneath the door.\n\n\"My name is Calla,\" it said, wobbling. \"I was flying home, and the dark came down all at once, and I can't find the way. Everything here looks the same. I'm frightened that I'll never get out before the night ends.\"\n\n\"That is a very reasonable thing to be frightened of,\" said Fitzgerald. \"Would you like to come and sit by the lamp? It is much easier to think near a light that keeps its promises.\"\n\nIt took Calla some time. She came out in small, cautious loops, landing on the rim of the lamp, then the edge of the step, then the very tip of Fitzgerald's shell, where she sat quite still and did not speak for a long while. Fitzgerald did not mind. He had found that most fears grow smaller when someone is willing to sit beside them.\n\n\"The stars are very far tonight,\" Calla whispered at last. \"They never seem to answer.\"\n\n\"They answer,\" said Fitzgerald, \"if you greet them properly and do not rush. Watch.\"\n\nHe lifted his head toward the sky and spoke a soft greeting. For a moment nothing happened. Then, one faint star far to the east gave a blink of pale blue, then another answered beside it, and a low hum seemed to rise from the fog itself.\n\n\"Oh,\" breathed Calla. \"Oh, they heard you.\"\n\n\"They did,\" said Fitzgerald. \"And now I think they are showing us the way.\"\n\nA thin line of blue light ran along the foot of the wall, through the fog, to the dark gap beneath the stones. Fitzgerald set off at his stately pace, and Calla fluttered close beside him, keeping to the glow of the lamp for as long as it reached.\n\nThe gap was narrow, and the fog was thick, but Fitzgerald went through it patiently, one careful step after another, and Calla followed. On the far side Jory was waiting, as Jory always was, and beyond him the sky was beginning to change.\n\nThe stars hummed back, one by one, softer now. A grey line crept over the hills. The fog thinned, and the garden began to appear again, the wall, the shed, the lamp, all turning slowly from black to silver.\n\nFitzgerald made his way back through the gap and settled once more in the same spot beside the shed lamp, where the night had begun. Calla rested on the lamp's rim, her wings folded and her fear quite gone.\n\n\"The night is nearly over,\" she said.\n\n\"It is,\" said Fitzgerald, and he closed his eyes as the first light came over the garden. \"The longest night is always the one that teaches us to wait for the morning.\"",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "rocket": true,
+          "stars": true
+        },
+        "new_fact": true
+      }
+    ]
+  },
+  {
+    "series": "fitzgerald",
+    "with_memory": false,
+    "episodes": [
+      {
+        "episode": 1,
+        "request": "A story about Fitzgerald, a retired space-captain turtle who keeps a tiny rocket in his garden shed and talks to the stars.",
+        "status": "success",
+        "operation": "new_story",
+        "words": 265,
+        "story": "Every evening, Fitzgerald the turtle sat on his garden wall beside the runner beans and spoke to the stars. He had captained a rocket once, long ago, and he still knew all their names. Tonight he greeted Dalia, the dimmest of them all. Far above, she flickered, just once, as if she had heard. Ugo the young hedgehog, who was helping him with the weeding, noticed the shed door swing open by itself. Inside, the tiny rocket gleamed in the moonlight, its fins dusty from years of waiting. Its fuel had gone stale and a crack had split its nose cone when a summer storm rolled the shed over, and nobody had dared to mend it. 'Dalia needs us,' said Ugo. Fitzgerald sighed. 'Then we had better patch her up,' he said. They worked by lantern until dawn, binding the crack with string and copper wire, and Fitzgerald finally admitted that a captain needs a crew. Gwen the barn owl, who had watched from the apple tree, offered to fly ahead. She had charted those constellations every night of her life and knew the safest path through the clouds. Soon the rocket lifted, rising past the weathervane and the church spire. Gwen called out each constellation as they passed, and the wind sang through the wire. At last they found Dalia, sending a small glowing signal from the edge of the dark. 'Thank you,' she whispered. Fitzgerald and Ugo flew home as the first birds began to sing. Fitzgerald tucked the rocket back into its shed. 'More journeys soon,' he murmured, and felt needed again.",
+        "hero_named": true,
+        "established": {
+          "species": true,
+          "rocket": true,
+          "stars": true
+        },
+        "new_fact": null
+      },
+      {
+        "episode": 2,
+        "request": "Another adventure with Fitzgerald, who meets a shy moth named Perrin drawn to his shed lamp.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 633,
+        "story": "Fitzgerald lived in a tumbledown garden shed at the edge of a moonlit orchard, and he knew every creak of its tired wooden boards. Above his workbench hung an old brass lamp that hummed a soft, sleepy tune whenever the night grew quiet. One evening, while Fitzgerald sorted rusty nails into jam jars, he noticed something pale fluttering against the glass.\n\nIt was a moth, and it was trembling. Its wings were the colour of cream and dusted with silver, and it clung to the lamp as if it might blow away.\n\n\"Hello there,\" Fitzgerald said, as gently as he could. He held out his open palm beneath the lamp, the way he would for a sparrow with a bent wing. \"You're welcome to stay, if you'd like to.\"\n\nFor a long moment the moth did nothing at all. Then, very slowly, it crept onto his palm and folded its wings tight.\n\n\"My name is Fitzgerald,\" he whispered. \"What should I call you?\"\n\n\"P-Perrin,\" said the moth, in a voice as small as a whisper. \"I'm sorry. I don't usually talk to people.\"\n\n\"That's all right. I don't usually talk to moths, either, so we're even.\"\n\nPerrin gave a tiny, surprised flutter, and Fitzgerald laughed softly.\n\nThen the lamp gave a strange flicker, and the hum changed to a high, bright note. Perrin lifted his head. \"Do you hear that? It's calling. Every night it sings, and every night I get a little closer, but I've never dared to follow.\"\n\nPerrin pointed one trembling antenna towards the orchard. Beyond the shed, the lantern path wound away between the apple trees, its tiny lanterns glimmering faintly, one after another, like a string of sleepy stars.\n\n\"Those lanterns haven't been lit in years,\" Fitzgerald murmured. \"Let's see who's been busy.\"\n\nA rustle sounded in the hedge. A russet head poked out, followed by a bushy tail and a pair of bright, mischievous eyes.\n\n\"Well, well,\" said the fox. \"A man, a moth, and a lantern path. Whatever are you two up to?\"\n\n\"We're following the song,\" said Fitzgerald. \"Who are you?\"\n\n\"Wilder,\" said the fox, with a grin. \"The stream has taken the bridge, so you'll need stepping stones. Are you brave enough, little moth, or shall I carry you across in my teeth?\"\n\nPerrin shrank back against Fitzgerald's collar. \"I think I'd rather walk.\"\n\n\"Splendid. Then mind your feet.\"\n\nThe stones were slippery and the water chuckled beneath them. \"Slow as snails!\" Wilder teased, hopping ahead. But when Fitzgerald stumbled, it was Wilder who steadied him with a firm paw, and when Perrin faltered mid-stream, it was Wilder who nudged him onto a dry leaf.\n\n\"You're braver than you think,\" Wilder said, not teasing at all this time.\n\nOn the far bank, beneath a gnarled oak, they found a tiny nest woven of silver threads. Inside lay a cluster of soft, glowing seeds, pulsing like heartbeats.\n\n\"They need someone to keep them warm,\" whispered Perrin.\n\nHis wings shivered, but he lifted himself into the air and settled beside the seeds, spreading his wings wide. A soft silver light spilled out from him, and the seeds glowed warmer, and the whole orchard seemed to breathe a sigh of relief.\n\n\"There,\" said Perrin, and for the first time his voice did not tremble at all.\n\nFitzgerald and Wilder walked him back to the shed as the moon climbed higher. The lamp was glowing steady and calm when they arrived, and Perrin landed gently upon its warm brass, his wings folded like a tiny cloak.\n\n\"I'll come back tomorrow,\" said Fitzgerald. \"There's still a great deal to mend around here, and I could use a helper with sharp eyes.\"\n\nPerrin smiled, a small and happy smile. \"Then I'll be here,\" he said. \"Right where the light is.\"",
+        "hero_named": true,
+        "established": {
+          "species": false,
+          "rocket": false,
+          "stars": true
+        },
+        "new_fact": null
+      },
+      {
+        "episode": 3,
+        "request": "Fitzgerald's next adventure: a foggy morning.",
+        "status": "success",
+        "operation": "episodic",
+        "words": 980,
+        "story": "Fitzgerald woke to a morning so white and soft that, for a moment, he thought he had gone blind. He sat up in bed and reached for the window. The glass was cool and damp under his fingers. Beyond it, the fog had rolled into the harbour village thick as wool, so dense that the lamp post at the end of the lane had vanished entirely.\n\n\"Well, that's peculiar,\" he muttered, pulling on his socks. He was an observant boy, and he noticed everything. The fog smelled of salt and cold stones. It hushed the gulls. It swallowed the creak of the fishing boats on their moorings. Fitzgerald looked down at his boots, the scuffed brown ones he had owned since summer, and he could barely make them out.\n\nThen he heard it.\n\nTing. Ting-a-ling. Ting.\n\nIt was faint and silver, like a spoon tapping a glass at the far end of a long hall. Fitzgerald pressed his ear against the window. Ting-a-ling-ting. The sound came from somewhere out on the water, drifting in and out of the grey like a voice calling a name.\n\n\"Bells,\" he whispered. \"Somebody is ringing bells out there.\"\n\nHe pulled on his jumper, grabbed his coat, and clattered down the stairs. He did not stop for breakfast. He did not even stop to tie his laces, which would turn out to be a mistake. Outside, the fog pressed against his face, cool and wet, and every step onto the harbour wall felt like stepping into a cloud.\n\n\"You'll fall in if you go any further,\" said a calm voice.\n\nFitzgerald jumped. A tall grey shape stood beside the bollard, its long legs as thin as reeds. It was a heron, with a neat crest and eyes the colour of polished pebbles. She tilted her head at him with great precision, the way a clock might tilt if clocks could think.\n\n\"I'm Cleo,\" she said. \"And you are Fitzgerald, who is far too stubborn for his own good. Your tied laces would be a good place to start.\"\n\nFitzgerald looked down. His laces were trailing in a puddle. He tied them quickly, feeling his cheeks warm. \"How did you know my name?\"\n\n\"Everyone knows the boy who noticed the lighthouse had changed its stripes,\" said Cleo. \"Now listen. Do you hear the bells?\"\n\nTing-a-ling. Ting.\n\n\"Yes,\" said Fitzgerald. \"Are they yours?\"\n\n\"They belong to the bell buoy out past the rocks,\" said Cleo. \"It rings to guide the boats home when the fog comes in thick. But something is wrong. The bells have been ringing all night and their sound is growing weaker. Three fishing boats went out before the fog and have not come back. If the bells cannot be heard, they will never find their way.\"\n\nFitzgerald felt a small cold shiver that had nothing to do with the mist. He thought of the fishermen's wives standing on the quay, their shawls pulled tight. \"Then we have to find the buoy,\" he said.\n\n\"That is what I hoped you would say,\" said Cleo. \"Walk where I walk. Step when I step. Do not look at the water.\"\n\nThey set off along the harbour wall. The fog muffled everything except the bells, which grew louder with each careful step. Water lapped somewhere below, slow and dark. Cleo moved without a sound, her long legs placing each step with precision, while Fitzgerald squinted through the murk and tried to keep up.\n\nHe was the one who spotted the first clue. A thin green rope drifted across the path, slick with weed. Then another. Then a bundle of dark ribbons, tangled and heavy, hanging over the edge of the wall.\n\n\"Kelp,\" said Cleo softly. \"The sea has been pulling at the buoy.\"\n\nThey climbed down a rusty ladder onto the rocks. The water was black and restless. And there, bobbing just beyond their reach, was the bell buoy, a round red thing with a silver bell hanging from its top. The bell swung, rang weakly, and fell silent. Its chain was wrapped round and round with thick kelp, as though a giant hand had tangled it on purpose.\n\n\"I can reach it,\" said Fitzgerald. He leaned out, his fingers grasping at the slippery weed.\n\n\"Wait,\" said Cleo. \"Be patient. Pull the kelp gently, one strand at a time, or you will tighten the knots.\"\n\nFitzgerald did not like waiting. He was stubborn, and he wanted to yank the whole tangle loose at once. But he remembered the fishermen and the worried faces on the quay, and he took a slow breath. He worked one strand loose. Then another. Cleo stood beside him, pointing with her beak, calm and precise, until at last the chain slid free.\n\nTing!\n\nThe bell rang clear, bright and joyful. Out in the fog, far away, a horn answered it.\n\nSlowly, the grey began to thin. Patches of pale sky appeared above them. The harbour walls came back into view, then the masts of the boats, then the bright red roofs of the village. And across the water, three small boats were rowing toward the sound, their lanterns bobbing like sleepy fireflies.\n\n\"They found it,\" breathed Fitzgerald.\n\n\"They found the bells,\" said Cleo. \"And the bells found them. That is how it is meant to be.\"\n\nThe bell buoy swayed gently, ringing softly now, ting-a-ling, ting, as though it were humming a lullaby to the sea. Fitzgerald climbed back up the ladder with Cleo beside him, his boots squelching and his heart full.\n\n\"Will you come again tomorrow?\" he asked.\n\nCleo tilted her head and considered him. \"Only if the fog comes back,\" she said. \"And only if you remember to tie your laces.\"\n\nFitzgerald laughed and ran home along the lane, the silver bells ringing softly behind him all the way to the kitchen door, where a warm breakfast was waiting.",
+        "hero_named": true,
+        "established": {
+          "species": false,
+          "rocket": false,
+          "stars": true
+        },
+        "new_fact": false
+      },
+      {
+        "episode": 4,
+        "request": "Tell a story about Fitzgerald and the longest night of the year.",
+        "status": "success",
+        "operation": "new_story",
+        "words": 563,
+        "story": "On the longest night of the year, the sky above the snowy pine forest grew darker than anyone could remember. Fitzgerald the hedgehog stood at the edge of his burrow, his nose twitching at the cold. \"Hmm,\" he said to himself, pulling a small notebook from his waistcoat pocket. \"The sun has been fading since teatime. That is not right at all.\" He wrote it down, then underlined it twice, because Fitzgerald always kept careful lists, and careful lists were a great comfort when the world felt uncertain.\n\nHe pulled on his scarf, tucked his notebook under one arm, and set off through the drifts. Crunch, crunch, went the snow beneath his feet. Hush, hush, whispered the pine boughs overhead.\n\nSoon he met Nadia, the great grey owl, perched on a low branch with her eyes half closed and a faint glow of stars reflected in them. \"You are out late, little prickle,\" she said softly. \"Tonight is the longest night of the year. The sun rests early and wakes late, and the dark stretches long. But do not be frightened. Even the longest night must end.\"\n\n\"But what if it does not end?\" asked Fitzgerald, his voice small. Nadia tipped her head toward the sky. \"Then we shall find out why,\" she said, and she named each star as she pointed, one after another, until Fitzgerald's worry began to loosen like a knot.\n\nTove the badger came bounding over the snow, swinging a lantern in each paw. \"Lanterns lit, everybody!\" he cried, his stripes gleaming. \"And a lantern for you, Fitzgerald, so the dark cannot creep up on your toes.\" Fitzgerald laughed, and the sound was bright in the cold air.\n\nThen a tiny flicker zipped down from the branches. It was Rhea the moth, quick as a spark. \"The hollow beneath the old pine is very dark,\" she said. \"I will go first and light the way.\"\n\nTogether they crossed the frozen lake. The ice beneath them groaned and creaked. *Eeee-kraaak. Pwing-pwing.* Fitzgerald clutched his notebook tightly. \"That is a warning,\" he whispered. \"Walk gently,\" said Nadia. \"The ice sings when it is listening to us.\" They tiptoed across, one careful step after another, and at last the ice fell silent.\n\nAt the old pine they found the hollow, and Rhea darted inside, her wings shimmering. There, nestled among the roots, sat a glowing acorn, and inside it burned a light as warm as summer. \"The sun's light!\" gasped Fitzgerald. \"It fell here when the sky grew dim.\"\n\nHe lifted the acorn carefully in both paws. It was warm and humming gently. \"We must return it before dawn,\" said Nadia. So they climbed the hill as the sky began to pale at its edges, and Fitzgerald raised the acorn high. He let it go, and the light rose like a golden thread, stretching across the sky until the sun blinked awake above the pines.\n\nThe snow turned pink and gold. The lake shone like a mirror. Tove sighed happily and set down his lanterns. Rhea settled on Fitzgerald's scarf. Nadia closed her eyes with a contented hoot.\n\nFitzgerald sat down in the soft snow beside his friends and opened his notebook. He wrote a single line: *The longest night ended. We were not alone.* Then he curled up with a smile, watching the morning spread slowly across the quiet, shining forest.",
+        "hero_named": true,
+        "established": {
+          "species": false,
+          "rocket": false,
+          "stars": true
+        },
+        "new_fact": true
+      }
+    ]
+  }
+]

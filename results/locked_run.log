@@ -1,0 +1,42 @@
+20 cases in 218s
+
+20 requests; B4 produced a story for 20; B2 equals B4 in 18 cases
+
+BLIND PAIRWISE (order-swapped; a system wins only by winning both orders)
+  comparison        X wins  Y wins  split  same   sign-test p   longer story won
+  B1+ vs B1+L            8       3      9     0       0.23      10/11
+  B1+L vs B2             2      13      5     0       0.01      13/15
+  B2 vs B4               0       1      1    18       1.00      1/1
+  B1+L vs B4             2      13      5     0       0.01      13/15
+  evaluator chose the first-listed story in 53/124 comparisons
+
+OBJECTIVE CHECKS (Python)
+  B1+   required terms present 20/20; length rule met 16/20; mean words 394
+  B1+L  required terms present 19/20; length rule met 20/20; mean words 331
+  B2    required terms present 18/20; length rule met 18/20; mean words 422
+  B4    required terms present 17/20; length rule met 19/20; mean words 423
+
+RICHNESS COUNTER-METRICS (means; none of these measures quality)
+                   words  lexical_variet  distinct_bigra  dialogue_per_1  named_characte  mean_sentence_
+  B1+             394.35            0.72            0.92            2.61            3.35            9.55
+  B1+L            331.65            0.73            0.93            2.86            3.25            9.90
+  B2              422.90            0.73            0.92            2.99            3.65            9.05
+  B4              423.80            0.73            0.92            3.01            3.65            9.12
+  protagonist-name repetition across stories (share of stories whose main name is also used by another story):
+    B1+   10/17   most common: [('Pip', 5), ('Milo', 3), ('Pim', 2)]
+    B1+L  8/17   most common: [('Pip', 3), ('Milo', 3), ('Mira', 2)]
+    B2    2/20   most common: [('Pascal', 2), ('You', 1), ('Hollis', 1)]
+    B4    2/20   most common: [('Pascal', 2), ('You', 1), ('Hollis', 1)]
+
+TOKENS, CALLS AND LATENCY PER COMPONENT (B4, mean per request)
+  component       calls  input tok   % in  output tok  % out  sum latency s  % lat
+  judge             5.0      31473    66%        2202    55%           13.1    54%
+  architect         1.0      11876    25%         663    17%            4.3    17%
+  storyteller       1.0       3489     7%         939    23%            6.2    25%
+  reviser           0.2       1133     2%         202     5%            0.9     4%
+  TOTAL             7.3      47970               4007                  24.5
+
+SYSTEM TOTALS (mean per request)
+  B1+   calls  1.0  input    3000  output    889  wall p50   6.7s p95   8.0s
+  B1+L  calls  1.0  input    3052  output    758  wall p50   5.6s p95   7.4s
+  B4    calls  7.2  input   47970  output   4007  wall p50  15.0s p95  23.6s

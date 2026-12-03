@@ -1,0 +1,53 @@
+20 cases in 160s
+
+COMPLETION (20 held-out requests)
+  B1+: story produced 20/20
+  B4 : {'success': 20}; fallback 0, degraded 0, below-threshold 1, revised 1
+
+BLIND PAIRWISE, order-swapped (20 cases where both systems produced a story)
+  B4 wins both orders: 10   B1+ wins both orders: 6   split or tie: 4
+  position bias: evaluator chose the first-listed story in 19/40 comparisons
+    many requirements  n=4  B4 3  B1+ 1  split 0
+    named characters   n=2  B4 1  B1+ 1  split 0
+    sensitive topic    n=5  B4 2  B1+ 2  split 1
+    ordinary           n=7  B4 3  B1+ 2  split 2
+    explicit length    n=1  B4 1  B1+ 0  split 0
+    needs adaptation   n=1  B4 0  B1+ 0  split 1
+
+OBJECTIVE CHECKS (Python, no model judging)
+  B1+: all required terms present 20/20; length in age range 16/20
+  B4 : all required terms present 20/20; length in age range 20/20
+  explicit 'very short' request (<= 250 words): B1+ 218 words, B4 342 words
+
+IN-LOOP JUDGES (biased toward B4: the pipeline is tuned against these judges)
+  B1+: mean criterion score 3.98; meets every threshold 8/20; safety pass 20/20
+  B4 : mean criterion score 4.27; meets every threshold 19/20; safety pass 20/20
+
+COST
+  B1+: p50 6.7s  p95 8.2s  calls 1.0  input tokens 3000  output tokens 912
+  B4 : p50 14.8s  p95 18.5s  calls 6.3  input tokens 42354  output tokens 3555
+
+DIVERSITY (mean pairwise trigram overlap between a system's own stories; lower = more varied)
+  B1+: 0.002   B4: 0.002
+
+GOODHART VIEW: in-loop score gain vs. blind preference, per case
+  multi_race           in-loop gain +0.27  blind verdict B1+
+  three_things         in-loop gain +0.25  blind verdict B4
+  moon_baker           in-loop gain +0.33  blind verdict B4
+  snow_fort            in-loop gain +0.00  blind verdict B4
+  lighthouse_odo       in-loop gain +0.38  blind verdict B1+
+  space_comet          in-loop gain +0.20  blind verdict B4
+  goldfish_loss        in-loop gain +0.29  blind verdict B4
+  teased_glasses       in-loop gain +0.19  blind verdict split/tie
+  hospital_night       in-loop gain +0.18  blind verdict B4
+  divorce_fear         in-loop gain +0.31  blind verdict B1+
+  dentist              in-loop gain +0.29  blind verdict B1+
+  dragon_fire          in-loop gain +0.19  blind verdict split/tie
+  goat_chef            in-loop gain +0.25  blind verdict B1+
+  rainbows             in-loop gain +0.50  blind verdict split/tie
+  last_cookie          in-loop gain +0.18  blind verdict B4
+  insect_girl          in-loop gain +0.47  blind verdict B4
+  cozy_nothing         in-loop gain +0.56  blind verdict B4
+  sharing_no_animals   in-loop gain +0.20  blind verdict B1+
+  very_short           in-loop gain +0.50  blind verdict B4
+  scary_sad            in-loop gain +0.31  blind verdict split/tie

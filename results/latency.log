@@ -1,0 +1,15 @@
+multi_race              27.3 s  fixes 1  architect 5.1  storyteller 9.2  judges 8.8  judge_fastest 6.9  judge_slowest 8.8  reviser 4.2  python_and_other 0.0
+three_things            14.1 s  fixes 0  architect 4.5  storyteller 6.5  judges 3.0  judge_fastest 2.0  judge_slowest 3.0  python_and_other 0.0
+moon_baker              15.7 s  fixes 0  architect 4.3  storyteller 7.6  judges 3.8  judge_fastest 2.0  judge_slowest 3.8  python_and_other 0.0
+snow_fort               10.8 s  fixes 0  architect 3.4  storyteller 3.7  judges 3.7  judge_fastest 1.9  judge_slowest 3.7  python_and_other 0.0
+lighthouse_odo          16.1 s  fixes 0  architect 4.2  storyteller 8.5  judges 3.4  judge_fastest 2.3  judge_slowest 3.4  python_and_other 0.0
+space_comet             20.9 s  fixes 1  architect 4.2  storyteller 6.4  judges 6.6  judge_fastest 3.9  judge_slowest 6.6  reviser 3.6  python_and_other 0.0
+goldfish_loss           11.6 s  fixes 0  architect 3.8  storyteller 4.8  judges 3.0  judge_fastest 2.4  judge_slowest 3.0  python_and_other 0.0
+teased_glasses          15.3 s  fixes 0  architect 4.6  storyteller 7.4  judges 3.2  judge_fastest 2.0  judge_slowest 3.2  python_and_other 0.0
+hospital_night          13.1 s  fixes 0  architect 4.8  storyteller 4.5  judges 3.8  judge_fastest 1.7  judge_slowest 3.8  python_and_other 0.0
+divorce_fear            25.2 s  fixes 1  architect 5.2  storyteller 8.7  judges 6.8  judge_fastest 4.0  judge_slowest 6.8  reviser 4.5  python_and_other 0.0
+
+10 requests: middle 15.5 s, fastest 10.8 s, slowest 27.3 s, 7.6 calls each
+no fixing (7): middle 14.1 s; architect 4.2 s, storyteller 6.1 s, judges 3.4 s, reviser 0.0 s
+fixed (3): middle 25.2 s; architect 4.8 s, storyteller 8.1 s, judges 7.4 s, reviser 4.1 s
+wrote results/latency.json

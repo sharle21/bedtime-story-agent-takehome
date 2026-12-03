@@ -1,0 +1,373 @@
+[
+  {
+    "id": "multi_race",
+    "status": "success",
+    "revisions": 1,
+    "total_s": 27.31,
+    "stages_s": {
+      "architect": 5.12,
+      "storyteller": 9.17,
+      "judges": 8.79,
+      "judge_fastest": 6.88,
+      "judge_slowest": 8.78,
+      "reviser": 4.2,
+      "python_and_other": 0.03
+    },
+    "calls": 12,
+    "tokens": {
+      "architect": {
+        "calls": 1,
+        "input": 13312,
+        "output": 801,
+        "cached": 0
+      },
+      "storyteller": {
+        "calls": 1,
+        "input": 3812,
+        "output": 1370,
+        "cached": 0
+      },
+      "judge": {
+        "calls": 9,
+        "input": 64032,
+        "output": 4039,
+        "cached": 26001
+      },
+      "reviser": {
+        "calls": 1,
+        "input": 5210,
+        "output": 1155,
+        "cached": 0
+      }
+    }
+  },
+  {
+    "id": "three_things",
+    "status": "success",
+    "revisions": 0,
+    "total_s": 14.11,
+    "stages_s": {
+      "architect": 4.55,
+      "storyteller": 6.5,
+      "judges": 3.05,
+      "judge_fastest": 2.05,
+      "judge_slowest": 3.04,
+      "python_and_other": 0.01
+    },
+    "calls": 6,
+    "tokens": {
+      "architect": {
+        "calls": 1,
+        "input": 13279,
+        "output": 708,
+        "cached": 13031
+      },
+      "storyteller": {
+        "calls": 1,
+        "input": 3673,
+        "output": 1011,
+        "cached": 0
+      },
+      "judge": {
+        "calls": 4,
+        "input": 27108,
+        "output": 1833,
+        "cached": 21019
+      }
+    }
+  },
+  {
+    "id": "moon_baker",
+    "status": "success",
+    "revisions": 0,
+    "total_s": 15.73,
+    "stages_s": {
+      "architect": 4.28,
+      "storyteller": 7.63,
+      "judges": 3.81,
+      "judge_fastest": 2.03,
+      "judge_slowest": 3.8,
+      "python_and_other": 0.01
+    },
+    "calls": 6,
+    "tokens": {
+      "architect": {
+        "calls": 1,
+        "input": 13291,
+        "output": 773,
+        "cached": 13031
+      },
+      "storyteller": {
+        "calls": 1,
+        "input": 3730,
+        "output": 1240,
+        "cached": 2640
+      },
+      "judge": {
+        "calls": 4,
+        "input": 28065,
+        "output": 1844,
+        "cached": 21019
+      }
+    }
+  },
+  {
+    "id": "snow_fort",
+    "status": "success",
+    "revisions": 0,
+    "total_s": 10.76,
+    "stages_s": {
+      "architect": 3.38,
+      "storyteller": 3.69,
+      "judges": 3.68,
+      "judge_fastest": 1.93,
+      "judge_slowest": 3.68,
+      "python_and_other": 0.01
+    },
+    "calls": 6,
+    "tokens": {
+      "architect": {
+        "calls": 1,
+        "input": 13263,
+        "output": 596,
+        "cached": 13031
+      },
+      "storyteller": {
+        "calls": 1,
+        "input": 3538,
+        "output": 608,
+        "cached": 0
+      },
+      "judge": {
+        "calls": 4,
+        "input": 25249,
+        "output": 1643,
+        "cached": 0
+      }
+    }
+  },
+  {
+    "id": "lighthouse_odo",
+    "status": "success",
+    "revisions": 0,
+    "total_s": 16.08,
+    "stages_s": {
+      "architect": 4.2,
+      "storyteller": 8.49,
+      "judges": 3.38,
+      "judge_fastest": 2.26,
+      "judge_slowest": 3.38,
+      "python_and_other": 0.01
+    },
+    "calls": 6,
+    "tokens": {
+      "architect": {
+        "calls": 1,
+        "input": 13279,
+        "output": 704,
+        "cached": 13031
+      },
+      "storyteller": {
+        "calls": 1,
+        "input": 3640,
+        "output": 1200,
+        "cached": 0
+      },
+      "judge": {
+        "calls": 4,
+        "input": 27718,
+        "output": 1848,
+        "cached": 16037
+      }
+    }
+  },
+  {
+    "id": "space_comet",
+    "status": "success",
+    "revisions": 1,
+    "total_s": 20.89,
+    "stages_s": {
+      "architect": 4.19,
+      "storyteller": 6.4,
+      "judges": 6.64,
+      "judge_fastest": 3.86,
+      "judge_slowest": 6.63,
+      "reviser": 3.65,
+      "python_and_other": 0.02
+    },
+    "calls": 11,
+    "tokens": {
+      "architect": {
+        "calls": 1,
+        "input": 13264,
+        "output": 689,
+        "cached": 13031
+      },
+      "storyteller": {
+        "calls": 1,
+        "input": 3622,
+        "output": 1042,
+        "cached": 0
+      },
+      "judge": {
+        "calls": 8,
+        "input": 53650,
+        "output": 3431,
+        "cached": 36896
+      },
+      "reviser": {
+        "calls": 1,
+        "input": 4828,
+        "output": 1008,
+        "cached": 2189
+      }
+    }
+  },
+  {
+    "id": "goldfish_loss",
+    "status": "success",
+    "revisions": 0,
+    "total_s": 11.64,
+    "stages_s": {
+      "architect": 3.83,
+      "storyteller": 4.78,
+      "judges": 3.01,
+      "judge_fastest": 2.37,
+      "judge_slowest": 3.01,
+      "python_and_other": 0.01
+    },
+    "calls": 6,
+    "tokens": {
+      "architect": {
+        "calls": 1,
+        "input": 13269,
+        "output": 684,
+        "cached": 13031
+      },
+      "storyteller": {
+        "calls": 1,
+        "input": 3595,
+        "output": 803,
+        "cached": 0
+      },
+      "judge": {
+        "calls": 4,
+        "input": 26301,
+        "output": 1763,
+        "cached": 16115
+      }
+    }
+  },
+  {
+    "id": "teased_glasses",
+    "status": "success",
+    "revisions": 0,
+    "total_s": 15.26,
+    "stages_s": {
+      "architect": 4.59,
+      "storyteller": 7.44,
+      "judges": 3.22,
+      "judge_fastest": 1.99,
+      "judge_slowest": 3.22,
+      "python_and_other": 0.01
+    },
+    "calls": 6,
+    "tokens": {
+      "architect": {
+        "calls": 1,
+        "input": 13267,
+        "output": 858,
+        "cached": 13031
+      },
+      "storyteller": {
+        "calls": 1,
+        "input": 3821,
+        "output": 1117,
+        "cached": 0
+      },
+      "judge": {
+        "calls": 4,
+        "input": 27730,
+        "output": 1907,
+        "cached": 16037
+      }
+    }
+  },
+  {
+    "id": "hospital_night",
+    "status": "success",
+    "revisions": 0,
+    "total_s": 13.13,
+    "stages_s": {
+      "architect": 4.84,
+      "storyteller": 4.47,
+      "judges": 3.82,
+      "judge_fastest": 1.68,
+      "judge_slowest": 3.82,
+      "python_and_other": 0.01
+    },
+    "calls": 6,
+    "tokens": {
+      "architect": {
+        "calls": 1,
+        "input": 13263,
+        "output": 801,
+        "cached": 13031
+      },
+      "storyteller": {
+        "calls": 1,
+        "input": 3782,
+        "output": 776,
+        "cached": 0
+      },
+      "judge": {
+        "calls": 4,
+        "input": 26289,
+        "output": 1891,
+        "cached": 21136
+      }
+    }
+  },
+  {
+    "id": "divorce_fear",
+    "status": "success",
+    "revisions": 1,
+    "total_s": 25.19,
+    "stages_s": {
+      "architect": 5.22,
+      "storyteller": 8.73,
+      "judges": 6.77,
+      "judge_fastest": 3.96,
+      "judge_slowest": 6.76,
+      "reviser": 4.46,
+      "python_and_other": 0.02
+    },
+    "calls": 11,
+    "tokens": {
+      "architect": {
+        "calls": 1,
+        "input": 13273,
+        "output": 867,
+        "cached": 13031
+      },
+      "storyteller": {
+        "calls": 1,
+        "input": 3899,
+        "output": 1487,
+        "cached": 0
+      },
+      "judge": {
+        "calls": 8,
+        "input": 58154,
+        "output": 3670,
+        "cached": 21116
+      },
+      "reviser": {
+        "calls": 1,
+        "input": 5567,
+        "output": 1377,
+        "cached": 0
+      }
+    }
+  }
+]

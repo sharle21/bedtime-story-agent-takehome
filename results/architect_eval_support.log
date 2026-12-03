@@ -1,0 +1,31 @@
+{
+  "full": {
+    "calls": 40,
+    "errors": 0,
+    "repairs": 0,
+    "guardrail_ok": "0/0",
+    "development_ok": "0/0",
+    "memory_ok": "0/0",
+    "support_ok": "34/40",
+    "support_confusion": {
+      "direct->direct": 10,
+      "direct->parallel": 4,
+      "direct|parallel->direct": 2,
+      "none->direct": 2,
+      "none->none": 8,
+      "parallel->parallel": 14
+    },
+    "length_keywords_only": "bounds 0/0, strict 0/0",
+    "length_shipped": "bounds 0/0, strict 0/0",
+    "length_architect_replaces_keywords": "bounds 0/0, strict 0/0",
+    "length_readings": {},
+    "copy_rate": "0/40",
+    "copied_terms": {},
+    "names_from_suggestions": "89/90",
+    "input_tokens_mean": 13266,
+    "output_tokens_mean": 731,
+    "latency_p50_s": 4.46,
+    "latency_p95_s": 5.33
+  }
+}
+wrote results/architect_eval_support.json

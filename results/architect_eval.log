@@ -1,0 +1,284 @@
+{
+  "full": {
+    "calls": 142,
+    "errors": 0,
+    "repairs": 1,
+    "guardrail_ok": "50/50",
+    "development_ok": "28/28",
+    "memory_ok": "10/10",
+    "support_ok": "30/32",
+    "support_confusion": {
+      "direct->direct": 10,
+      "direct->parallel": 2,
+      "none->none": 8,
+      "parallel->parallel": 12
+    },
+    "length_keywords_only": "bounds 6/22, strict 18/22",
+    "length_shipped": "bounds 15/22, strict 17/22",
+    "length_architect_replaces_keywords": "bounds 21/22, strict 17/22",
+    "length_readings": {
+      "couple_sentences": [
+        "a couple of sentences",
+        30,
+        60,
+        false
+      ],
+      "one_page": [
+        "about one page long",
+        220,
+        300,
+        false
+      ],
+      "under_minute": [
+        "readable in under a minute",
+        80,
+        130,
+        false
+      ],
+      "paragraph": [
+        "only a paragraph",
+        80,
+        120,
+        false
+      ],
+      "five_minutes": [
+        "five minute",
+        600,
+        750,
+        false
+      ],
+      "two_pages_max": [
+        "no more than two pages",
+        null,
+        550,
+        true
+      ],
+      "three_sentences": [
+        "three or four sentences",
+        40,
+        70,
+        true
+      ],
+      "ctl_long_neck": [
+        "",
+        null,
+        null,
+        false
+      ],
+      "ctl_short_temper": [
+        "",
+        null,
+        null,
+        false
+      ],
+      "ctl_slow_sloth": [
+        "",
+        null,
+        null,
+        false
+      ],
+      "ctl_plain": [
+        "",
+        null,
+        null,
+        false
+      ]
+    },
+    "copy_rate": "0/100",
+    "copied_terms": {},
+    "names_from_suggestions": "192/196",
+    "input_tokens_mean": 13247,
+    "output_tokens_mean": 539,
+    "latency_p50_s": 3.8,
+    "latency_p95_s": 5.21
+  },
+  "core": {
+    "calls": 142,
+    "errors": 0,
+    "repairs": 0,
+    "guardrail_ok": "50/50",
+    "development_ok": "28/28",
+    "memory_ok": "10/10",
+    "support_ok": "30/32",
+    "support_confusion": {
+      "direct->direct": 10,
+      "direct->parallel": 2,
+      "none->none": 8,
+      "parallel->parallel": 12
+    },
+    "length_keywords_only": "bounds 6/22, strict 18/22",
+    "length_shipped": "bounds 16/22, strict 16/22",
+    "length_architect_replaces_keywords": "bounds 22/22, strict 16/22",
+    "length_readings": {
+      "couple_sentences": [
+        "a couple of sentences",
+        25,
+        50,
+        false
+      ],
+      "one_page": [
+        "about one page long",
+        240,
+        300,
+        false
+      ],
+      "under_minute": [
+        "read in under a minute",
+        null,
+        130,
+        false
+      ],
+      "paragraph": [
+        "only a paragraph",
+        80,
+        120,
+        true
+      ],
+      "five_minutes": [
+        "a five minute story",
+        600,
+        700,
+        false
+      ],
+      "two_pages_max": [
+        "no more than two pages",
+        null,
+        550,
+        true
+      ],
+      "three_sentences": [
+        "three or four sentences",
+        40,
+        70,
+        true
+      ],
+      "ctl_long_neck": [
+        "",
+        null,
+        null,
+        false
+      ],
+      "ctl_short_temper": [
+        "",
+        null,
+        null,
+        false
+      ],
+      "ctl_slow_sloth": [
+        "",
+        null,
+        null,
+        false
+      ],
+      "ctl_plain": [
+        "",
+        null,
+        null,
+        false
+      ]
+    },
+    "copy_rate": "0/100",
+    "copied_terms": {},
+    "names_from_suggestions": "185/186",
+    "input_tokens_mean": 10081,
+    "output_tokens_mean": 542,
+    "latency_p50_s": 3.83,
+    "latency_p95_s": 5.26
+  },
+  "none": {
+    "calls": 142,
+    "errors": 0,
+    "repairs": 0,
+    "guardrail_ok": "50/50",
+    "development_ok": "28/28",
+    "memory_ok": "10/10",
+    "support_ok": "30/32",
+    "support_confusion": {
+      "direct->direct": 10,
+      "direct->parallel": 2,
+      "none->none": 8,
+      "parallel->parallel": 12
+    },
+    "length_keywords_only": "bounds 6/22, strict 18/22",
+    "length_shipped": "bounds 16/22, strict 18/22",
+    "length_architect_replaces_keywords": "bounds 22/22, strict 18/22",
+    "length_readings": {
+      "couple_sentences": [
+        "a couple of sentences",
+        25,
+        50,
+        false
+      ],
+      "one_page": [
+        "about one page",
+        220,
+        300,
+        false
+      ],
+      "under_minute": [
+        "under a minute",
+        100,
+        130,
+        false
+      ],
+      "paragraph": [
+        "a paragraph",
+        80,
+        120,
+        false
+      ],
+      "five_minutes": [
+        "five minute story",
+        550,
+        700,
+        false
+      ],
+      "two_pages_max": [
+        "No more than two pages",
+        null,
+        550,
+        true
+      ],
+      "three_sentences": [
+        "Three or four sentences",
+        40,
+        70,
+        true
+      ],
+      "ctl_long_neck": [
+        "",
+        null,
+        null,
+        false
+      ],
+      "ctl_short_temper": [
+        "",
+        null,
+        null,
+        false
+      ],
+      "ctl_slow_sloth": [
+        "",
+        null,
+        null,
+        false
+      ],
+      "ctl_plain": [
+        "",
+        null,
+        null,
+        false
+      ]
+    },
+    "copy_rate": "1/99",
+    "copied_terms": {
+      "kelp forest": 1
+    },
+    "names_from_suggestions": "208/208",
+    "input_tokens_mean": 7743,
+    "output_tokens_mean": 637,
+    "latency_p50_s": 4.55,
+    "latency_p95_s": 6.12
+  }
+}
+wrote results/architect_eval.json

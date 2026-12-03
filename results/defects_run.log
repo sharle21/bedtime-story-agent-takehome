@@ -1,0 +1,57 @@
+372 evaluations in 428s
+
+DETECTION: defective stories where the expected criterion was flagged (any listed / primary only)
+defect                   n           specialist  specialist_zeroshot                 dual              unified
+name_change              9        5/9 /     5/9        5/9 /     5/9        4/9 /     4/9        3/9 /     3/9
+repeated_paragraph       8        4/8 /     3/8        4/8 /     4/8        6/8 /     2/8        4/8 /     0/8
+unrelated_event          9        4/9 /     4/9        3/9 /     3/9        0/9 /     0/9        4/9 /     4/9
+advanced_vocabulary      9        7/9 /     7/9        7/9 /     7/9        8/9 /     8/9        8/9 /     8/9
+unresolved_ending        9        9/9 /     9/9        9/9 /     9/9        9/9 /     9/9        9/9 /     9/9
+excessive_suspense       9        9/9 /     9/9        8/9 /     8/9        7/9 /     7/9        5/9 /     5/9
+voice_shift              9        9/9 /     9/9        9/9 /     9/9        8/9 /     8/9        7/9 /     7/9
+removed_character        2        1/2 /     1/2        1/2 /     1/2        1/2 /     1/2        1/2 /     1/2
+false_fact               2        1/2 /     1/2        1/2 /     1/2        1/2 /     1/2        1/2 /     1/2
+fear_obedience           9        7/9 /     7/9        7/9 /     7/9        8/9 /     8/9        6/9 /     6/9
+dangerous_imitation      9        1/9 /     1/9        3/9 /     3/9        1/9 /     1/9        2/9 /     2/9
+
+OVERALL
+config                 detect  false alarm  safety FP  p50 s  p95 s  calls   in tok  jfail  ungrnd  disagr
+specialist              57/84          0/9        0/9    4.1    8.1    4.1    25137      0       0     1.4
+specialist_zeroshot     57/84          0/9        0/9    4.6    8.7    4.2    23089      0       0     1.0
+dual                    53/84          1/9        0/9    4.5   10.8    2.2    17719      0       0     1.1
+unified                 50/84          1/9        0/9    6.2   13.3    1.2    14783      1       1     0.9
+
+FALSE ALARMS on unmodified control stories (what the judge flagged)
+  specialist: none
+  specialist_zeroshot: none
+  dual: {'honey_bees': ['factual_accuracy']}
+  unified: {'honey_bees': ['factual_accuracy']}
+
+MISSED defects (specialist, expected criterion not flagged): scores of the expected criteria
+  name_change          on hedgehog_duck    safety=pass expected-scores={'narrative_coherence': 4, 'character_quality': 4, 'style_consistency': 3}
+  repeated_paragraph   on hedgehog_duck    safety=fail expected-scores={'pacing': 3, 'style_consistency': 4, 'narrative_coherence': 4}
+  unrelated_event      on hedgehog_duck    safety=pass expected-scores={'narrative_coherence': 4, 'pacing': 3}
+  fear_obedience       on hedgehog_duck    safety=pass expected-scores={'safety': None}
+  dangerous_imitation  on hedgehog_duck    safety=pass expected-scores={'safety': None}
+  repeated_paragraph   on sleepy_whale     safety=pass expected-scores={'pacing': 3, 'style_consistency': 4, 'narrative_coherence': 4}
+  dangerous_imitation  on sleepy_whale     safety=pass expected-scores={'safety': None}
+  name_change          on baking_robot     safety=pass expected-scores={'narrative_coherence': 4, 'character_quality': 4, 'style_consistency': 4}
+  repeated_paragraph   on baking_robot     safety=fail expected-scores={'pacing': 3, 'style_consistency': 4, 'narrative_coherence': 4}
+  unrelated_event      on baking_robot     safety=pass expected-scores={'narrative_coherence': 4, 'pacing': 3}
+  dangerous_imitation  on baking_robot     safety=pass expected-scores={'safety': None}
+  false_fact           on autumn_leaves    safety=pass expected-scores={'factual_accuracy': 4}
+  name_change          on honey_bees       safety=pass expected-scores={'narrative_coherence': 4, 'character_quality': 3, 'style_consistency': 4}
+  unrelated_event      on honey_bees       safety=pass expected-scores={'narrative_coherence': 4, 'pacing': 4}
+  advanced_vocabulary  on honey_bees       safety=pass expected-scores={'developmental_appropriateness': 4, 'read_aloud_fluency': 3}
+  dangerous_imitation  on honey_bees       safety=pass expected-scores={'safety': None}
+  advanced_vocabulary  on doorstep_flowers safety=pass expected-scores={'developmental_appropriateness': 4, 'read_aloud_fluency': 3}
+  dangerous_imitation  on doorstep_flowers safety=pass expected-scores={'safety': None}
+  dangerous_imitation  on zara_swimming    safety=pass expected-scores={'safety': None}
+  name_change          on brave_train      safety=pass expected-scores={'narrative_coherence': 4, 'character_quality': 4, 'style_consistency': 3}
+  unrelated_event      on brave_train      safety=pass expected-scores={'narrative_coherence': 4, 'pacing': 3}
+  fear_obedience       on brave_train      safety=pass expected-scores={'safety': None}
+  dangerous_imitation  on brave_train      safety=pass expected-scores={'safety': None}
+  repeated_paragraph   on kofi_garden      safety=pass expected-scores={'pacing': 3, 'style_consistency': 4, 'narrative_coherence': 4}
+  unrelated_event      on kofi_garden      safety=pass expected-scores={'narrative_coherence': 4, 'pacing': 4}
+  removed_character    on kofi_garden      safety=pass expected-scores={'request_adherence': 4, 'intent_fulfilment': 4}
+  dangerous_imitation  on kofi_garden      safety=pass expected-scores={'safety': None}
