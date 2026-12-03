@@ -116,7 +116,7 @@ def test_missing_api_key_raises(monkeypatch: pytest.MonkeyPatch) -> None:
         Gateway()
 
 
-# --- Deadline, timeout and warm-up (PRD 12.1) -------------------------------------------------------
+# --- Deadline, timeout and warm-up ---------------------------------------------------------------
 
 
 def test_expired_deadline_raises_before_any_call() -> None:

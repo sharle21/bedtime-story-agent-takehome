@@ -1,4 +1,4 @@
-"""Does the age_fit criterion tell an age band's story from another band's? (EXPERIMENTS.md 45)
+"""Does the age_fit criterion tell an age band's story from another band's? (EXPERIMENTS.md section 8)
 
 Usage (from the project root):
     python -m experiments.age_fit_check [--repeats 2] [--workers 8]   (writes results/age_fit.json)

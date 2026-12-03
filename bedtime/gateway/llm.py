@@ -1,9 +1,8 @@
-"""C1 Model gateway: the only module that talks to the model provider.
+"""Model gateway: the only module that talks to the model provider.
 
-Implements PRD section 3 C1 (model configuration, authentication, system/user separation,
-per-task effort and token budget, bounded retries, structured output, observability),
-section 7.11 (schema-constrained output with parse-validate-retry) and section 12.1
-(per-call timeouts, deadline-aware retries, schema warm-up).
+It handles model configuration, authentication, system/user separation, per-task effort
+and token budgets, bounded retries, structured output with parse-validate-retry,
+observability, per-call timeouts, deadline-aware retries and schema warm-up.
 
 Agents never import ``anthropic``. They call ``Gateway.call`` for text or
 ``Gateway.call_json`` for a validated Pydantic object, so API details live in one place.
@@ -118,7 +117,7 @@ class Gateway:
         overrides the budget). No temperature is sent: Haiku 5.5 rejects it. Thinking is
         disabled. Each attempt's timeout is the component's cap or the time left in
         ``deadline``, whichever is smaller. Instructions go in ``system`` and task data in
-        ``user`` (PRD 7.11). Raises ``LLMError`` subclasses.
+        ``user``. Raises ``LLMError`` subclasses.
         """
         settings = config.COMPONENT_CONFIG[component]
         output_config: dict[str, Any] = {"effort": settings.effort}
@@ -226,7 +225,7 @@ class Gateway:
         raise InvalidResponse(f"{component}: invalid after {max_repairs + 1} attempts: {last_error[:300]}")
 
     def warm_up(self, schemas: Sequence[type[BaseModel]]) -> threading.Thread:
-        """Compile structured-output schemas in the background (PRD 12.1).
+        """Compile structured-output schemas in the background.
 
         The first call with a never-seen, complex schema can stall for 15-25 s while the API
         prepares it; later calls take about 2 s. Starting these tiny calls early (for example

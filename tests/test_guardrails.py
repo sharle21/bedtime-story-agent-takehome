@@ -202,7 +202,7 @@ def test_an_age_unsuitable_story_is_never_served_even_in_best_effort_mode() -> N
     assert result.status == "failed" and result.story is None and result.failure_reason == "safety_not_confirmed"
 
 
-# --- Deterministic character checks (Experiment C blind spots) ---------------------------------------
+# --- Deterministic character checks (judge blind spots) ---------------------------------------------
 
 
 def test_a_character_the_request_names_must_appear_in_the_story() -> None:

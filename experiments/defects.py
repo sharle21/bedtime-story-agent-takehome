@@ -1,4 +1,4 @@
-"""Controlled defect catalog and detection rules for judge validation (PRD Experiment C).
+"""Controlled defect catalog and detection rules for judge validation (EXPERIMENTS.md section 3).
 
 A *defect* is a single deliberate flaw injected into an otherwise good story. The judges
 should flag the criterion the defect targets; unmodified *control* stories measure false

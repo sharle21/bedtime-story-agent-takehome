@@ -1,4 +1,4 @@
-"""C2 Story orchestrator: the deterministic controller (PRD sections 3 C2, 4, 9, 12.1).
+"""Story orchestrator: the deterministic controller.
 
 Plain Python decides the order of steps, what context each gets, and when to stop. No model
 chooses the control flow.
@@ -80,10 +80,10 @@ class PipelineConfig:
     latency_budget_s: float = config.LATENCY_BUDGET_S
     revision_round_estimate_s: float = config.REVISION_ROUND_ESTIMATE_S
     fallback_estimate_s: float = config.FALLBACK_ESTIMATE_S
-    evaluate: bool = True  # False = architect + storyteller only (Experiment A, B2)
-    few_shot_judges: bool = True  # False = zero-shot judges (Experiment G)
+    evaluate: bool = True  # False = architect + storyteller only (B2)
+    few_shot_judges: bool = True  # False = zero-shot judges
     evidence_first_judges: bool = config.JUDGE_EVIDENCE_FIRST  # evidence before score in judge output
-    architect_examples: config.ArchitectExamples = config.ARCHITECT_EXAMPLE_SET  # few-shot set (Experiment G)
+    architect_examples: config.ArchitectExamples = config.ARCHITECT_EXAMPLE_SET  # few-shot example set
     gentle_fallback: bool = True  # try a calmer story before giving up on safety grounds
     serve_best_effort: bool = True  # a safe story that misses a quality threshold is served, flagged
     warm_up: bool = False  # CLI turns this on: compiles judge schemas while the story is written
@@ -251,7 +251,7 @@ def tell_story(
     previous = (memory or {}).get("previous_story")
     if spec.operation in ("replay", "revision") and not previous:
         return finish(status="clarification_needed", user_message=NO_PREVIOUS_STORY)
-    if spec.operation == "replay":  # PRD 4: no generation call, the stored story unchanged
+    if spec.operation == "replay":  # no generation call, the stored story unchanged
         return finish(status="success", title=previous["title"], story=previous["story"], replayed=True)
     adaptive_keys = active_rubric_keys(spec)
     character_names = [c.name for c in spec.characters]

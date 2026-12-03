@@ -4,7 +4,7 @@ Usage (from the project root):
     python -m experiments.run_pipeline [--variants b4 b2 b4_dual b4_unified] [--workers 4]
         [--cases experiments/data/test_cases.json] [--out results/pipeline.json]
 
-Variants (PRD Experiment A and B):
+Variants:
     b2          architect + storyteller, no judging
     b4          full pipeline, specialist judges (4 parallel calls)
     b4_dual     full pipeline, 2 judge calls

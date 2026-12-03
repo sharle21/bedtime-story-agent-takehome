@@ -1,4 +1,4 @@
-"""Support requests, measured end to end (EXPERIMENTS.md 48; replaces the 7-request demonstration of row 44).
+"""Support requests, measured end to end (EXPERIMENTS.md section 9).
 
 Usage (from the project root):
     python -m experiments.support_check [--workers 8]   -> results/support_eval.json

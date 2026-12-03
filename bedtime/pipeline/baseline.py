@@ -1,4 +1,4 @@
-"""B1 and B1+ single-prompt baselines (PRD Experiment A).
+"""B1 and B1+ single-prompt baselines.
 
 One model call, no architect, judges or reviser. These are the controls the full pipeline
 has to beat to justify its extra calls and latency.

@@ -1,4 +1,4 @@
-"""C5 Specialist evaluation panel: runs the judges and applies the aggregator (PRD section 3).
+"""Specialist evaluation panel: runs the judges and applies the aggregator.
 
 Judge calls run in parallel threads, so a round costs one hop (the slowest judge). The mode
 decides how many calls cover the four logical judges:
@@ -8,8 +8,8 @@ decides how many calls cover the four logical judges:
 - unified: 1 call
 
 If a judge call fails (timeout, invalid or truncated output) its criteria are simply
-missing; the aggregator then fails closed on safety but can degrade on quality
-(PRD 9.4, 12.1). Judges whose quoted evidence is not in the story are re-asked once.
+missing; the aggregator then fails closed on safety but can degrade on quality.
+Judges whose quoted evidence is not in the story are re-asked once.
 """
 
 from collections.abc import Sequence

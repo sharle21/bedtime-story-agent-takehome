@@ -1,8 +1,8 @@
-"""Criterion registry: ids, owning judge, criticality and thresholds (PRD 8.1, 8.2, 8.4).
+"""Criterion registry: ids, owning judge, criticality and thresholds.
 
 The aggregator treats this table as the single source of truth. A judge returning an id
 that is not listed here is a protocol error. The thresholds are initial engineering
-parameters (PRD 8.4) to be tuned against over-rejection and missed defects.
+parameters to be tuned against over-rejection and missed defects.
 """
 
 from dataclasses import dataclass
@@ -97,7 +97,7 @@ def expected_criteria(judge: LogicalJudge, adaptive_keys: tuple[str, ...] | list
 
 
 def active_rubric_keys(spec: StorySpec) -> list[str]:
-    """Select the adaptive rubrics that apply to a validated StorySpec (PRD 8.2).
+    """Select the adaptive rubrics that apply to a validated StorySpec.
 
     Pure Python: intents map to their rubric; the operation adds continuity, novelty or
     revision rubrics. Adventure and friendship need nothing beyond the core criteria.

@@ -1,4 +1,4 @@
-"""C9 Narrative memory manager: story bible persistence and retrieval (PRD sections 3 C9, 5.8, 6).
+"""Narrative memory manager: story bible persistence and retrieval.
 
 The bible is plain JSON, one file per series. Only *accepted* stories are committed (never
 declines, failures or fallbacks), so rejected drafts cannot contaminate future episodes.
@@ -124,7 +124,7 @@ class MemoryStore:
 def relevant_memory(
     bible: StoryBible, request_text: str, *, include_previous: bool = False
 ) -> dict[str, Any]:
-    """A compact view of the bible for prompts (PRD 6.1, 6.3).
+    """A compact view of the bible for prompts.
 
     Characters the request names come first, then the characters they are related to, then the
     rest, up to six in all. (Measured: when only the named hero was included, a companion
@@ -256,7 +256,7 @@ def apply_update(
 
 
 def replace_last_story(bible: StoryBible, story: StoryOutput) -> StoryBible:
-    """After an accepted revision: the latest episode now has the revised text (PRD 4)."""
+    """After an accepted revision: the latest episode now has the revised text."""
     new = bible.model_copy(deep=True)
     last = new.episodes[-1]
     last.story_title, last.story_text = story.title, story.story

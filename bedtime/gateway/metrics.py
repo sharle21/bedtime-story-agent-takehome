@@ -1,7 +1,6 @@
 """Call accounting: latency, token usage and serial-hop counting.
 
-Implements PRD section 12.1 (latency design and reporting) and the observability row of
-section 3 C1. Every model call produces one ``CallRecord``; a ``MetricsCollector``
+Every model call produces one ``CallRecord``; a ``MetricsCollector``
 gathers the records for one pipeline run and summarises them.
 
 Why count "serial hops" instead of calls: parallel judges add tokens but not wall-clock,
@@ -57,7 +56,7 @@ class ComponentStats:
 class RunSummary:
     """Numbers for ONE run of the pipeline (one story request).
 
-    The README reports these per execution path (PRD 12.1, section 4): the experiment
+    The experiments report these per execution path: the experiment
     script groups many RunSummary objects by path (e.g. "new story, accepted first
     time") and takes p50/p95 of ``wall_clock_s`` across them with ``percentile``.
     """
@@ -102,7 +101,7 @@ def percentile(values: list[float], q: float) -> float:
 class MetricsCollector:
     """Thread-safe store of ``CallRecord`` objects for one run.
 
-    Thread safety matters because the specialist judges run concurrently (PRD 12.1).
+    Thread safety matters because the specialist judges run concurrently.
     """
 
     def __init__(self) -> None:

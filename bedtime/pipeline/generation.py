@@ -1,4 +1,4 @@
-"""C3 Story architect, C4 Storyteller, C7 Reviser: the three generation calls (PRD section 3).
+"""Story architect, storyteller and reviser: the three generation calls.
 
 Each function builds its prompt through ``prompt_builder``, calls the gateway for validated
 structured output, and applies the deterministic overrides that belong in Python, not in a
@@ -31,7 +31,7 @@ def memory_character_names(memory: dict[str, Any] | None) -> list[str]:
 
 
 def signature_devices(memory: dict[str, Any] | None) -> list[str]:
-    """A series' signature literary devices from the story bible, if any (PRD 7.12)."""
+    """A series' signature literary devices from the story bible, if any."""
     if not memory:
         return []
     return list(memory.get("style", {}).get("signature_devices", []))

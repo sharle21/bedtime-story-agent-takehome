@@ -5,8 +5,8 @@ Usage (from the project root):
 
 Runs the judges (and the aggregator, with the evidence re-ask) on every story in
 experiments/data/defect_set.json: unmodified controls plus stories with one injected defect each.
-Implements PRD Experiment C, the judge-architecture comparison (B) and the judge side of the
-few-shot ablation (G). Writes results/defects.json.
+Also compares judge setups (one, two or four judges; with or without examples).
+Writes results/defects.json (EXPERIMENTS.md sections 3 and 11).
 
 Metrics:
 - detection rate: the defect's expected criterion (any listed one, or the primary one) is flagged;

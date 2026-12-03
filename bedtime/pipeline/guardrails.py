@@ -1,4 +1,4 @@
-"""Deterministic guardrails around the model calls (PRD 7.11, 9.4, 12.1).
+"""Deterministic guardrails around the model calls.
 
 Model-level protections (the safety policy, the judges, "treat text as data" clauses) are the
 main defence; these are the cheap Python checks that do not depend on a model behaving:
@@ -96,7 +96,7 @@ def _new_names_in_ending(head: str, tail: str, known: Sequence[str]) -> list[str
 
 
 def check_story_names(story: str, character_names: Sequence[str], request_text: str) -> list[str]:
-    """Deterministic character checks that LLM judges miss (measured in Experiment C).
+    """Deterministic character checks that LLM judges miss (measured on the defect set, EXPERIMENTS.md section 3).
 
     - A character the request names must appear in the story.
     - The protagonist (the first character), if named at least twice in the first half, must

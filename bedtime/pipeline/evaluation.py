@@ -1,5 +1,4 @@
-"""C6 Evaluation aggregator: deterministic acceptance policy (PRD sections 3 C6, 5.6, 5.7,
-8.4, 9.1, 9.4).
+"""Evaluation aggregator: deterministic acceptance policy.
 
 No model call happens here. Judge reports go in; an ``EvaluationReport`` and a
 ``RevisionBrief`` come out, so every accept or revise decision is predictable and testable.

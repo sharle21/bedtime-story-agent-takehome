@@ -1,4 +1,4 @@
-"""Experiment E: does narrative memory keep a series consistent?
+"""Does narrative memory keep a series consistent? (EXPERIMENTS.md section 7)
 
 Usage (from the project root):
     python -m experiments.memory_eval [--workers 6] [--out results/memory_eval.json]
@@ -122,7 +122,7 @@ def main() -> None:
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--out", default="results/memory_eval.json")
     parser.add_argument("--compare-examples", nargs="+", metavar="SET",
-                        help="memory tracks only, once per architect example set (e.g. full core): EXPERIMENTS.md 47")
+                        help="memory tracks only, once per architect example set (e.g. full core)")
     parser.add_argument("--repeats", type=int, default=1)
     args = parser.parse_args()
     series_list = json.loads((ROOT / "experiments" / "data" / "memory_series.json").read_text())

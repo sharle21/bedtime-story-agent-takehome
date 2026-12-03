@@ -1,4 +1,4 @@
-"""Shared end-to-end latency budget for one request (PRD 12.1, deadline guard).
+"""Shared end-to-end latency budget for one request (the deadline guard).
 
 One ``Deadline`` is created per request and passed to every model call, so retries and
 timeouts can never push the whole request past its budget.

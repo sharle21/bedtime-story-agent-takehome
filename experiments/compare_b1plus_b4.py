@@ -8,7 +8,7 @@ For each held-out request (experiments/data/heldout_cases.json) both systems wri
   stories twice with the order swapped. A system wins a case only if it wins both orders.
 - OBJECTIVE CHECKS in Python: required names and keywords present, explicit length, age range.
 - IN-LOOP SCORES: our specialist judges on both stories. Reported but biased toward B4, which was
-  tuned against those very judges (the Goodhart check, PRD 12.2 and Experiment H).
+  tuned against those very judges (the Goodhart check).
 - COST: latency, calls, tokens; DIVERSITY: how similar a system's stories are to each other.
 """
 

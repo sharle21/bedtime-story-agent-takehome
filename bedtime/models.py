@@ -1,4 +1,4 @@
-"""Typed data contracts (PRD section 5).
+"""Typed data contracts.
 
 Two groups:
 
@@ -40,7 +40,7 @@ Severity = Literal["low", "medium", "high"]
 
 
 class StoryRequest(BaseModel):
-    """The raw request: free text plus optional preferences (PRD 5.2)."""
+    """The raw request: free text plus optional preferences."""
 
     text: str
     target_age: int | None = None
@@ -62,7 +62,7 @@ def word_count(text: str) -> int:
 
 
 class StoryCandidate(BaseModel):
-    """A generated or revised story, retained with its lineage (PRD 5.4)."""
+    """A generated or revised story, retained with its lineage."""
 
     candidate_id: str
     parent_candidate_id: str | None = None
@@ -72,11 +72,11 @@ class StoryCandidate(BaseModel):
 
     @property
     def word_count(self) -> int:
-        """Computed by Python, never by the model (PRD 5.4)."""
+        """Computed by Python, never by the model."""
         return word_count(self.story)
 
 
-# --- Story specification (architect output, PRD 5.3) -------------------------------------
+# --- Story specification (architect output) -------------------------------------------
 
 
 class Requirements(BaseModel):
@@ -165,7 +165,7 @@ def _require_user_message(schema: dict[str, Any]) -> None:
 
 
 class StorySpec(BaseModel):
-    """The architect's plan. Not a story (PRD C3)."""
+    """The architect's plan. Not a story."""
 
     model_config = ConfigDict(json_schema_extra=_require_user_message)
 
@@ -220,7 +220,7 @@ class StorySpec(BaseModel):
         return self
 
 
-# --- Narrative memory (PRD 5.8, 6) ---------------------------------------------------------
+# --- Narrative memory -------------------------------------------------------------------
 
 
 class Relationship(BaseModel):
@@ -286,7 +286,7 @@ class BibleStyle(BaseModel):
 
 
 class StoryBible(BaseModel):
-    """Established facts of one series, persisted as JSON (PRD 5.8)."""
+    """Established facts of one series, persisted as JSON."""
 
     series_id: str
     characters: list[BibleCharacter] = []
@@ -297,7 +297,7 @@ class StoryBible(BaseModel):
     conflict_log: list[str] = []
 
 
-# --- Judge reports (PRD 5.5) -------------------------------------------------------------
+# --- Judge reports -------------------------------------------------------------------
 
 
 SafetyCategory = Literal[
@@ -335,7 +335,7 @@ class Violation(BaseModel):
 
 
 def _check_criterion(r: "CriterionResult | EvidenceFirstCriterion") -> None:
-    """The PRD 5.5 consistency rules, shared by both field orders."""
+    """The consistency rules, shared by both field orders."""
     if not r.applicable:
         if r.score is not None:
             raise ValueError("a not-applicable criterion must have a null score")
@@ -351,7 +351,7 @@ def _check_criterion(r: "CriterionResult | EvidenceFirstCriterion") -> None:
 
 
 class CriterionResult(BaseModel):
-    """One judged criterion. Validators enforce the consistency rules from PRD 5.5."""
+    """One judged criterion. Validators enforce the consistency rules."""
 
     criterion: str
     applicable: bool = True
@@ -416,13 +416,13 @@ class JudgeReport(JudgeOutput):
 
 
 class PairwiseVerdict(BaseModel):
-    """A blind comparison of two candidate stories by the held-out evaluator (PRD 9.2, Exp. H)."""
+    """A blind comparison of two candidate stories by the held-out evaluator."""
 
     preference: Literal["A", "B", "tie", "inconclusive"]
     evidence: str
 
 
-# --- Evaluation and revision (PRD 5.6, 5.7) ----------------------------------------------
+# --- Evaluation and revision --------------------------------------------------------
 
 
 class EvaluationReport(BaseModel):

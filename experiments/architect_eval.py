@@ -1,4 +1,6 @@
-"""Architect-only evaluation: few-shot example sets, support mode, and length reading (EXPERIMENTS.md 46-49).
+"""Architect-only evaluation: few-shot example sets, support mode and length reading.
+
+See EXPERIMENTS.md sections 6, 9 and 12.
 
 Usage (from the project root):
     python -m experiments.architect_eval [--sets full core none] [--repeats 2] [--workers 8]

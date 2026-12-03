@@ -1,4 +1,4 @@
-"""Audience profile mapping and deterministic length handling (PRD 7.12).
+"""Audience profile mapping and deterministic length handling.
 
 Language models are poor at hitting word counts, so Python validates length. Two kinds of
 length request are kept distinct:
@@ -94,8 +94,8 @@ class LengthSpec:
         inside a one-sided limit.
 
         Open requests (``source == "profile"``) aim at ``PROFILE_AIM_FRACTION`` of the way up the band:
-        both the blind evaluator and a human rater preferred the longer story (8/10 decisive pairs,
-        EXPERIMENTS.md), and a middle target made stories about 20% shorter than an untargeted prompt.
+        both the blind evaluator and a human rater preferred the longer story (8/10 decisive pairs),
+        and a middle target made stories about 20% shorter than an untargeted prompt.
         The band itself (the pass/fail check) is unchanged, so the aim never makes a story ineligible.
         """
         if self.low is not None and self.high is not None:
@@ -244,7 +244,7 @@ def resolve_length(
     ``keywords=True``, the keyword rules ("very short", "short", "long"). The pipeline passes
     ``keywords=False`` because its architect always answers: measured on 11 phrasings, the keyword
     rules misread "a long-necked giraffe", "a short-tempered dragon" and "about one page long"
-    (3/11 right alone), while the architect's reading replacing them got 11/11 (EXPERIMENTS.md 49).
+    (3/11 right alone), while the architect's reading replacing them got 11/11 (EXPERIMENTS.md section 6).
     A revision with no stated length ("make it shorter") is relative, so it gets no absolute check.
     """
     asked = (

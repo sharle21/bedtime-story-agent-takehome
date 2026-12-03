@@ -1,12 +1,12 @@
-"""Story service: the memory-aware layer around the orchestrator (PRD C2, C9, section 6).
+"""Story service: the memory-aware layer around the orchestrator.
 
     tell():   find the series -> load a compact memory -> run the pipeline -> return the story
     commit(): afterwards, extract facts from the accepted story and save them to the bible
 
 Splitting the two means the user has their story before any memory work happens, so memory
-extraction is off the critical path (PRD 12.1). Only accepted stories are committed: never
+extraction is off the critical path. Only accepted stories are committed: never
 declines, failures, replays or gentle fallbacks, so rejected drafts cannot contaminate the
-canon (PRD 6.3).
+canon.
 """
 
 from collections.abc import Callable

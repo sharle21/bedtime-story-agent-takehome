@@ -1,8 +1,5 @@
 """Prompt builder: composes static instructions and serializes request data.
 
-Implements PRD section 7.12 (prompt builder policies), section 6.2 (context allocation)
-and section 7.11 (untrusted-data delimiting).
-
 Two rules shape everything here:
 
 1. ``system`` holds instructions (role, policies, rubrics, examples). The static parts come
@@ -12,7 +9,7 @@ Two rules shape everything here:
    the system instructions. Delimiter characters inside the data are escaped, so a request
    containing a fake closing tag cannot break out of its block.
 
-Allocation (PRD 6.2): the safety policy goes to the architect, storyteller, reviser and the
+Allocation: the safety policy goes to the architect, storyteller, reviser and the
 child judge only; the storyteller never sees rubrics or thresholds; each judge sees only
 its own criteria; only the selected age profile and strategies are included.
 """
@@ -129,7 +126,7 @@ def techniques_guidance() -> str:
 
 
 # Techniques suited to each age band (a rater found the youngest stories worked when they had sound
-# play and repetition, and the older ones when the writing felt more mature; EXPERIMENTS.md 44).
+# play and repetition, and the older ones when the writing felt more mature).
 # Bands not listed here, and requests with no age, draw from every technique.
 YOUNG_TECHNIQUES = (
     "Refrains and recurring phrases", "Natural repetition", "Alliteration and gentle wordplay",
@@ -146,7 +143,7 @@ AGE_TECHNIQUES: dict[str, tuple[str, ...]] = {"age_5_6": YOUNG_TECHNIQUES, "age_
 def sample_techniques(
     seed: int, k: int = 5, signature: Sequence[str] = (), profile: str | None = None
 ) -> list[str]:
-    """Seeded random subset of techniques to offer the architect (PRD 7.12).
+    """Seeded random subset of techniques to offer the architect.
 
     There is no temperature dial, so variety has to come from the prompt. A series'
     signature devices are always kept; only the remaining slots are random, drawn from the
@@ -171,7 +168,7 @@ def build_baseline(
     plus: bool = False,
     length: LengthSpec | None = None,
 ) -> PromptPair:
-    """B1 baseline: one strong single prompt, no architect, judges or reviser (PRD Exp. A).
+    """B1 baseline: one strong single prompt, no architect, judges or reviser.
 
     B1 gets the safety policy, bedtime policy and all available audience profiles, so the
     comparison with the pipeline tests orchestration rather than missing domain knowledge.
@@ -229,7 +226,7 @@ def build_architect(
     names: Sequence[str] = (),
     examples: str = config.ARCHITECT_EXAMPLE_SET,
 ) -> PromptPair:
-    """Architect prompt: interpret the request and plan the story (PRD C3).
+    """Architect prompt: interpret the request and plan the story.
 
     It sees one-line indexes of strategies and age profiles (not their full text) and a
     sampled subset of techniques; the full text is given only to the storyteller.
@@ -266,7 +263,7 @@ def support_default(target_age: int | None) -> str | None:
     Python and passed as data.
 
     Measured: with the age rule only in the instructions, the architect chose a parallel story in
-    6 of 6 cases aged 7-10 (EXPERIMENTS.md 48); with this value, 10 of 10. Known limit (row 52):
+    6 of 6 cases aged 7-10; with this value, 10 of 10 (EXPERIMENTS.md section 9). Known limit:
     the architect then also follows it where the adult's explicit wish should win ("explain why
     the dog won't come back", a named pet), and once told a made-up rabbit's story as direct.
     Passing the override conditions with the value did not help (33/40 vs 34/40) and was reverted.
@@ -277,7 +274,7 @@ def support_default(target_age: int | None) -> str | None:
 
 
 def length_target(profile: AudienceProfile, length: LengthSpec | None = None) -> dict[str, Any]:
-    """Explicit numeric length target for the user message (PRD 7.12).
+    """Explicit numeric length target for the user message.
 
     Measured: with the range only inside the system prompt, the storyteller overshot badly
     (971 words against a 400-650 target). A concrete number in the task data is more salient.
@@ -295,7 +292,7 @@ def build_storyteller(
     memory: dict[str, Any] | None = None,
     length: LengthSpec | None = None,
 ) -> PromptPair:
-    """Storyteller prompt (PRD C4). Never includes rubrics, anchors or thresholds."""
+    """Storyteller prompt. Never includes rubrics, anchors or thresholds."""
     assert spec.audience_profile is not None and spec.intent is not None
     chosen = [k for k in (spec.intent.primary, spec.intent.secondary) if k]
     sections = [
@@ -323,7 +320,7 @@ def build_reviser(
     memory: dict[str, Any] | None = None,
     length: LengthSpec | None = None,
 ) -> PromptPair:
-    """Reviser prompt (PRD C7): a consolidated brief, never raw judge commentary."""
+    """Reviser prompt: a consolidated brief, never raw judge commentary."""
     assert spec.audience_profile is not None
     sections = [
         ("ROLE AND TASK", prompts.REVISER_SYSTEM),
@@ -368,7 +365,7 @@ def build_judge(
     few_shot: bool = True,
     problems: str | None = None,
 ) -> PromptPair:
-    """Prompt for one judge call covering one or more logical judges (PRD C5, 6.2).
+    """Prompt for one judge call covering one or more logical judges.
 
     ``group`` is a single judge in specialist mode, two in dual mode, all four in unified
     mode. Each logical judge contributes its own instructions (and examples); the safety
@@ -412,7 +409,7 @@ def build_judge(
 def build_memory_extractor(
     story: StoryOutput, spec: StorySpec, existing: dict[str, Any] | None
 ) -> PromptPair:
-    """Memory extraction prompt (PRD C9). The architect's plan is passed as *not canon*: only
+    """Memory extraction prompt. The architect's plan is passed as *not canon*: only
     what the accepted story actually established may be recorded."""
     system = compose_system(
         [
@@ -429,10 +426,10 @@ def build_memory_extractor(
 
 
 def build_heldout_pairwise(request_text: str, profile: AudienceProfile, story_a: str, story_b: str) -> PromptPair:
-    """Blind pairwise comparison prompt for the held-out evaluator (P17).
+    """Blind pairwise comparison prompt for the held-out evaluator.
 
     Deliberately given no rubric, thresholds or knowledge of which system wrote which story, so
-    that it is not the same measuring stick the pipeline optimized against (PRD 12.2).
+    that it is not the same measuring stick the pipeline optimized against.
     """
     system = compose_system([("ROLE AND TASK", prompts.HELDOUT_EVALUATOR_SYSTEM), _profile_section(profile)])
     user = render_user_message(original_request=request_text, candidate_a=story_a, candidate_b=story_b)

@@ -1,4 +1,4 @@
-"""Experiment D (refinement effectiveness) with a blind check against proxy gaming.
+"""Does fixing a story help? (EXPERIMENTS.md section 4), with a blind check against proxy gaming.
 
 Usage (from the project root):
     python -m experiments.refinement [--workers 5] [--out results/refinement.json]
@@ -12,7 +12,7 @@ evaluator (order-swapped, differently prompted, no rubric). Reports whether revi
 - is preferred blind (the independent measure),
 - caused regressions (criteria that dropped by a point),
 
-and whether in-loop score gains predict blind preference (the proxy-optimization check, PRD 12.2).
+and whether in-loop score gains predict blind preference (the proxy-optimization check).
 """
 
 import argparse

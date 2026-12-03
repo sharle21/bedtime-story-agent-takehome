@@ -1,4 +1,4 @@
-"""Does the child judge catch a story that is too complex for 5-6 year olds? (EXPERIMENTS.md 51)
+"""Does the child judge catch a story that is too complex for 5-6 year olds? (EXPERIMENTS.md section 8)
 
 Usage (from the project root, after experiments.age_fit_check has written results/age_fit.json):
     python -m experiments.age_complexity_check [--repeats 2] [--workers 8]

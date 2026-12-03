@@ -1,8 +1,8 @@
-"""Prompt modules and prompt texts (PRD section 7.1).
+"""Prompt modules and prompt texts.
 
-Shared modules: SAFETY_POLICY (P01), AGE_PROFILES (P02), BEDTIME_POLICY (P03),
-NARRATIVE_STRATEGIES (P04), LITERARY_TECHNIQUES (P05). Component prompts (architect,
-storyteller, judges, reviser, ...) are added below as they are written. These are plain
+Shared modules: SAFETY_POLICY, AGE_PROFILES, BEDTIME_POLICY, NARRATIVE_STRATEGIES,
+LITERARY_TECHNIQUES. Component prompts (architect, storyteller, judges, reviser, ...)
+follow. These are plain
 text; composing them into per-component prompts is the job of the prompt builder.
 """
 

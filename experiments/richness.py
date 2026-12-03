@@ -2,7 +2,7 @@
 
 None of these measures quality. They are counter-metrics: if an architecture's stories are
 shorter, blander or less varied than a baseline's, the judges' scores can rise while the
-reading experience falls (PRD 12.2). Used to ask what, concretely, a pipeline trades away.
+reading experience falls. Used to ask what, concretely, a pipeline trades away.
 """
 
 import re

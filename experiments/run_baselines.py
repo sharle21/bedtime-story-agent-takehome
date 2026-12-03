@@ -3,8 +3,7 @@
 Usage (from the project root):
     python -m experiments.run_baselines [--modes b1 b1plus] [--workers 4]
 
-Writes results/baselines.json. Implements PRD Experiment A (baselines) and the latency
-reporting in section 12.1.
+Writes results/baselines.json.
 """
 
 import argparse

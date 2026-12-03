@@ -1,9 +1,9 @@
-"""Length requests end to end: does the served story actually meet the length? (EXPERIMENTS.md 49)
+"""Length requests end to end: does the served story actually meet the length? (EXPERIMENTS.md section 6)
 
 Usage (from the project root):
     python -m experiments.length_e2e [--workers 6]   -> results/length_e2e.json
 
-experiments/architect_eval.py measures whether the length request is *read* correctly (row 49). This
+experiments/architect_eval.py measures whether the length request is *read* correctly. This
 script measures the separate question of whether the pipeline then *writes* a story within that
 length. Cases are the length phrasings of experiments/data/architect_cases.json; for each, the full
 pipeline runs once and we record the rule it used, the served story's word count, whether it is

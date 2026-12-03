@@ -1,4 +1,4 @@
-"""Seeded character-name suggestions (PRD 7.12 variety, 12.2 Goodhart guard).
+"""Seeded character-name suggestions, for variety across stories.
 
 Measured problem: left alone, the model reaches for the same few storybook names. Across 20
 different requests about half the heroes shared a name with another story (Pip five times, plus

@@ -21,7 +21,7 @@ from bedtime.models import (
 )
 
 
-# --- CriterionResult consistency rules (PRD 5.5) ------------------------------------------
+# --- CriterionResult consistency rules ------------------------------------------------
 
 
 def test_clean_high_score_is_valid() -> None:
