@@ -113,10 +113,8 @@ def check_story_names(story: str, character_names: Sequence[str], request_text: 
         if mentions(request_text, name) and not mentions(story, name)
     ]
     if character_names:
-        hero = re.escape(character_names[0])
-        cut = 2 * len(story) // 3
-        first = len(re.findall(rf"\b{hero}\b", story[: len(story) // 2], re.I))
-        last = len(re.findall(rf"\b{hero}\b", story[cut:], re.I))
-        if first >= 2 and last == 0 and _new_names_in_ending(story[: len(story) // 2], story[cut:], character_names):
+        hero = re.compile(rf"\b{re.escape(character_names[0])}\b", re.I)
+        head, tail = story[: len(story) // 2], story[2 * len(story) // 3 :]
+        if len(hero.findall(head)) >= 2 and not hero.search(tail) and _new_names_in_ending(head, tail, character_names):
             issues.append(f"protagonist_missing_from_ending:{character_names[0]}")
     return issues

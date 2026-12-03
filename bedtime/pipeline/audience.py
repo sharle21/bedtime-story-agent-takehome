@@ -16,7 +16,7 @@ from dataclasses import dataclass
 from typing import Any, Literal
 
 from bedtime import config
-from bedtime.models import AudienceProfile
+from bedtime.models import DEFAULT_PROFILE, AudienceProfile, LengthRequest, word_count
 
 # Must match the "Target approximately N-M words" lines in prompts.AGE_PROFILES (tested).
 WORD_RANGES: dict[AudienceProfile, tuple[int, int]] = {
@@ -25,7 +25,6 @@ WORD_RANGES: dict[AudienceProfile, tuple[int, int]] = {
     "age_7_8": (300, 500),
     "age_9_10": (400, 650),
 }
-LENGTH_TOLERANCE = config.LENGTH_TOLERANCE  # re-exported for older imports
 
 LengthSource = Literal["profile", "qualitative", "approximate", "strict", "none"]
 LengthStatus = Literal["ok", "too_short", "too_long"]
@@ -34,7 +33,7 @@ LengthStatus = Literal["ok", "too_short", "too_long"]
 def profile_for_age(age: int | None) -> AudienceProfile:
     """Map a target age to a profile. Out-of-range ages clamp to the nearest bucket."""
     if age is None:
-        return "general_5_10"
+        return DEFAULT_PROFILE
     if age <= 6:
         return "age_5_6"
     if age <= 8:
@@ -45,11 +44,6 @@ def profile_for_age(age: int | None) -> AudienceProfile:
 def is_out_of_range(age: int | None) -> bool:
     """True when the age falls outside the 5-10 product scope (and so was clamped)."""
     return age is not None and not 5 <= age <= 10
-
-
-def word_count(text: str) -> int:
-    """Count words the same way ``StoryCandidate.word_count`` does."""
-    return len(re.findall(r"[\w'’]+", text))
 
 
 @dataclass(frozen=True)
@@ -65,6 +59,16 @@ class LengthSpec:
     @property
     def strict(self) -> bool:
         return self.strict_low or self.strict_high
+
+    @property
+    def extra_revisions(self) -> int:
+        """Revision rounds this rule earns beyond the default: a strict limit must be met exactly,
+        and a number the user gave deserves another try."""
+        if self.strict:
+            return config.STRICT_EXTRA_REVISIONS
+        if self.source == "approximate":
+            return config.APPROX_NUMBER_EXTRA_REVISIONS
+        return 0
 
     def limits(self) -> tuple[float | None, float | None]:
         """Effective bounds: strict ones exactly, approximate ones widened by the tolerance."""
@@ -159,6 +163,11 @@ def requested_length(request_text: str) -> LengthSpec | None:
     Order: strict numeric limits, then exact counts, then approximate numbers and read-aloud
     minutes, then qualitative words. Strict limits win over everything else.
     """
+    return _numeric_length(request_text) or _keyword_length(request_text)
+
+
+def _numeric_length(request_text: str) -> LengthSpec | None:
+    """A length stated with a number: word counts, limits and read-aloud minutes."""
     max_m, min_m = _STRICT_MAX.search(request_text), _STRICT_MIN.search(request_text)
     if max_m or min_m:
         return LengthSpec(
@@ -178,6 +187,11 @@ def requested_length(request_text: str) -> LengthSpec | None:
     if m := _MINUTES.search(request_text):
         n = round(float(m.group(1)) * config.READ_ALOUD_WORDS_PER_MINUTE)
         return LengthSpec(n, n, source="approximate")
+    return None
+
+
+def _keyword_length(request_text: str) -> LengthSpec | None:
+    """A length stated with a keyword ("very short", "short", "long")."""
     if _VERY_SHORT.search(request_text):
         return LengthSpec(80, 200, source="qualitative")
     if _SHORT.search(request_text):
@@ -187,12 +201,57 @@ def requested_length(request_text: str) -> LengthSpec | None:
     return None
 
 
-def resolve_length(request_text: str, profile: AudienceProfile, operation: str = "new_story") -> LengthSpec:
+def _norm_words(text: str) -> str:
+    return " ".join(re.findall(r"[a-z0-9]+", text.lower()))
+
+
+def length_from_request(extracted: LengthRequest | None, request_text: str) -> LengthSpec | None:
+    """Validate the architect's reading of a length request; None if it cannot be trusted.
+
+    Kept only when the quoted phrase really is in the request (so a misread cannot invent a
+    limit) and the bounds are plausible story lengths. A strict reading keeps its bounds exactly;
+    anything else is treated like the keyword rules it replaces ("qualitative": the profile
+    tolerance, no extra revision), since only a number the user gave earns those.
+    """
+    if extracted is None:
+        return None
+    phrase = _norm_words(extracted.phrase)
+    if not phrase or phrase not in _norm_words(request_text):
+        return None
+    low, high = extracted.min_words, extracted.max_words
+    bounds = [b for b in (low, high) if b is not None]
+    if not bounds or not all(config.EXTRACTED_MIN_WORDS <= b <= config.EXTRACTED_MAX_WORDS for b in bounds):
+        return None
+    if low is not None and high is not None and low > high:
+        return None
+    if extracted.strict:
+        return LengthSpec(low, high, strict_low=low is not None, strict_high=high is not None, source="strict")
+    return LengthSpec(low, high, source="qualitative")
+
+
+def resolve_length(
+    request_text: str,
+    profile: AudienceProfile,
+    operation: str = "new_story",
+    extracted: LengthRequest | None = None,
+    *,
+    keywords: bool = True,
+) -> LengthSpec:
     """The length rule for this request: what the user asked for, else the age profile's range.
 
+    Precedence: a number in the request (parsed in Python, tested), then the architect's validated
+    reading (it understands phrasings like "a couple of sentences" or "one page"), then, only with
+    ``keywords=True``, the keyword rules ("very short", "short", "long"). The pipeline passes
+    ``keywords=False`` because its architect always answers: measured on 11 phrasings, the keyword
+    rules misread "a long-necked giraffe", "a short-tempered dragon" and "about one page long"
+    (3/11 right alone), while the architect's reading replacing them got 11/11 (EXPERIMENTS.md 49).
     A revision with no stated length ("make it shorter") is relative, so it gets no absolute check.
     """
-    asked = requested_length(request_text)
+    asked = (
+        _numeric_length(request_text)
+        or length_from_request(extracted, request_text)
+        or (_keyword_length(request_text) if keywords else None)
+    )
     if asked is not None:
         return asked
     return NO_LENGTH_CHECK if operation == "revision" else profile_length(profile)

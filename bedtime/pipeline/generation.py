@@ -10,6 +10,7 @@ from collections.abc import Sequence
 from typing import Any
 
 from bedtime.pipeline.audience import LengthSpec, profile_for_age
+from bedtime import config
 from bedtime.config import Component
 from bedtime.gateway.deadline import Deadline
 from bedtime.gateway.llm import Gateway
@@ -22,6 +23,11 @@ from bedtime.prompt_builder import (
     build_storyteller,
     sample_techniques,
 )
+
+
+def memory_character_names(memory: dict[str, Any] | None) -> list[str]:
+    """Names of the characters in a compact series memory (``store.relevant_memory``)."""
+    return [c.get("name", "") for c in (memory or {}).get("characters", [])]
 
 
 def signature_devices(memory: dict[str, Any] | None) -> list[str]:
@@ -40,6 +46,7 @@ def plan_story(
     seed: int,
     deadline: Deadline | None = None,
     avoid_names: Sequence[str] = (),
+    examples: str = config.ARCHITECT_EXAMPLE_SET,
 ) -> tuple[StorySpec, list[str]]:
     """Run the architect. Returns the spec and the techniques that were offered to it.
 
@@ -50,9 +57,8 @@ def plan_story(
     """
     profile = profile_for_age(target_age) if target_age is not None else None
     techniques = sample_techniques(seed, signature=signature_devices(memory), profile=profile)
-    remembered = [c.get("name", "") for c in (memory or {}).get("characters", [])]
-    names = sample_names(seed, avoid=[*avoid_names, *remembered], request_text=request_text)
-    pair = build_architect(request_text, target_age, techniques, memory, names)
+    names = sample_names(seed, avoid=[*avoid_names, *memory_character_names(memory)], request_text=request_text)
+    pair = build_architect(request_text, target_age, techniques, memory, names, examples)
     spec = gateway.call_json(Component.ARCHITECT, pair.system, pair.user, StorySpec, deadline=deadline)
     if spec.status == "ready" and target_age is not None:
         spec = spec.model_copy(update={"audience_profile": profile_for_age(target_age)})

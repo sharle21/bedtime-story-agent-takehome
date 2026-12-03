@@ -28,19 +28,18 @@ from typing import Any
 from bedtime import config
 from bedtime.config import JudgeMode
 from bedtime.pipeline.criteria import CRITERIA, active_rubric_keys
-from bedtime.pipeline.audience import resolve_length
+from bedtime.pipeline.audience import DEFAULT_PROFILE, resolve_length
 from bedtime.gateway.deadline import Deadline
 from bedtime.pipeline.evaluation import build_revision_brief
-from bedtime.pipeline.generation import plan_story, revise_story, write_story
+from bedtime.pipeline.generation import memory_character_names, plan_story, revise_story, write_story
 from bedtime.pipeline.names import enforce_fresh_names
 from bedtime.pipeline.guardrails import check_output, check_request, check_story_names
-from bedtime.pipeline.judging import evaluate_candidate
-from bedtime.gateway.llm import DeadlineExceeded, Gateway, LLMError
+from bedtime.pipeline.judging import evaluate_candidate, judge_schema
+from bedtime.gateway.llm import NO_TIME_LEFT, DeadlineExceeded, Gateway, LLMError
 from bedtime.gateway.metrics import RunSummary
 from bedtime.models import (
     EvaluationReport,
     IntentSpec,
-    JudgeOutput,
     NarrativePlan,
     RevisionBrief,
     RevisionChange,
@@ -83,6 +82,8 @@ class PipelineConfig:
     fallback_estimate_s: float = config.FALLBACK_ESTIMATE_S
     evaluate: bool = True  # False = architect + storyteller only (Experiment A, B2)
     few_shot_judges: bool = True  # False = zero-shot judges (Experiment G)
+    evidence_first_judges: bool = config.JUDGE_EVIDENCE_FIRST  # evidence before score in judge output
+    architect_examples: config.ArchitectExamples = config.ARCHITECT_EXAMPLE_SET  # few-shot set (Experiment G)
     gentle_fallback: bool = True  # try a calmer story before giving up on safety grounds
     serve_best_effort: bool = True  # a safe story that misses a quality threshold is served, flagged
     warm_up: bool = False  # CLI turns this on: compiles judge schemas while the story is written
@@ -146,6 +147,24 @@ def gentle_fallback_spec(spec: StorySpec) -> StorySpec:
     )
 
 
+def _candidate(
+    candidate_id: str, out: StoryOutput, parent: str | None = None, revision_number: int = 0
+) -> StoryCandidate:
+    """Retain a generated story with its lineage."""
+    return StoryCandidate(
+        candidate_id=candidate_id,
+        parent_candidate_id=parent,
+        title=out.title,
+        story=out.story,
+        revision_number=revision_number,
+    )
+
+
+def _reason_for(exc: LLMError) -> str:
+    """The failure reason for a generation call that raised."""
+    return "time_budget" if isinstance(exc, DeadlineExceeded) else "service_unavailable"
+
+
 def _quality_key(ev: EvaluationReport) -> tuple[int, int, int, int, float]:
     """Ordering of candidates that are fit to show: fully eligible first, then fewest missed
     critical criteria, then meets-all, then fewest targets, then mean score."""
@@ -163,7 +182,7 @@ def _failure_reason(trace: list[dict[str, Any]]) -> str:
     if any(t["safety"] == "fail" or t.get("guard_issues") or t.get("child_critical") for t in rounds):
         return "safety_not_confirmed"
     errors = [str(e) for t in rounds for e in t.get("judge_failures", {}).values()]
-    if errors and not all("no time left" in e for e in errors):
+    if errors and not all(NO_TIME_LEFT in e for e in errors):
         return "service_unavailable"
     if any(t.get("length_strict_violation") for t in rounds):
         return "constraint_not_met"
@@ -199,6 +218,9 @@ def tell_story(
     def fail(reason: str, **extra: Any) -> StoryResult:
         return finish(status="failed", failure_reason=reason, user_message=MESSAGES[reason], **extra)
 
+    def call_failed(stage: str, exc: LLMError) -> StoryResult:
+        return fail(_reason_for(exc), trace=[{"stage": stage, "error": str(exc)}])
+
     # 0. Input guardrail: reject empty or oversized requests before spending any model call.
     checked = check_request(request.text)
     if not checked.ok:
@@ -206,21 +228,20 @@ def tell_story(
     request_text = checked.text
 
     if cfg.warm_up and cfg.evaluate:
-        gateway.warm_up([JudgeOutput, StoryOutput])  # hidden behind planning and writing
+        gateway.warm_up([judge_schema(cfg.evidence_first_judges), StoryOutput])  # hidden behind planning and writing
 
     # 1. Architect: interpret the request and plan.
     say("Planning your story...")
     try:
         spec, techniques = plan_story(
             gateway, request_text, request.target_age, memory=memory, seed=seed, deadline=deadline,
-            avoid_names=avoid_names,
+            avoid_names=avoid_names, examples=cfg.architect_examples,
         )
     except LLMError as exc:
-        reason = "time_budget" if isinstance(exc, DeadlineExceeded) else "service_unavailable"
-        return fail(reason, trace=[{"stage": "architect", "error": str(exc)}])
+        return call_failed("architect", exc)
     spec, swaps = enforce_fresh_names(
         spec, avoid=avoid_names, request_text=request_text, seed=seed,
-        memory_names=[c.get("name", "") for c in (memory or {}).get("characters", [])],
+        memory_names=memory_character_names(memory),
     )  # fmt: skip
     if swaps:
         result.trace.append({"stage": "names", "swapped": swaps})
@@ -233,18 +254,15 @@ def tell_story(
     if spec.operation == "replay":  # PRD 4: no generation call, the stored story unchanged
         return finish(status="success", title=previous["title"], story=previous["story"], replayed=True)
     adaptive_keys = active_rubric_keys(spec)
+    character_names = [c.name for c in spec.characters]
     # The length rule: what the user asked for (strict or approximate), else the age range. A
-    # strict limit earns one extra revision attempt, since it must be met exactly.
-    length = resolve_length(request_text, spec.audience_profile or "general_5_10", spec.operation)
-    extra = (
-        config.STRICT_EXTRA_REVISIONS if length.strict
-        else config.APPROX_NUMBER_EXTRA_REVISIONS if length.source == "approximate"
-        else 0
-    )  # fmt: skip
-    rounds = cfg.max_revisions + extra
+    # strict limit (or a number the user gave) earns an extra revision attempt.
+    length = resolve_length(
+        request_text, spec.audience_profile or DEFAULT_PROFILE, spec.operation, spec.length_request, keywords=False
+    )
+    rounds = cfg.max_revisions + length.extra_revisions
 
     # 2. First draft: the storyteller, or for a revision request the reviser on the stored story.
-    parent_id, revision_no = None, 0
     try:
         if spec.operation == "revision":
             say("Revising your story...")
@@ -258,20 +276,13 @@ def tell_story(
             draft = revise_story(
                 gateway, base, spec, brief, request_text, memory=memory, deadline=deadline, length=length
             )
-            parent_id, revision_no = base.candidate_id, 1
+            candidate = _candidate("draft_001", draft, parent=base.candidate_id, revision_number=1)
         else:
             say("Writing...")
             draft = write_story(gateway, spec, request_text, memory=memory, deadline=deadline, length=length)
+            candidate = _candidate("draft_001", draft)
     except LLMError as exc:
-        reason = "time_budget" if isinstance(exc, DeadlineExceeded) else "service_unavailable"
-        return fail(reason, trace=[{"stage": "storyteller", "error": str(exc)}])
-    candidate = StoryCandidate(
-        candidate_id="draft_001",
-        parent_candidate_id=parent_id,
-        title=draft.title,
-        story=draft.story,
-        revision_number=revision_no,
-    )
+        return call_failed("storyteller", exc)
     result.candidates.append(candidate)
 
     if not cfg.evaluate:
@@ -282,12 +293,13 @@ def tell_story(
     for round_no in range(rounds + 1):
         say("Checking the story..." if round_no == 0 else "Polishing...")
         guard = check_output(candidate.title, candidate.story) + check_story_names(
-            candidate.story, [c.name for c in spec.characters], request_text
+            candidate.story, character_names, request_text
         )
         evaluation, reports, failures = evaluate_candidate(
             gateway, candidate, spec, request_text,
             mode=cfg.judge_mode, adaptive_keys=adaptive_keys, memory=memory,
             deadline=deadline, few_shot=cfg.few_shot_judges, guard_issues=guard, length=length,
+            evidence_first=cfg.evidence_first_judges,
         )  # fmt: skip
         result.trace.append(
             {
@@ -313,9 +325,7 @@ def tell_story(
         if not deadline.can_fit(cfg.revision_round_estimate_s):
             result.trace.append({"stage": "deadline_guard", "skipped_revision": True})
             break
-        brief = build_revision_brief(
-            candidate, reports, evaluation, audience_profile=spec.audience_profile or "general_5_10", length=length
-        )
+        brief = build_revision_brief(candidate, reports, evaluation, length=length)
         if not brief.changes:
             break  # nothing actionable: do not rewrite blindly
         try:
@@ -325,12 +335,8 @@ def tell_story(
         except LLMError as exc:
             result.trace.append({"stage": "reviser", "error": str(exc)})
             break
-        candidate = StoryCandidate(
-            candidate_id=f"draft_{round_no + 2:03d}",
-            parent_candidate_id=candidate.candidate_id,
-            title=revised.title,
-            story=revised.story,
-            revision_number=round_no + 1,
+        candidate = _candidate(
+            f"draft_{round_no + 2:03d}", revised, parent=candidate.candidate_id, revision_number=round_no + 1
         )
         result.candidates.append(candidate)
         result.revisions += 1
@@ -348,11 +354,11 @@ def tell_story(
             say("Making a gentler version...")
             try:
                 fb = write_story(gateway, gentle_fallback_spec(spec), request_text, memory=memory, deadline=deadline)
-                fb_candidate = StoryCandidate(candidate_id="fallback_001", title=fb.title, story=fb.story)
+                fb_candidate = _candidate("fallback_001", fb)
                 result.candidates.append(fb_candidate)
                 fb_eval, _, _ = evaluate_candidate(
                     gateway, fb_candidate, spec, request_text, mode=cfg.judge_mode, memory=memory,
-                    deadline=deadline, few_shot=cfg.few_shot_judges,
+                    deadline=deadline, few_shot=cfg.few_shot_judges, evidence_first=cfg.evidence_first_judges,
                     guard_issues=check_output(fb_candidate.title, fb_candidate.story), safety_only=True, length=length,
                 )  # fmt: skip
                 result.trace.append(

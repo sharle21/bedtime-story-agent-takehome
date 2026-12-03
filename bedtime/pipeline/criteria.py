@@ -22,6 +22,9 @@ class CriterionSpec:
 _ALL = [
     # J1 child suitability (safety is a status plus violations, not a score)
     CriterionSpec("developmental_appropriateness", "child", True, 4),
+    # Pitched at this age band, not a younger or older one (a human rater chose on this; no
+    # other criterion scored it). Non-critical: it steers a revision but never blocks a safe story.
+    CriterionSpec("age_fit", "child", False, 4),
     # J2 literary quality
     CriterionSpec("narrative_coherence", "literary", True, 4),
     CriterionSpec("character_quality", "literary", False, 3),
@@ -52,7 +55,7 @@ _ALL = [
 CRITERIA: dict[str, CriterionSpec] = {c.id: c for c in _ALL}
 
 CORE_CRITERIA: dict[LogicalJudge, tuple[str, ...]] = {
-    "child": ("developmental_appropriateness",),
+    "child": ("developmental_appropriateness", "age_fit"),
     "literary": (
         "narrative_coherence",
         "character_quality",

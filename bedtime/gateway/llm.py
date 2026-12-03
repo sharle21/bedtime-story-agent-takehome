@@ -53,6 +53,9 @@ class InvalidResponse(LLMError):
     """The model's output could not be parsed or validated against the schema."""
 
 
+NO_TIME_LEFT = "no time left in the request budget"  # DeadlineExceeded text; the orchestrator matches it
+
+
 class DeadlineExceeded(LLMError):
     """The request's latency budget ran out before the call could be made."""
 
@@ -136,7 +139,7 @@ class Gateway:
         }
         timeout_cap = config.COMPONENT_TIMEOUT_S[component]
         if deadline is not None and deadline.expired():
-            raise DeadlineExceeded(f"{component}: no time left in the request budget")
+            raise DeadlineExceeded(f"{component}: {NO_TIME_LEFT}")
 
         start = time.perf_counter()
         attempts, ok, msg = 0, False, None
@@ -153,6 +156,10 @@ class Gateway:
                     if attempt == config.MAX_RETRIES or out_of_time:
                         raise LLMError(f"{component}: gave up after {attempts} attempt(s): {exc}") from exc
                     time.sleep(config.RETRY_BACKOFF_S * 2**attempt)
+                except anthropic.APIError as exc:
+                    # Not worth retrying (for example a 400 for a schema the API cannot compile),
+                    # but still an LLMError, so the pipeline fails with an honest message.
+                    raise LLMError(f"{component}: request rejected: {exc}") from exc
         finally:
             usage = getattr(msg, "usage", None)
             cache_read = getattr(usage, "cache_read_input_tokens", 0) or 0

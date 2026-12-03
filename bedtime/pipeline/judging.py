@@ -25,6 +25,7 @@ from bedtime.pipeline.evaluation import aggregate
 from bedtime.gateway.llm import Gateway, LLMError
 from bedtime.models import (
     EvaluationReport,
+    EvidenceFirstJudgeOutput,
     JudgeId,
     JudgeOutput,
     JudgeReport,
@@ -54,6 +55,11 @@ def group_for(mode: JudgeMode, judge: LogicalJudge) -> JudgeId:
     raise KeyError(judge)
 
 
+def judge_schema(evidence_first: bool) -> type[JudgeOutput] | type[EvidenceFirstJudgeOutput]:
+    """The output schema the judges are asked for (both convert to the same JudgeReport)."""
+    return EvidenceFirstJudgeOutput if evidence_first else JudgeOutput
+
+
 def run_judges(
     gateway: Gateway,
     candidate: StoryCandidate,
@@ -67,8 +73,10 @@ def run_judges(
     only: Sequence[JudgeId] | None = None,
     problems: dict[JudgeId, str] | None = None,
     few_shot: bool = True,
+    evidence_first: bool = config.JUDGE_EVIDENCE_FIRST,
 ) -> tuple[dict[JudgeId, JudgeReport], dict[JudgeId, str]]:
     """Run the judge calls of ``mode`` in parallel. Returns (reports, failures) by group id."""
+    schema = judge_schema(evidence_first)
     groups = {g: m for g, m in JUDGE_GROUPS[mode].items() if only is None or g in only}
 
     def one(item: tuple[JudgeId, tuple[LogicalJudge, ...]]) -> tuple[JudgeId, JudgeReport | str]:
@@ -88,7 +96,7 @@ def run_judges(
                 Component.JUDGE,
                 pair.system,
                 pair.user,
-                JudgeOutput,
+                schema,
                 deadline=deadline,
                 max_tokens=config.JUDGE_MAX_TOKENS[mode],
             )
@@ -117,6 +125,7 @@ def evaluate_candidate(
     guard_issues: Sequence[str] = (),
     safety_only: bool = False,
     length: LengthSpec | None = None,
+    evidence_first: bool = config.JUDGE_EVIDENCE_FIRST,
 ) -> tuple[EvaluationReport, list[JudgeReport], dict[JudgeId, str]]:
     """Judge a candidate and aggregate. Returns (evaluation, reports, failures).
 
@@ -127,7 +136,8 @@ def evaluate_candidate(
     """
     assert spec.audience_profile is not None
     common: dict[str, Any] = dict(
-        mode=mode, adaptive_keys=adaptive_keys, memory=memory, deadline=deadline, few_shot=few_shot
+        mode=mode, adaptive_keys=adaptive_keys, memory=memory, deadline=deadline, few_shot=few_shot,
+        evidence_first=evidence_first,
     )
     only = [group_for(mode, "child")] if safety_only else None
     reports, failures = run_judges(gateway, candidate, spec, request_text, only=only, **common)

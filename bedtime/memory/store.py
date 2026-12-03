@@ -60,10 +60,20 @@ class MemoryStore:
     def _path(self, series_id: str) -> Path:
         return self.root / f"{slugify(series_id)}.json"
 
-    def list_series(self) -> list[str]:
+    def _bible_paths(self) -> list[Path]:
+        """Every saved bible file (the ``_state`` pointer is not a bible)."""
         if not self.root.exists():
             return []
-        return sorted(p.stem for p in self.root.glob("*.json") if p.stem != "_state")
+        return [p for p in self.root.glob("*.json") if p.stem != "_state"]
+
+    def list_series(self) -> list[str]:
+        return sorted(p.stem for p in self._bible_paths())
+
+    def bibles(self) -> list[StoryBible]:
+        """Every saved bible, most recently written first. Read once per request and pass the
+        list to ``find_series`` and ``all_character_names`` to avoid reading the files twice."""
+        paths = sorted(self._bible_paths(), key=lambda p: p.stat().st_mtime, reverse=True)
+        return [StoryBible.model_validate_json(p.read_text(encoding="utf-8")) for p in paths]
 
     def load(self, series_id: str) -> StoryBible | None:
         path = self._path(series_id)
@@ -90,29 +100,17 @@ class MemoryStore:
             return None
         return self.load(json.loads(state_path.read_text(encoding="utf-8"))["series_id"])
 
-    def find_series(self, request_text: str) -> StoryBible | None:
+    def find_series(self, request_text: str, bibles: list[StoryBible] | None = None) -> StoryBible | None:
         """The series whose characters the request names (most recently written first)."""
-        paths = sorted(self.root.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True) if self.root.exists() else []
-        for path in paths:
-            if path.stem == "_state":
-                continue
-            bible = StoryBible.model_validate_json(path.read_text(encoding="utf-8"))
+        for bible in self.bibles() if bibles is None else bibles:
             if any(mentions(request_text, c.name) for c in bible.characters):
                 return bible
         return None
 
-    def all_character_names(self) -> list[str]:
+    def all_character_names(self, bibles: list[StoryBible] | None = None) -> list[str]:
         """Every character name in any saved series: the names this child has already met, which
         a brand-new story should not reuse (episodes reuse their own cast through memory)."""
-        if not self.root.exists():
-            return []
-        names: list[str] = []
-        for path in self.root.glob("*.json"):
-            if path.stem == "_state":
-                continue
-            bible = StoryBible.model_validate_json(path.read_text(encoding="utf-8"))
-            names += [c.name for c in bible.characters]
-        return names
+        return [c.name for bible in (self.bibles() if bibles is None else bibles) for c in bible.characters]
 
     def unique_series_id(self, base: str) -> str:
         """``base`` if free, otherwise ``base-2``, ``base-3``..."""
@@ -136,10 +134,11 @@ def relevant_memory(
     """
     named = [c for c in bible.characters if mentions(request_text, c.name)]
     named_names = {c.name.lower() for c in named}
+    named_relations = {r.lower() for n in named for r in n.relationships}
     related = [
         c for c in bible.characters
         if c not in named and (
-            c.name.lower() in {r.lower() for n in named for r in n.relationships}
+            c.name.lower() in named_relations
             or named_names & {r.lower() for r in c.relationships}
         )
     ]

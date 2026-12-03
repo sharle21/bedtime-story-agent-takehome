@@ -103,6 +103,16 @@ MAX_REVISIONS = 1  # PRD: one is the normal path; raise only if experiments just
 # Fewer judges write more tokens per call, so their ceilings are higher.
 JUDGE_MODE: JudgeMode = "specialist"
 JUDGE_MAX_TOKENS: dict[JudgeMode, int] = {"specialist": 1500, "dual": 2400, "unified": 3600}
+# Evidence-before-score field order in the judge output schema (models.EvidenceFirstCriterion).
+# Off: on the defect set it detected the same 89/102 as score-first with 2/9 vs 3/9 false alarms (noise),
+# but was slower (p50 5.7 s vs 4.5 s, p95 11.1 s vs 7.3 s) and had 6 judge failures vs 0 (EXPERIMENTS.md 46).
+JUDGE_EVIDENCE_FIRST = False
+
+# Which architect few-shot examples to send (prompt_builder.ARCHITECT_EXAMPLE_SETS): "full" (all 10),
+# "core" (one complete plan plus the edge-case decisions), or "none". The examples are most of the
+# architect's static prompt (experiments/architect_eval.py).
+ArchitectExamples = Literal["full", "core", "none"]
+ARCHITECT_EXAMPLE_SET: ArchitectExamples = "full"
 
 # --- Guardrails and graceful failure (PRD 9.4) ----------------------------------------------
 MAX_REQUEST_CHARS = 1500  # longer requests are rejected before any model call
@@ -114,5 +124,6 @@ PROFILE_AIM_FRACTION = 0.75  # open requests aim 75% of the way up the age band 
 APPROX_NUMBER_TOLERANCE = 0.10  # slack for "about 200 words" (a user-given number)
 EXACT_COUNT_TOLERANCE = 0.05  # "exactly N words" is held to N plus or minus this fraction (strict)
 READ_ALOUD_WORDS_PER_MINUTE = 130  # converts "a 2 minute story" to words
+EXTRACTED_MIN_WORDS, EXTRACTED_MAX_WORDS = 20, 1500  # plausible bounds for the architect's reading of a length request
 STRICT_EXTRA_REVISIONS = 1  # a strict length limit earns one more revision attempt
 APPROX_NUMBER_EXTRA_REVISIONS = 1  # so does a number the user gave ("about 200 words"); still never a hard failure

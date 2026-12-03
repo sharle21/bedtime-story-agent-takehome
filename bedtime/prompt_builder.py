@@ -26,7 +26,7 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 from typing import Any
 
-from bedtime import prompts
+from bedtime import config, prompts
 from bedtime.pipeline.audience import LengthSpec, profile_length, profile_for_age
 from bedtime.pipeline.criteria import expected_criteria
 from bedtime.models import (
@@ -200,22 +200,46 @@ def build_baseline(
 # --- Pipeline components ---------------------------------------------------------------------------
 
 
+# Architect example subsets, by example number in prompts.ARCHITECT_EXAMPLES. "core" keeps one
+# complete ready plan (1, minimal request), the adaptation (4), and the short edge cases whose
+# decision the rules alone left ambiguous in earlier runs: clarification (6), decline (7),
+# revision (8) and replay (9).
+ARCHITECT_EXAMPLE_SETS: dict[str, tuple[int, ...] | None] = {"full": None, "core": (1, 4, 6, 7, 8, 9), "none": ()}
+
+
+def architect_examples(which: str = config.ARCHITECT_EXAMPLE_SET) -> str:
+    """The architect's few-shot examples for one example set, renumbered from 1 ("" for none)."""
+    keep = ARCHITECT_EXAMPLE_SETS[which]
+    text = clean(prompts.ARCHITECT_EXAMPLES)
+    if keep is None:
+        return text
+    if not keep:
+        return ""
+    header, *parts = re.split(r"(?m)^(?=Example \d+\n)", text)
+    chosen = [p for p in parts if int(p.split()[1]) in keep]
+    renumbered = [re.sub(r"^Example \d+", f"Example {i}", p) for i, p in enumerate(chosen, 1)]
+    return (header + "".join(renumbered)).strip()
+
+
 def build_architect(
     request_text: str,
     target_age: int | None,
     techniques: Sequence[str],
     memory: dict[str, Any] | None = None,
     names: Sequence[str] = (),
+    examples: str = config.ARCHITECT_EXAMPLE_SET,
 ) -> PromptPair:
     """Architect prompt: interpret the request and plan the story (PRD C3).
 
     It sees one-line indexes of strategies and age profiles (not their full text) and a
     sampled subset of techniques; the full text is given only to the storyteller.
+    ``examples`` picks the few-shot set (see ``ARCHITECT_EXAMPLE_SETS``).
     """
+    example_text = architect_examples(examples)
     system = compose_system(
         [
             ("ROLE AND TASK", prompts.ARCHITECT_SYSTEM),
-            ("EXAMPLES", prompts.ARCHITECT_EXAMPLES),
+            *([("EXAMPLES", example_text)] if example_text else []),
             ("SAFETY POLICY", prompts.SAFETY_POLICY),
             ("BEDTIME POLICY", prompts.BEDTIME_POLICY),
             ("AVAILABLE NARRATIVE STRATEGIES (keys)", strategy_index()),
@@ -228,12 +252,28 @@ def build_architect(
         audience_preferences={
             "target_age": target_age,
             "recommended_profile": profile_for_age(target_age) if target_age is not None else None,
+            "support_story_default": support_default(target_age),
         },
         suggested_techniques=list(techniques),
         suggested_names=list(names) or None,
         relevant_memory=memory,
     )
     return PromptPair(system, user)
+
+
+def support_default(target_age: int | None) -> str | None:
+    """How a support request is told by default for this age (ARCHITECT_SYSTEM 2B), decided in
+    Python and passed as data.
+
+    Measured: with the age rule only in the instructions, the architect chose a parallel story in
+    6 of 6 cases aged 7-10 (EXPERIMENTS.md 48); with this value, 10 of 10. Known limit (row 52):
+    the architect then also follows it where the adult's explicit wish should win ("explain why
+    the dog won't come back", a named pet), and once told a made-up rabbit's story as direct.
+    Passing the override conditions with the value did not help (33/40 vs 34/40) and was reverted.
+    """
+    if target_age is None:
+        return None
+    return "parallel" if target_age <= 6 else "direct"
 
 
 def length_target(profile: AudienceProfile, length: LengthSpec | None = None) -> dict[str, Any]:

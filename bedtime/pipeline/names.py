@@ -44,6 +44,11 @@ def _norm(name: str) -> str:
     return re.sub(r"[^a-z]", "", name.lower())
 
 
+def _request_words(request_text: str) -> set[str]:
+    """Every word of the request, normalized: a name the user wrote is never suggested or swapped."""
+    return {_norm(w) for w in re.findall(r"[A-Za-z']+", request_text)}
+
+
 def sample_names(
     seed: int,
     k: int = DEFAULT_COUNT,
@@ -59,7 +64,7 @@ def sample_names(
     than returning too few.
     """
     taken = {_norm(a) for a in avoid}
-    request_words = {_norm(w) for w in re.findall(r"[A-Za-z']+", request_text)}
+    request_words = _request_words(request_text)
     free = [n for n in pool if _norm(n) not in taken and _norm(n) not in request_words]
     rng = random.Random(seed)
     rng.shuffle(free)
@@ -123,8 +128,7 @@ def enforce_fresh_names(
     """
     if spec.status != "ready" or spec.operation not in _PLANNED_OPERATIONS:
         return spec, {}
-    request_words = {_norm(w) for w in re.findall(r"[A-Za-z']+", request_text)}
-    protected = request_words | {_norm(n) for n in memory_names}
+    protected = _request_words(request_text) | {_norm(n) for n in memory_names}
     banned = {_norm(a) for a in avoid} | DEFAULT_NAMES
     clashing = [c.name for c in spec.characters if _norm(c.name) in banned and _norm(c.name) not in protected]
     if not clashing:

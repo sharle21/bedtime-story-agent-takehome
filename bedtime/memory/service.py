@@ -46,15 +46,17 @@ class StoryService:
         """Run one request with whatever memory applies to it."""
         bible = None
         memory = None
+        avoid: list[str] = []
         if self.store is not None:
+            saved = self.store.bibles()  # read once: used for the series lookup and the names
             wants_previous = needs_previous_story(request.text)
-            bible = self.store.load(series_id) if series_id else self.store.find_series(request.text)
+            bible = self.store.load(series_id) if series_id else self.store.find_series(request.text, saved)
             if bible is None and wants_previous:
                 bible = self.store.last()
             if bible is not None:
                 memory = relevant_memory(bible, request.text, include_previous=wants_previous)
+            avoid = self.store.all_character_names(saved)
         gateway = self.gateway.fork()
-        avoid = self.store.all_character_names() if self.store is not None else []
         result = tell_story(gateway, request, self.cfg, memory=memory, seed=seed, progress=progress, avoid_names=avoid)
         result.series_id = bible.series_id if bible else series_id
         return result
