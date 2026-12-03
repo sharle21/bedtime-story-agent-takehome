@@ -171,8 +171,9 @@ The main points:
 - **Memory works.** Over a series of stories, the system kept most of the earlier facts
   (names, pets, places). Without memory, most of them were lost.
 
-## What does not work well yet
-
+## Limitations
+- **No real parents have rated the stories yet.** All the quality checks so far are by AI
+   and my own reading
 - **"Too grown-up" is hard to catch.** The judges notice hard words and grown-up themes.
   They mostly miss stories with too many side plots, or characters whose reasons are never
   said.
@@ -181,8 +182,6 @@ The main points:
   to explain what really happened, it sometimes still tells the pretend story.
 - **Very short stories come out too long.** "Just a couple of sentences" came out at about
   100 words.
-- **No real parents have rated the stories yet.** All the quality checks so far are by AI,
-  or by me, and I am not a children's expert.
 - **Memory is kept simple.** Every story is saved in one shared folder, forever. A real
   product would give each family its own story book, delete old series after a while (for
   example 30 days), and let parents see and delete what is saved, since stories can
